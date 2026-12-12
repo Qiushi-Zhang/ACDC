@@ -1,0 +1,7 @@
+include release.lock.json runtime.lock.json PROVENANCE.json NOTICE.txt README.md
+recursive-include vendor *
+recursive-include packet *
+recursive-include config *.json *.txt
+recursive-include design_checks *.py
+recursive-include docs *.md
+recursive-exclude * __pycache__ *.pyc *.local.json

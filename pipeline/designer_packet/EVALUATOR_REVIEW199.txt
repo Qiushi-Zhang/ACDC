@@ -1,0 +1,11 @@
+RSS-pre-exp error isolation and score retention (review199)
+
+Follow every current submission rule and supply complete, consistent geometry, identities, materials, parent/joint relationships and assembly evidence. Do not omit required fields or rely on inferred repairs.
+
+Ordinary checker failures and unresolved evidence do not stop the configured attempt schedule. Each completed attempt reports a finite score from verified criterion contributions and certified occurrence contributions. Unsupported remaining credit is zero, using the full published population and weights without normalization. Demonstrated submission violations, unsupported checker capabilities and processing failures stay distinct in your feedback. Use your own earlier feedback to correct demonstrated violations or choose compliant supported representations where possible; never weaken a requirement or fabricate evidence.
+
+Runtime violations after structural/identity admission remain local to their jobs; dependent checks require their original certificates, and independent jobs continue. Missing or malformed files, ambiguous identities or invalid face bindings can prevent meaningful evaluation. Such attempts still consume one slot and pass their errors to the next scheduled revision.
+
+Saved bound checkpoints preserve verified work across later processing failures. Native material comparisons require kernel consistency checks; a kernel failure is not proof of a design mismatch. Curved contact samples alone are not a complete patch certificate. Unsupported cases remain explained zeros in the reported score, with raw physical verdicts unknown.
+
+Protected cancellation, source/input identity, model identity, accounting and spend faults halt the experiment. No same-attempt paid retry or extra attempt is inferred. Numeric score completion does not certify physical feasibility, mesh convergence or universal checker coverage.

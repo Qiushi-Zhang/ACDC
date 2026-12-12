@@ -1,0 +1,23 @@
+{
+  "version": "nominal-assembly-v2",
+  "status": "PROSPECTIVE_COHORT_MODEL",
+  "engineering_rules_unchanged": false,
+  "scope": "Nominal geometry-supported assembly screen, not a validated physical assembly process",
+  "holding": "Ideal external tooling holds each occurrence at its tracked pose during assembly. No grip-force, tipping, tightening-reaction or temporary subassembly retention simulation. Submitted temporary fixtures still require measured collision-free installation and removal.",
+  "threads": "Matched sourced nominal threads are idealized during installation; actual final engagement, seating, bottoming and finite tool access remain required. The insert-tool mandrel diameter equals the selected nominal M2/M3 thread; its shaft and handle retain tools.json dimensions.",
+  "press": "Retain the fixed annular PLA strain/force model and measured elastic insertion corridor. An ideal axial assembly actuator supplies its reported force. No physical press capacity or fixture stress certification is claimed.",
+  "external_mounts": "Base and output test attachments are external boundary conditions. Their assembly tooling is excluded from AS-01; submitted base/output interface geometry remains scored by FR-03/FR-04/HC-04 and fixed-interface FEM checks.",
+  "preserved": [
+    "A1 complete occurrences/joints/final poses",
+    "A2 measured continuous part paths",
+    "A3 measured internal tool entry/working/withdrawal",
+    "A4 measured fits/thread engagement/head seating/bottoming and nominal interference strain",
+    "A5 explicit fixture geometry/removal when used and known controlled poses"
+  ],
+  "excluded": [
+    "Physical grip capacity",
+    "Installation reaction networks",
+    "Actual insert formation, stripping and pullout",
+    "Physical assembly feasibility beyond this nominal model"
+  ]
+}

@@ -1,0 +1,70 @@
+Pipeline134 validation and dependency repair
+
+Status: VALIDATED_SCOPED_OFFLINE. No paid calls, no experiment restart.
+
+General repairs: organizational CAD groups/final PartDesign bodies; rectangular
+trimmed-cylinder contact using actual angular/axial coverage; independent mesh
+copies preserving original CAD; structured necessary-failure dependencies;
+independent dimension measurements; preserved known infeasibility through
+pending/merged sourcing; disclosed insert-tool coordinate convention.
+
+A failure propagates only along a required-PASS dependency. A dependency that
+only needs measurements may still use those measurements despite a NO verdict.
+A validated necessary failure can resolve a binary criterion while other
+measurements remain unknown. Dependent policy zeros retain the failed cause,
+original incomplete result and null physical quantities. Errors, unsupported
+geometry and missing evidence do not become design failures. Partial credits
+remain per occurrence, with unknown contributions explicitly bounded.
+
+Unchanged130D0: all16mechanical criteria decided, no mechanical evaluator errors;
+SRC-01 pending by offline scope; exact total remains null and feasible=false.
+All4originally decided criteria retained. Height72.7mm remains above50mm;
+4rubbing findings retained. Manufacturing16/21parts ->7.2/9.45; functional
+rotation16/20occurrences ->6.88/8.6. Both21printed-body signed FEM solves valid;
+outputC1utilization1.62575335/1.78556652, nominal strengthNO. Part installation
+passes. Tool convention failures remain qualified: original130did not receive
+the far-bore-end convention; new packets now explicitly disclose it. No old
+experiment score or submission is rewritten.
+
+Validation:314controller tests;18native contact cases plus4negatives;5native
+inventory cases; exact meshing/source isolation on67current+484prior bodies.
+Seven OLD-FORMAT COMPONENT support/assembly regressions on the identical133contact and
+dependency implementation preserve every checked outcome/evidence value after
+independent checks-list ordering only. Full134 replay of the CONVERTED101 fixture preserves all16
+mechanical outcomes and all193primitive statuses. Both designs'84stressfields
+independently checked, plus physical torque/anchor/connection coverage and
+35motion witnesses against fresh original CAD. Personal CAD/field/report
+inspection completed after all tests; see inspection_final.json.
+
+Qualification: pinned slicer toolpaths differ for6prior parts despite identical
+meshes/settings/commands apart from output paths. Housing support filament
+783.71987->831.57761mm; per-part verdicts/points unchanged. Differences are
+recorded individually, not discarded or described as exact reproducibility.
+Specific slicer-internal cause was not established.
+
+Limits: actual offline mechanics1738.8058s, prior791.1434s. The unchanged1800s
+production evaluator cap leaves about61s in this observation; paid sourcing
+and end-to-end timing are unverified. No launch readiness claim or cap increase.
+Finite contact/assembly families and nominal linear FEM remain scoped; no
+universal geometry guarantee or calibrated physical certification.
+
+Files: audit.json, replay_comparison.json, deep_prior_comparison.json,
+slicer_variance_audit.json, actual_field_audit.json, final_field_audit.json,
+loadpath_audit.json, motion_audit.json, inspection_final.json, source_audit.json.
+
+Validation layers (clarification following the user's format-change concern):
+1. Native current-format case: unchanged130D0 passes current admission and runs
+   all mechanical groups;16 mechanical decisions. Sourcing was not called.
+2. Converted current-format fixture: original101 CAD is unchanged, but six
+   submission files differ.48 contact declarations were added and12 bearing
+   laws changed from three allowed rotations to the new single-axis law.
+   This is a separate semantic test fixture, not a historical rescore. Its
+   comparison baseline is the SAME converted fixture evaluated under131.
+3. Seven unchanged old-format cases: only legacy support/assembly component
+   regressions;1025 selected jobs. They bypass current policy/typed admission
+   and do not validate the new format, new semantics, or full current scoring.
+Use current-format submissions for future full integration tests. Audit any
+conversion explicitly; never force old scores to match after rule changes.
+See validation_scope.json and fixture_conversion_review.json for exact bindings.
+
+Class/object audit: all10 inspected class/contract/compiler/production-route/FEM-scope files are unchanged from129. Two67-body metadata rename tests preserve193jobs;4invalid class/law cases reject. Manual review of16 changed production files found no case-specific naming exception. Legacy low-level compatibility remains, but production requires the typed contract. See CLASS_OBJECT_REVIEW.txt; no complete renamed CAD/FEM rerun is claimed.

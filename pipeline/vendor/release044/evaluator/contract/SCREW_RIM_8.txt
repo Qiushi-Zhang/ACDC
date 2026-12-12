@@ -1,0 +1,14 @@
+Full FEM release8: measured countersunk screw head rims
+
+A single valid nominal screw solid may have one complete coaxial cylindrical
+shank, one full conical head, and optionally one complete cylindrical rim at
+the large conical end. The rim must match the head radius and meet it exactly.
+Shank/head/rim intervals and the planar outer head boundary are measured in
+the local axis frame. Full head height includes the rim; total length and the
+semantic drive plane use the outermost measured cap, never a fixed offset.
+Declared head/shank faces must bind this profile before tool-path checking.
+Unsupported or incomplete exterior profiles remain adapter gaps, not physical
+failures. Existing nominal screw-drive semantics remain; no socket, thread,
+product identity, material, mass or strength is inferred. All actual tool-path
+sweeps and staging checks remain. FEM loads, supports, 0.6mm mesh, readiness,
+scoring and the separate non-FEM profile are unchanged.

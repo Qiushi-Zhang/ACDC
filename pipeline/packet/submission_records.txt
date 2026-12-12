@@ -1,0 +1,4 @@
+
+NAMING POLICY UPDATE: Read NAMING_POLICY_V1.txt. drive_id/tool_id use exact tools.json keys; no prefixes or aliases. Proven naming violations receive only the documented dependent-criterion policy zeros. Evaluator/numerical/physical capability gaps are not naming violations.
+
+Current lifecycle and handling-unit semantics: read RSS_SUBMISSION_GUIDE.txt.

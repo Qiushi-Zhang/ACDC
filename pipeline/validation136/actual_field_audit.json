@@ -1,0 +1,448 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "sign": 1,
+      "parts": [
+        {
+          "part": "B0",
+          "nodes": 53246,
+          "elements": 241400,
+          "material": "PLA",
+          "max_utilization": 1.075904280384345,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "dd4c52d388fbd2c88d1caeefe097c5e1b4e6bf52fcd2b4652e9742ef0325350a"
+        },
+        {
+          "part": "H0",
+          "nodes": 166938,
+          "elements": 687079,
+          "material": "PLA",
+          "max_utilization": 1.0031617943450246,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "5b56315e9913667e993a097dc50e5d8184a58c9b5e36f9fc34f4348d021c4cf3"
+        },
+        {
+          "part": "F0",
+          "nodes": 19630,
+          "elements": 97125,
+          "material": "PLA",
+          "max_utilization": 0.1682023264367022,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "dd9b95590e7cbf6355971c0458ed2b7bfc28cde2313d40318c5f5b09945dbdaf"
+        },
+        {
+          "part": "S0",
+          "nodes": 21460,
+          "elements": 82890,
+          "material": "PLA",
+          "max_utilization": 0.21589816732200173,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "7025e5504c9e3082f7cfe27485c78598c5a5e608d5615d2f78d8ee5d59ed2fbe"
+        },
+        {
+          "part": "C0",
+          "nodes": 49737,
+          "elements": 248741,
+          "material": "PLA",
+          "max_utilization": 0.557088336256133,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "2eb14e351f32fa7be82434e1f757f0a26bf1bda2eb9b41d52ef937a2758d750f"
+        },
+        {
+          "part": "S1",
+          "nodes": 21451,
+          "elements": 82740,
+          "material": "PLA",
+          "max_utilization": 0.9686277803324511,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "a1f583a29e7377d800bda693f825e04794d57091ab6b0ebec0814c98e470c6e5"
+        },
+        {
+          "part": "C1",
+          "nodes": 37957,
+          "elements": 177976,
+          "material": "PLA",
+          "max_utilization": 1.6257533519878271,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "fdb0f498e279d818305f26def316c4f8c5f228062639f2f65f883878dfd7b5eb"
+        },
+        {
+          "part": "P00",
+          "nodes": 10762,
+          "elements": 37613,
+          "material": "PLA",
+          "max_utilization": 0.40199396362510775,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "13b130060695a00e239c2ed21707a785656196d53e117f674e53a681b7521f18"
+        },
+        {
+          "part": "P00O",
+          "nodes": 2432,
+          "elements": 7236,
+          "material": "PLA",
+          "max_utilization": 0.03784165838091342,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "ea24fdb257bd3f6627a25b77f4589869fe94f2dba291b479a7ef0b0ccf9fd8c3"
+        },
+        {
+          "part": "P00I",
+          "nodes": 910,
+          "elements": 2580,
+          "material": "PLA",
+          "max_utilization": 0.031471299428477185,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "e2a21009c43e362a8808736a0cfb19ddd5bdc3edfe1e85abd176d60ca48b9c5f"
+        },
+        {
+          "part": "P01",
+          "nodes": 10754,
+          "elements": 37584,
+          "material": "PLA",
+          "max_utilization": 0.3004553502078711,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "7baa2b85695dfa08c1f015e0d80eb85ceee0d40df90cc7e519f5dbe9f8e67a49"
+        },
+        {
+          "part": "P01O",
+          "nodes": 2406,
+          "elements": 7141,
+          "material": "PLA",
+          "max_utilization": 0.04196097968136361,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "a3a305d221244665b5784394de6d83ee5c19dd917bb881f9e45ef5e926dbd589"
+        },
+        {
+          "part": "P01I",
+          "nodes": 903,
+          "elements": 2576,
+          "material": "PLA",
+          "max_utilization": 0.03004828348776804,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "18cb32a7f0ac948d61d64fdb618141c475df9d6a1b0d1f00c2e345ef1bc13a6b"
+        },
+        {
+          "part": "P10",
+          "nodes": 10758,
+          "elements": 37615,
+          "material": "PLA",
+          "max_utilization": 0.8356522572043321,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "952095c1c48ea89c055379969263c3bad7a631bb81b9776377dc41299a72a160"
+        },
+        {
+          "part": "P10O",
+          "nodes": 2413,
+          "elements": 7172,
+          "material": "PLA",
+          "max_utilization": 0.1490656048664829,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "080dca82e155f0ea42225e56837d03af68ac0cf2107472d085db897b88dd86ed"
+        },
+        {
+          "part": "P10I",
+          "nodes": 905,
+          "elements": 2570,
+          "material": "PLA",
+          "max_utilization": 0.13149271275286248,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "a03d1d4369f1391f3ee11d72bfae6075f693445fccfe6eb41c1a748f38a83797"
+        },
+        {
+          "part": "P11",
+          "nodes": 10729,
+          "elements": 37469,
+          "material": "PLA",
+          "max_utilization": 0.8815389783490605,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "6b1fc0813387bffef72448ecfd39b357d9e10a660b776c39b8ce6106dcfaee96"
+        },
+        {
+          "part": "P11O",
+          "nodes": 2422,
+          "elements": 7266,
+          "material": "PLA",
+          "max_utilization": 0.13731527667534402,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "54d45d60fb209aba1ff92683733c8aea6baedf3e2eb812f227537608959f8abc"
+        },
+        {
+          "part": "P11I",
+          "nodes": 902,
+          "elements": 2551,
+          "material": "PLA",
+          "max_utilization": 0.12926865194694107,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "2082a97e3b16929339570004df56c3aeb87a6503730bcfd128c07dabdcb52f2f"
+        },
+        {
+          "part": "K0",
+          "nodes": 911,
+          "elements": 2591,
+          "material": "PLA",
+          "max_utilization": 9.610643740859616e-05,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "19d2765ce12c9de34c2136b833ac990b19edcec5ac27f1920cc03c664386a7c7"
+        },
+        {
+          "part": "K1",
+          "nodes": 911,
+          "elements": 2591,
+          "material": "PLA",
+          "max_utilization": 6.062750954402879e-05,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "885c1aad5b093c0a2e54bb77a48e6ece636ed4750a9f565dd38bca3f566f135d"
+        }
+      ],
+      "stress_energy_Nmm": 26.2329837432483,
+      "field_load_work_Nmm": 26.232983743265226,
+      "relative_energy_difference": 6.451850133193774e-13,
+      "full_field_coverage": 21,
+      "nodes": 428537,
+      "elements": 1812506
+    },
+    {
+      "sign": -1,
+      "parts": [
+        {
+          "part": "B0",
+          "nodes": 53246,
+          "elements": 241400,
+          "material": "PLA",
+          "max_utilization": 1.1340733804689063,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "2db497428554b2ec576dbfbee3239b00664590aa961660921d85fce24b0244ad"
+        },
+        {
+          "part": "H0",
+          "nodes": 166938,
+          "elements": 687079,
+          "material": "PLA",
+          "max_utilization": 0.9584135130143284,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "20eec3e037a92799417d9e7cac36f16b3dd1a9eecf1db9316c1a483d2a0dffef"
+        },
+        {
+          "part": "F0",
+          "nodes": 19630,
+          "elements": 97125,
+          "material": "PLA",
+          "max_utilization": 0.14396956845075448,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "a5eccd85789bbae5aae5ac3cfacc663ca28e863d084225b9efe50ccd2ac7f5c8"
+        },
+        {
+          "part": "S0",
+          "nodes": 21460,
+          "elements": 82890,
+          "material": "PLA",
+          "max_utilization": 0.23999795027860685,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "0e16ba0687028912556b6493839220197e89d865874ec1a230ec50019250123e"
+        },
+        {
+          "part": "C0",
+          "nodes": 49737,
+          "elements": 248741,
+          "material": "PLA",
+          "max_utilization": 0.5629473459039707,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "1432e78869c325ff3edc9462e43f20ab70621276dfcb2acfb54a8f4cdc311c67"
+        },
+        {
+          "part": "S1",
+          "nodes": 21451,
+          "elements": 82740,
+          "material": "PLA",
+          "max_utilization": 0.9480666144477418,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "c8b437873d5c5e99fc8fdc431e80c0d632fce2965a831efb8419cdabe4756990"
+        },
+        {
+          "part": "C1",
+          "nodes": 37957,
+          "elements": 177976,
+          "material": "PLA",
+          "max_utilization": 1.7855665229122308,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "15b4d144a660ef79c7eb72fc478098801d94268a8bd4ad398085469f1fe912a1"
+        },
+        {
+          "part": "P00",
+          "nodes": 10762,
+          "elements": 37613,
+          "material": "PLA",
+          "max_utilization": 0.2948494873230316,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "40aa44fe5958ff916078ea00f359c127b534f5235915424fe707054ee559970f"
+        },
+        {
+          "part": "P00O",
+          "nodes": 2432,
+          "elements": 7236,
+          "material": "PLA",
+          "max_utilization": 0.03535626721334358,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "36c6e7b53b2ce1a8e9455182ec63dcd97ea81ccde1bb2cb4493313d00f1f2301"
+        },
+        {
+          "part": "P00I",
+          "nodes": 910,
+          "elements": 2580,
+          "material": "PLA",
+          "max_utilization": 0.03460962110825765,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "b971ddb4808edde2d376d878f94a653ace6e35e601ee3aebd7501dda49ff4d42"
+        },
+        {
+          "part": "P01",
+          "nodes": 10754,
+          "elements": 37584,
+          "material": "PLA",
+          "max_utilization": 0.30984008521466033,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "277de9f0c94abbd045d837ce39f53b8d11fc33fd05f685535c672613df1bd56c"
+        },
+        {
+          "part": "P01O",
+          "nodes": 2406,
+          "elements": 7141,
+          "material": "PLA",
+          "max_utilization": 0.03794636660271656,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "615e882512148ea1faa9d06f638e9816537e078f426f4a1cd7ace979ba822ace"
+        },
+        {
+          "part": "P01I",
+          "nodes": 903,
+          "elements": 2576,
+          "material": "PLA",
+          "max_utilization": 0.03332663257413013,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "d9c4b62eb645013c34a2a6cae17710a8504fd54b6aa0bb4934b4ecafbfcb34ea"
+        },
+        {
+          "part": "P10",
+          "nodes": 10758,
+          "elements": 37615,
+          "material": "PLA",
+          "max_utilization": 0.9670215990351972,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "cc421fa86e13747a92235d3d5284f0781a35c79d4905c0943b0d72a9f2fa4382"
+        },
+        {
+          "part": "P10O",
+          "nodes": 2413,
+          "elements": 7172,
+          "material": "PLA",
+          "max_utilization": 0.13832707997342444,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "3d2b96afc175f7dcaf086e2ed55f87a3e41cd9f37920937f849747f41d96fdb2"
+        },
+        {
+          "part": "P10I",
+          "nodes": 905,
+          "elements": 2570,
+          "material": "PLA",
+          "max_utilization": 0.12952887983866887,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "7ddb75a5ee1227d552fa108e64541b7009e659b72ba4d9d8fddd7fc31adf0034"
+        },
+        {
+          "part": "P11",
+          "nodes": 10729,
+          "elements": 37469,
+          "material": "PLA",
+          "max_utilization": 0.9869931127375743,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "497898ead5a86bf043ec02d019709ab5f82f9789451d05e732d5eea08b2be639"
+        },
+        {
+          "part": "P11O",
+          "nodes": 2422,
+          "elements": 7266,
+          "material": "PLA",
+          "max_utilization": 0.14162610707055553,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "10736fd3edd3f899a6ee29404cc2d436103df7f5e3532a60229768f3fda4051c"
+        },
+        {
+          "part": "P11I",
+          "nodes": 902,
+          "elements": 2551,
+          "material": "PLA",
+          "max_utilization": 0.16491708934573873,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "60f29d0fa0bdef743fad92dd7609cc0ddf9400eb90a00f064c23e45595ba00c6"
+        },
+        {
+          "part": "K0",
+          "nodes": 911,
+          "elements": 2591,
+          "material": "PLA",
+          "max_utilization": 8.917675277889525e-05,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "a584adbc3057e5e88db5e84cc8e86403fc443b8542a77fd7ee7ff5d4f9ea0132"
+        },
+        {
+          "part": "K1",
+          "nodes": 911,
+          "elements": 2591,
+          "material": "PLA",
+          "max_utilization": 0.00011616884432831828,
+          "field": "COMPLETE_FINITE",
+          "stress_identity": "PASS",
+          "field_sha256": "9fcbc3d66049347385ce747a5acebb6ab6d9cc78358eb28afb27c04b7ecff5d7"
+        }
+      ],
+      "stress_energy_Nmm": 26.241354995665468,
+      "field_load_work_Nmm": 26.241354995676204,
+      "relative_energy_difference": 4.0913667526330623e-13,
+      "full_field_coverage": 21,
+      "nodes": 428537,
+      "elements": 1812506
+    }
+  ],
+  "new_solves": 0
+}

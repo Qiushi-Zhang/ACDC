@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "failure_plus_error": "BOUND_POLICY_ZERO_WITH_NULL_STRESS",
+  "error_only": "UNRESOLVED",
+  "no_physics_solve": true
+}

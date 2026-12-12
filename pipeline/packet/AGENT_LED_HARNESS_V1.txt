@@ -1,0 +1,20 @@
+AGENT-LED ENGINEERING HARNESS — DEVELOPMENT048
+
+The evaluator agent commands original reusable engineering tools. Assembly,
+manufacturability, FEM conditions and numerical methods retain their published
+rules. The 17-criterion/100-point benchmark and all approved zero policies remain.
+Native function schemas define the interface; no undocumented JSON envelope.
+
+Published vocabulary interpretation v1: a declared SUPPLIED MOTOR_ROTOR or
+MOTOR_STATOR within the task's exact motor instance pair implies generic MOTOR.
+The published supplied_motor_internal_revolute spelling may select canonical
+supplied_motor for that exact purchased unit and motion query, retaining only
+the originally declared rz freedom. The evaluator records these requested
+interpretations in a separate immutable metadata view; original submissions,
+all CAD and physics remain unchanged. Actual admission/geometry checks still run.
+No other missing physical fact or support constraint can be inferred by this rule.
+
+Agent explanations cite current tool evidence and cannot replace measured values.
+Unsupported models and evaluator defects remain explicit, never fabricated NOs.
+This note describes a new development harness, not retrospective acceptance or a
+guarantee that every possible design can be physically evaluated.

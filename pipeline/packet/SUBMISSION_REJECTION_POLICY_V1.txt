@@ -1,0 +1,17 @@
+REJECTED SUBMISSION OUTCOME — rejected-submission-zero-continue-v1
+
+A final submitted design rejected by deterministic admission checks receives
+0 experiment points and is infeasible for that iteration. The report preserves
+REJECTED_INPUT and the exact rejection reasons; this is not a measured failure
+of each engineering criterion. Engineering measurements not run remain absent.
+
+The iteration counts toward the experiment's fixed number of designs. The next
+design iteration receives the rejected submission and its reasons, including
+all previous feedback. A valid scored design remains the preferred baseline;
+if all prior designs are rejected, use the earliest rejected design as the
+zero-point repair baseline. No manual repair or extra design iteration occurs.
+
+Evaluator crashes, integrity failures, unavailable runtime/transport, and
+unresolved evaluator results are not submission failures and retain their
+raw error status. Under RSS_PRE_EXP_POLICY.txt ordinary failed attempts continue; protected failures halt. Designer resource limits and aggregate provider caps
+are unchanged. No engineering constraints, weights, tolerances or loads change.

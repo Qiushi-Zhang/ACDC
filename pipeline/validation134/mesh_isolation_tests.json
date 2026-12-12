@@ -1,0 +1,408 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "body": "M0",
+      "facets": 2516,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "M1",
+      "facets": 2012,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "B0",
+      "facets": 11648,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "H0",
+      "facets": 18998,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "F0",
+      "facets": 4288,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "S0",
+      "facets": 5084,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "C0",
+      "facets": 7600,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "S1",
+      "facets": 5084,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "C1",
+      "facets": 8104,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P00",
+      "facets": 3816,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P00O",
+      "facets": 4422,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P00I",
+      "facets": 1950,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P01",
+      "facets": 3816,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P01O",
+      "facets": 4422,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P01I",
+      "facets": 1950,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P10",
+      "facets": 3816,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P10O",
+      "facets": 4422,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P10I",
+      "facets": 1950,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P11",
+      "facets": 3816,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P11O",
+      "facets": 4422,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "P11I",
+      "facets": 1950,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "K0",
+      "facets": 1950,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "K1",
+      "facets": 1950,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "R0I",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "R0O",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "R1I",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "R1O",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP00I",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP00O",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP01I",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP01O",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP10I",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP10O",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP11I",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "RP11O",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "A0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "A1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "B1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "B2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "B3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "B4",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "D0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "D1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "D2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "D3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "E0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "E1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "E2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "E3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "J0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "J1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "QP00",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP000",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP001",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP002",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "QP01",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP010",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP011",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP012",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "QP10",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP100",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP101",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP102",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "QP11",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP110",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP111",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "TP112",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    }
+  ],
+  "body_count": 67
+}

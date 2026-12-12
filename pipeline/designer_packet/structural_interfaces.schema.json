@@ -1,0 +1,479 @@
+{
+  "type": "object",
+  "properties": {
+    "profile_version": {
+      "const": "mechascent-v2.0"
+    },
+    "assembly_step_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "a": {
+            "type": "string",
+            "minLength": 1
+          },
+          "b": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mechanism": {
+            "enum": [
+              "interference_fit",
+              "rolling_bearing",
+              "supplied_motor",
+              "bolted",
+              "gear_mesh",
+              "surface_contact",
+              "thread_engagement"
+            ]
+          },
+          "mating_faces": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^.+:Face[1-9][0-9]*$"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "free_dofs": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "tx",
+                "ty",
+                "tz",
+                "rx",
+                "ry",
+                "rz"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "frame": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "x_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "axis",
+              "x_axis"
+            ],
+            "additionalProperties": false
+          },
+          "hardware": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "fit_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "assembly_operation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "relation": {
+            "enum": [
+              "contact",
+              "fixed",
+              "gear_relation",
+              "prismatic",
+              "revolute"
+            ]
+          },
+          "realization": {
+            "enum": [
+              "measured_cylindrical_no_creep_seat",
+              "measured_frictionless_surface",
+              "measured_spur_teeth",
+              "nominal_installed_thread",
+              "published_supplied_motor",
+              "purchased_two_ring_ball_bearing",
+              "verified_screw_and_clamp_stack"
+            ]
+          },
+          "feature_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "a",
+          "b",
+          "mechanism",
+          "mating_faces",
+          "free_dofs",
+          "frame",
+          "hardware",
+          "fit_ids",
+          "assembly_operation_ids",
+          "relation",
+          "realization",
+          "feature_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "nominal_inserts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "face": {
+            "type": "string",
+            "pattern": "^.+:Face[1-9][0-9]*$"
+          },
+          "insertion_axis": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "thread": {
+            "enum": [
+              "M2",
+              "M3"
+            ]
+          },
+          "insert_length_mm": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "installed_offset_mm": {
+            "type": "number",
+            "minimum": 0
+          },
+          "through": {
+            "type": "boolean"
+          },
+          "installation_operation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purchase_unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "receiver_kind": {
+            "enum": [
+              "helical_insert",
+              "native_thread"
+            ],
+            "default": "helical_insert",
+            "description": "Explicit native_thread for a supplied built-in thread; omitted means separately installed helical_insert."
+          }
+        },
+        "required": [
+          "id",
+          "face",
+          "insertion_axis",
+          "thread",
+          "insert_length_mm",
+          "installed_offset_mm",
+          "through",
+          "installation_operation",
+          "purchase_unit"
+        ]
+      }
+    },
+    "installed_screws": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "insert_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "head": {
+            "type": "object",
+            "properties": {
+              "screw": {
+                "type": "string",
+                "minLength": 1
+              },
+              "shank_face": {
+                "type": "string",
+                "pattern": "^.+:Face[1-9][0-9]*$"
+              },
+              "head_face": {
+                "type": "string",
+                "pattern": "^.+:Face[1-9][0-9]*$"
+              },
+              "seat_face": {
+                "type": "string",
+                "pattern": "^.+:Face[1-9][0-9]*$"
+              },
+              "thread": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "screw",
+              "shank_face",
+              "head_face",
+              "seat_face",
+              "thread"
+            ]
+          },
+          "thread": {
+            "type": "object",
+            "properties": {
+              "screw_face": {
+                "type": "string",
+                "pattern": "^.+:Face[1-9][0-9]*$"
+              },
+              "receiver_face": {
+                "type": "string",
+                "pattern": "^.+:Face[1-9][0-9]*$"
+              },
+              "insertion_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "screw_thread": {
+                "type": "string",
+                "minLength": 1
+              },
+              "receiver_thread": {
+                "type": "string",
+                "minLength": 1
+              },
+              "through": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "screw_face",
+              "receiver_face",
+              "insertion_axis",
+              "screw_thread",
+              "receiver_thread",
+              "through"
+            ]
+          },
+          "driver": {
+            "type": "object",
+            "properties": {
+              "drive_id": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Exact case-sensitive key from tools.json/tools; no aliases or prefixes. Invalid identifiers receive scoped naming-policy zeros, not inferred physical failures.",
+                "x-identifier-registry": "tools.json#/tools",
+                "x-invalid-identifier-policy": "registered-naming-criterion-zero-v1"
+              },
+              "tool_id": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Exact case-sensitive key from tools.json/tools; no aliases or prefixes. Invalid identifiers receive scoped naming-policy zeros, not inferred physical failures.",
+                "x-identifier-registry": "tools.json#/tools",
+                "x-invalid-identifier-policy": "registered-naming-criterion-zero-v1"
+              },
+              "envelope": {
+                "type": "object",
+                "properties": {
+                  "tip_radius_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "tip_length_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "shaft_radius_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "shaft_length_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "handle_radius_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "handle_length_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  }
+                },
+                "required": [
+                  "tip_radius_mm",
+                  "tip_length_mm",
+                  "shaft_radius_mm",
+                  "shaft_length_mm",
+                  "handle_radius_mm",
+                  "handle_length_mm"
+                ]
+              }
+            },
+            "required": [
+              "drive_id",
+              "tool_id",
+              "envelope"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "insert_id",
+          "head",
+          "thread",
+          "driver"
+        ]
+      }
+    },
+    "clamp_stacks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "connection_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "screw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "receiver": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 3
+          },
+          "axis": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "thread_faces": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^.+:Face[1-9][0-9]*$"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "contact_faces": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^.+:Face[1-9][0-9]*$"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          }
+        },
+        "required": [
+          "id",
+          "connection_id",
+          "screw",
+          "receiver",
+          "target",
+          "members",
+          "axis",
+          "thread_faces",
+          "contact_faces"
+        ]
+      }
+    }
+  },
+  "required": [
+    "profile_version",
+    "assembly_step_sha256",
+    "connections"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

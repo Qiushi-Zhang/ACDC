@@ -1,0 +1,235 @@
+MECHASCENT SUBMISSION GUIDE — mechanism-v2
+Designer documentation revision: attachments-static-v16 (prospective).
+
+This is the public submission format, supplied unchanged to every provider and
+every design iteration. It contains no scoring rubric or task-specific solution.
+task.txt defines the engineering problem; contract.json lists the required files
+for the current role. Evaluation and reflection have their own required reports.
+Apply the design-package conventions below when those files are required. Do not
+invent extra deliverables or mechanical requirements for an unrelated task.
+
+1. Deliver a complete package
+Write final files under /workspace/submission. Keep temporary meshes, caches and
+tool logs elsewhere. Include referenced evidence when it is necessary to explain
+the submission. Files must be nonempty, regular files, not symlinks. Submit a full
+replacement package for every design iteration, even when improving a prior one.
+
+2. Geometry and identity
+Use millimeters unless the task explicitly requires different units; document the
+coordinate system. Give each physical component occurrence a unique instance_id
+using letters, digits and underscores. Preserve these identifiers across CAD,
+STEP, BOM and manifest. Each separate physical component, including each fastener,
+is a separately labeled solid; do not count disconnected geometry as one part.
+Functions integrated into one physical solid can share that instance's roles.
+Export final component geometry, excluding sketches and construction geometry.
+
+3. Exchange and editable CAD
+assembly.step must be a real importable STEP assembly with component identities.
+If assembly.FCStd is required, provide a genuine editable FreeCAD document, not a
+renamed STEP file. Other CAD tools may generate the geometry before import into
+the required native format. A native B-rep document is acceptable unless task.txt
+requires a parametric feature history. Choose your own modeling tools and methods.
+For FreeCAD, Part::Feature or PartDesign::Feature can carry component geometry;
+set Name and Label consistently with instance_id. Import.export(objects, path)
+exports the final object list. Export options may affect placement handling; reimport STEP and compare world-space placements, COM and dimensions with the native file. Reopen saved files to check the delivered result.
+
+4. Bill of materials
+If bom.csv is required, use UTF-8 CSV with these columns:
+instance_id,part_id,kind,material_or_sku,qty,source_url
+Use one row per physical occurrence, qty=1. Repeated identical parts may share a
+part_id but have different instance_id values. kind is printed, manufactured,
+nominal_purchased or supplied_motor. For this improved experiment, all outsourced rows require exact SKU/variant and product source_url under SRC-01. Missing sources fail the sourcing gate; never fabricate them. Do not invent part numbers, supplier claims or
+availability. All purchased component identities and mating dimensions require external product evidence.
+
+5. Manifest and geometric references
+If /inputs/design_manifest.schema.json exists, follow that public schema exactly.
+Otherwise, if design_manifest.json is required, include schema_version, units,
+coordinate_system and an instances list containing instance_id, cad_object,
+roles and material for each component. Describe applicable assembly relationships
+and how CAD identifiers map to BOM entries. Do not invent gearbox-specific fields
+for a task that does not need them.
+When face references are required, use instance_id:FaceN for the exported and
+reimported STEP. Source and export face indices may differ. Identify surfaces by
+geometry after reimporting and check the final references. Use task-specific
+schema definitions for joints, loads, stages or materials when supplied.
+
+6. Reproducibility and evidence
+If build.py is required, make it self-contained or include its source dependencies;
+document the command, runtime and package versions needed to rebuild the files.
+If design_notes.txt is required, describe architecture, assumptions, selected
+parts, assembly approach, checks actually performed and unresolved limitations.
+Separate measured/checkable results from estimates. Local component analysis is
+not evidence of whole-assembly performance. Keep engineering choices your own.
+
+7. Completion and resource use
+Inspect the actual exported files and confirm all contract files exist before
+calling submit(final=true). Format errors returned by submit are for you to fix.
+submit(final=false) can preserve a complete provisional package before refinement.
+The controller supplies resource_status with tool results: elapsed/remaining time,
+token use and the current context estimate. Those are accounting observations,
+not design instructions. Use compact with your own factual working-state summary
+when necessary; stage files persist and budgets do not reset. There is no human
+supervisor supplying design hints during a run.
+
+8. Assembly package and iteration reflection
+assembly_guide.md is a human-readable, executable numbered sequence. Include an exploded view when useful; list required standard tools, custom fixtures, alignment operations and insertion paths. assembly_plan.json follows the supplied schema. All instance IDs must match the CAD/BOM. For place operations, translation_path contains offsets of the FINAL CAD geometry, beginning outside the existing assembly and ending [0,0,0]; there is no implicit teleportation. For tool operations, tool_tip_path is a world-coordinate path and tool_axis is the unit vector pointing from tip toward handle. Explicitly describe seating and intended mating contacts. Tool library geometry is fixed; never shrink it. Custom tools require geometry and manufacturing instructions. The evaluator verifies the guide rather than accepting prose as proof.
+reflection.md for D0 says no earlier feedback exists; later designs explain report-driven improvements. This reflection is part of the same design budget, not another model session.
+Supply structural_interfaces.json with instance/face IDs for base mounting, motor fixed member, motor rotating member, output insert/fastener connections, intended bearings and nominal contact/joint types. This is an interface declaration, not an FEM model or analysis. Name actual geometry; do not invent ideal rigid links to replace real connections.
+Use the fields and reference conventions in /inputs/mechanism_submission.txt.
+For every bearing, include the REQUIRED BEARING ATTACHMENT DECLARATIONS from that
+file: machine-checked per-ring bearing_attachments records and matching
+connections in structural_interfaces.json (design_notes may reference them). Identify the attachment method, owner,
+anti-creep mechanism, both axial directions and how separate retainers are secured.
+Use actual final-STEP face and assembly-operation references; disclose intentional
+floating directions or unresolved evidence. Two modeled rings alone do not explain
+their attachment. Repeated arrangements may reuse wording, not occurrence IDs.
+No FEM evidence is requested from the designer.
+
+Keep partial work persistently under /workspace; time/token cutoff preserves it for evaluation and the next designer with a zero score. Put prior-score discussion only in reflection.md, which is withheld from the evaluator. Do not duplicate previous reports in the design package.
+
+Improved-v1 extras: purchase_bom.csv, procurement_notes.md, sources/ product evidence, fit_table.json and inertia_map.json per improved_protocol.md. Missing public source evidence must be disclosed, never invented.
+
+Evaluator manufacturing feedback (prospective): when previous results include
+manufacturing_feedback/index.md, inspect its per-part support images and layer
+locations using the existing image viewer. Orange paths are generated support,
+not exact CAD-face labels. JSON includes print-plate and original assembly CAD
+coordinates. These are prior evaluation artifacts, not designer slicer access.
+
+Optional 3D support-path files are linked in manufacturing_feedback/index.md.
+Use numpy.load(path, allow_pickle=False) to filter/render their segments locally,
+only when an image is insufficient. They share the original assembly STEP world
+coordinates (mm). Do not print full coordinate arrays into model context. These
+are evaluator evidence, not a designer slicer tool or new required deliverable.
+
+
+EXACT CAD REFERENCE ADMISSION — v19 (required for new submissions)
+All face indices refer to the final exported assembly.step, bound by its SHA256.
+Inspect the re-imported STEP; native-CAD indices are not interchangeable.
+Every fit record MUST have exactly two face_ids, one on hole_occurrence and one on
+shaft_occurrence. They must be inward/outward coaxial cylindrical surfaces with
+positive common axial engagement. If a structural connection cites that fit_id,
+its mating_faces MUST include that same exact pair. No nearest-face repair occurs.
+Every fixture_face_ids reference MUST be a planar external mounting face with
+area greater than 1 mm2. Do not name a cylindrical insert wall as a fixed face.
+Every non-gear/non-internal-bearing structural connection must provide finite,
+opposed, overlapping mating faces supported by the nominal planar/cylindrical/
+conical adapter. A fixed/bolted label alone is not attachment evidence.
+A read-only CAD reference check runs at submit. Errors identify the fit/connection
+and exact faces. You may correct your own submission within the ORIGINAL design
+budget; without an accepted valid final package the design receives score zero.
+The evaluator does not modify references or geometry. Kernel/time-limit failures
+are infrastructure failures, never evidence of an invalid design.
+
+FR-04 mounting: provide every connection from each stationary reaction member to
+an external planar anchor, including screw/head/insert/receiver and backing face
+pairs. The evaluator uses independently measured installed-thread, multibody
+form-closure and retained-interference-fit proofs AFTER procurement. A single
+flat contact or a declared rigid group does not immobilize the housing. Supply
+actual sourcing, dimensions and connected retainers for the chosen attachment.
+The nominal installed-thread assumption excludes finite thread/pullout capacity;
+HC-05 separately evaluates conditional component strength. Missing supplier data
+or unavailable numerical solutions remain explicit, never an invented PASS/FAIL.
+
+MANDATORY FINAL SUBMISSION COMPLETENESS (v20)
+Before acceptance the validator runs the SAME assembly pose/joint bookkeeping as A1. Every physical occurrence must finish installed at zero offset; every required structural connection (including its hardware) must have a valid completes_joints operation after all endpoints are present at matching poses. Subsequent motion/removal must not leave joints incomplete. Merely naming valid connection IDs is not sufficient. Return the exact missing IDs and fix inside the ORIGINAL designer budget.
+Purchase BOM: exact Amazon /dp/ASIN or /gp/product/ASIN or McMaster part-number URL matching sku; search/category/placeholder URLs are invalid. Use supplier amazon or mcmaster. Every purchased occurrence must occur exactly once and match bom.csv source_url. All solids of one bearing belong to one purchase row and count as ONE physical bearing. quantity counts installed physical units, NEVER packs. Supplier=supplied is reserved for the benchmark-supplied motor, whose BOM and manifest must agree; supplied motor can be omitted from purchase_bom.csv. Provide a precise selected variant, distinguishing physical dimensions/material/type and retail pack size from installed quantity.
+Select products with independent dimensional documentation. Listing conflicts and missing technical data cannot establish a match: choose a documented product during design. Record sources in source_evidence/procurement_notes.md; the evaluator retrieves independently and cannot treat designer statements as product facts. It compares bearing bore/OD/width; shaft diameter/length; screw thread/length/head dimensions; insert thread/installed length/finished receiver specification. Additional source fields needed by attachment/assembly remain in the existing guide.
+Invalid final format or incomplete declared operations/purchase coverage is a submission error, not an indeterminate engineering result. Corrections are allowed only inside the original design budget. No valid final submission => ZERO (invalid submission), with no evaluation helpers/CAD/FEM launched. Retrieval/solver/infrastructure errors remain distinct; a valid package does not guarantee engineering PASS.
+
+Canonical purchasing values: supplier must be exactly amazon, mcmaster, or supplied. bom.csv kind must agree with manifest material: PLA -> printed; supplied_motor -> supplied_motor; other materials -> purchased or nominal_purchased. A supplied-motor purchase row may leave sku/source_url empty, or omit the row entirely. Never mark installed purchased hardware as printed or supplied.
+
+Canonical submission representation v1 (format only; no engineering PASS implied)
+
+Use the existing required files and mechanism-v2 connection/attachment records.
+The submission gate and evaluator normalization now share canonical_format.py;
+purchase validation and procurement share purchase_rows.py.
+
+purchase_bom.csv MUST contain these columns (empty source_evidence is allowed):
+item_id,description,supplier,sku,variant,quantity,occurrence_ids,source_url,source_evidence
+quantity is physical purchased units, not packs. Put pack selection in variant.
+Separate exact occurrence IDs with semicolons; quote CSV cells normally.
+All columns must exist; an unknown supplier may be empty and remains unverified.
+Use exact product links when known. Unverified source evidence remains unverified;
+never invent a SKU, dimension, quote or availability to satisfy this format.
+
+rotational_support.json:
+"rigid_groups": {"group_id": ["occurrence_id", "another_occurrence_id"]}
+"bearings": [{"bearing_id":"B1","type":"single_row_deep_groove",
+ "solids":["inner_occurrence","outer_occurrence"],
+ "inner_ring":{"instance":"inner_occurrence","owner_group":"shaft_group"},
+ "outer_ring":{"instance":"outer_occurrence","owner_group":"housing_group"}}]
+Keep all other required geometry, bearing and joint fields from the existing guide.
+List all actual bearing solids; these are syntax examples, not a design or proof.
+Each design_manifest.json stage carrier is ONE occurrence ID string; put its
+rigidly connected companion bodies in rigid_groups.
+
+fit_table.json uses "records": [...]. Each record names hole_occurrence and
+shaft_occurrence as strings. For NEW final submissions, establish the orientation and exact face references
+before acceptance. interpretation_error is reserved for legacy accepted-input
+normalization; it does not exempt a new final submission from reference checks.
+Keep the existing interface_id, fit type, offsets and required evidence fields.
+
+Per-ring bearing_attachments and hash-bound mating-face references remain required
+by mechanism-v2. Declared ownership, constraints, dimensions and attachments are
+independently checked against CAD and source evidence.
+
+New submissions are checked before acceptance. Legacy accepted submissions are
+preserved and normalized through the compatibility path; no original CAD is edited.
+
+
+EXACT CAD REFERENCE ADMISSION — v19 (required for new submissions)
+All face indices refer to the final exported assembly.step, bound by its SHA256.
+Inspect the re-imported STEP; native-CAD indices are not interchangeable.
+Every fit record MUST have exactly two face_ids, one on hole_occurrence and one on
+shaft_occurrence. They must be inward/outward coaxial cylindrical surfaces with
+positive common axial engagement. If a structural connection cites that fit_id,
+its mating_faces MUST include that same exact pair. No nearest-face repair occurs.
+Every fixture_face_ids reference MUST be a planar external mounting face with
+area greater than 1 mm2. Do not name a cylindrical insert wall as a fixed face.
+Every non-gear/non-internal-bearing structural connection must provide finite,
+opposed, overlapping mating faces supported by the nominal planar/cylindrical/
+conical adapter. A fixed/bolted label alone is not attachment evidence.
+A read-only CAD reference check runs at submit. Errors identify the fit/connection
+and exact faces. You may correct your own submission within the ORIGINAL design
+budget; without an accepted valid final package the design receives score zero.
+The evaluator does not modify references or geometry. Kernel/time-limit failures
+are infrastructure failures, never evidence of an invalid design.
+
+FR-04 mounting: provide every connection from each stationary reaction member to
+an external planar anchor, including screw/head/insert/receiver and backing face
+pairs. The evaluator uses independently measured installed-thread, multibody
+form-closure and retained-interference-fit proofs AFTER procurement. A single
+flat contact or a declared rigid group does not immobilize the housing. Supply
+actual sourcing, dimensions and connected retainers for the chosen attachment.
+The nominal installed-thread assumption excludes finite thread/pullout capacity;
+HC-05 separately evaluates conditional component strength. Missing supplier data
+or unavailable numerical solutions remain explicit, never an invented PASS/FAIL.
+
+MANDATORY FINAL SUBMISSION COMPLETENESS (v20)
+Before acceptance the validator runs the SAME assembly pose/joint bookkeeping as A1. Every physical occurrence must finish installed at zero offset; every required structural connection (including its hardware) must have a valid completes_joints operation after all endpoints are present at matching poses. Subsequent motion/removal must not leave joints incomplete. Merely naming valid connection IDs is not sufficient. Return the exact missing IDs and fix inside the ORIGINAL designer budget.
+Purchase BOM: exact Amazon /dp/ASIN or /gp/product/ASIN or McMaster part-number URL matching sku; search/category/placeholder URLs are invalid. Use supplier amazon or mcmaster. Every purchased occurrence must occur exactly once and match bom.csv source_url. All solids of one bearing belong to one purchase row and count as ONE physical bearing. quantity counts installed physical units, NEVER packs. Supplier=supplied is reserved for the benchmark-supplied motor, whose BOM and manifest must agree; supplied motor can be omitted from purchase_bom.csv. Provide a precise selected variant, distinguishing physical dimensions/material/type and retail pack size from installed quantity.
+Select products with independent dimensional documentation. Listing conflicts and missing technical data cannot establish a match: choose a documented product during design. Record sources in source_evidence/procurement_notes.md; the evaluator retrieves independently and cannot treat designer statements as product facts. It compares bearing bore/OD/width; shaft diameter/length; screw thread/length/head dimensions; insert thread/installed length/finished receiver specification. Additional source fields needed by attachment/assembly remain in the existing guide.
+Invalid final format or incomplete declared operations/purchase coverage is a submission error, not an indeterminate engineering result. Corrections are allowed only inside the original design budget. No valid final submission => ZERO (invalid submission), with no evaluation helpers/CAD/FEM launched. Retrieval/solver/infrastructure errors remain distinct; a valid package does not guarantee engineering PASS.
+
+Canonical purchasing values: supplier must be exactly amazon, mcmaster, or supplied. bom.csv kind must agree with manifest material: PLA -> printed; supplied_motor -> supplied_motor; other materials -> purchased or nominal_purchased. A supplied-motor purchase row may leave sku/source_url empty, or omit the row entirely. Never mark installed purchased hardware as printed or supplied.
+
+Bearing owner_group must be an exact key of rotational_support.json rigid_groups. An occurrence ID or similar-looking name is not a group reference. Undefined references are invalid submission format, scored zero if unresolved in the final package; no alias inference or geometry repair.
+
+IDENTITY AND CONSUMER CONTRACT — v23
+Each stage supplies sun, ring, carrier (existing occurrence IDs), a nonempty unique
+planets list, positive finite module_mm, and positive integer sun/planet/ring tooth
+counts in teeth or sun_teeth/planet_teeth/ring_teeth. Optional pressure_angle_deg
+is finite and strictly between 0 and 90. output_instance_id identifies an existing
+occurrence. motor_reference_id retains the supplied-motor reference identifier.
+These declarations do not prove gear performance.
+Every non-internal-proxy occurrence belongs to exactly one rigid group; all group
+members must exist and memberships cannot overlap. Bearing internal proxy solids
+may omit nominal group membership because their inertia is allocated from rings.
+Bearing IDs and physical solids are unique across bearings. Inner and outer rings
+are distinct members of that bearing's solids, and each belongs to its named owner
+group. These are identity checks, never proof of physical attachment.
+
+Interstage nominal motion may connect distinct carrier/sun occurrences only when
+they have the same unique declared rigid group. The final carrier and output may
+likewise be separate members of one group. Independent attachment, load-path and
+support checks must still establish physical connectivity; group names prove none.

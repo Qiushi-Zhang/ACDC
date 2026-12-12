@@ -1,0 +1,10 @@
+{
+  "version": "assembly-environment-v2-draft",
+  "status": "UNPUBLISHED_PROSPECTIVE_ASSUMPTION",
+  "bench_id": "__benchmark_workbench__",
+  "width_mm": 1000,
+  "depth_mm": 1000,
+  "thickness_mm": 50,
+  "model": "One rigid fixed bench slab, with its top at local z=0 and gravity in local -z. The declared workbench frame is a coordinate choice, not an attachment declaration. All design/tooling contact and paths remain measured.",
+  "excluded": ["Bench compliance and capacity", "Grounding a submitted fixture or design body by declaration", "Friction or preload inferred from touching the bench", "Moving grasps and operation loads"]
+}

@@ -1,0 +1,252 @@
+{
+  "type": "object",
+  "properties": {
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "initial_states": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "presence": {
+            "enum": [
+              "staged",
+              "present"
+            ]
+          },
+          "offset_mm": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          }
+        },
+        "required": [
+          "presence",
+          "offset_mm"
+        ]
+      }
+    },
+    "assembly_units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "purchased",
+              "custom"
+            ]
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "initial_connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "members",
+          "initial_connections"
+        ]
+      },
+      "description": "Declared handling units; purchased motor/ball-bearing units must be verified. Custom components require their preceding assembly operations. Grouping never welds operating joints."
+    },
+    "final_requirements": {
+      "type": "object",
+      "properties": {
+        "occurrences": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "connections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "logical_inserts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "occurrences",
+        "connections",
+        "logical_inserts"
+      ]
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "process_type": {
+            "enum": [
+              "translate",
+              "place",
+              "fasten",
+              "insert_install",
+              "remove",
+              "fixture_install",
+              "fixture_remove",
+              "press_fit"
+            ]
+          },
+          "instances": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "description": "All physical occurrences moving together at the same fixed-orientation translation; list member IDs, not a unit ID. Already assembled components retain individual solids and joints."
+          },
+          "translation_path": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 2,
+            "description": "Complete piecewise-linear world-frame offsets of the submitted final CAD. Whole-body continuous collision checks include every already-present obstacle and receiver. Nominal touching is allowed; actual material penetration is not waived."
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "requires_connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "removes_connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "establishes_connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "contact_interface_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "tool_axis": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "tool_tip_path": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 2
+          },
+          "tool_withdrawal_tip_path": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 2
+          }
+        },
+        "required": [
+          "id",
+          "process_type",
+          "instances",
+          "translation_path",
+          "depends_on",
+          "requires_connections",
+          "removes_connections",
+          "establishes_connections",
+          "contact_interface_ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "resources",
+    "initial_states",
+    "assembly_units",
+    "final_requirements",
+    "operations"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

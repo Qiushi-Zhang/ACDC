@@ -1,0 +1,111 @@
+{
+  "version": "mechascent-typed-170-v1",
+  "operating_motion_model": "explicit-operating-joints-170-v1",
+  "operating_motion_file": "operating_kinematics.json",
+  "fixed_fastening": "Explicit fixed joint plus verified local clamp; nominal operating idealization only, not FEM bond/preload capacity",
+  "bearing_geometry_model": "plain_cylindrical_annuli",
+  "body_classes": [
+    "mechanical_body",
+    "threaded_fastener",
+    "washer_spacer",
+    "bearing_ring",
+    "motor_rotor",
+    "motor_stator"
+  ],
+  "manufacturing": [
+    "printed",
+    "purchased",
+    "supplied"
+  ],
+  "feature_types": [
+    "plane",
+    "cylinder",
+    "cone",
+    "gear_teeth",
+    "thread_receiver",
+    "thread_shank",
+    "drive",
+    "mounting_region"
+  ],
+  "processes": [
+    "translate",
+    "place",
+    "fasten",
+    "insert_install",
+    "remove",
+    "fixture_install",
+    "fixture_remove",
+    "press_fit"
+  ],
+  "ball_bearing_types": [
+    "single_row_deep_groove",
+    "double_row_angular_contact",
+    "four_point_contact"
+  ],
+  "laws": {
+    "interference_fit": {
+      "relation": "prismatic",
+      "free_dofs": [
+        "tz"
+      ],
+      "realization": "measured_cylindrical_no_creep_seat",
+      "geometry": "coaxial cylindrical faces; positive engagement; fit check",
+      "stress": "seated_no_creep_sliding_cylinder"
+    },
+    "rolling_bearing": {
+      "relation": "revolute",
+      "free_dofs": [
+        "rz"
+      ],
+      "realization": "purchased_two_ring_ball_bearing",
+      "geometry": "verified plain cylindrical annuli, flat ends, equal axial intervals, protected radial separation and purchased unit",
+      "stress": "ideal_ball_bearing_revolute"
+    },
+    "supplied_motor": {
+      "relation": "revolute",
+      "free_dofs": [
+        "rz"
+      ],
+      "realization": "published_supplied_motor",
+      "geometry": "verified supplied rotor/stator unit and axis",
+      "stress": "supplied_motor_revolute"
+    },
+    "bolted": {
+      "relation": "contact",
+      "free_dofs": null,
+      "realization": "verified_screw_and_clamp_stack",
+      "geometry": "thread/head and every adjacent clamp face checked",
+      "stress": "resolved_thread_head_backing_patches"
+    },
+    "gear_mesh": {
+      "relation": "gear_relation",
+      "free_dofs": null,
+      "realization": "measured_spur_teeth",
+      "geometry": "measured teeth, centers, module and signed finite flanks",
+      "stress": "finite_flank_pitch_normal"
+    },
+    "surface_contact": {
+      "relation": "contact",
+      "free_dofs": null,
+      "realization": "measured_frictionless_surface",
+      "geometry": "actual plane/cylinder/cone contact; positive gap carries no load",
+      "stress": "measured_seated_contact"
+    },
+    "thread_engagement": {
+      "relation": "fixed",
+      "free_dofs": [],
+      "realization": "nominal_installed_thread",
+      "geometry": "exact installed screw/receiver pair and engagement",
+      "stress": "nominal_bonded_thread_engagement"
+    }
+  },
+  "operational_domain": "Two coaxial common-world-Z spur planetary stages; arbitrary positive planet population per stage",
+  "path_domain": "Piecewise linear translations at fixed submitted orientation; explicit tool approach/work/withdrawal",
+  "fem_domain": "Nominal linear seated-contact metric; printed bodies elastic, purchased/supplied bodies rigid load-transfer intermediaries",
+  "exclusions": [
+    "split/slit retainers and circlips/snaprings",
+    "roller bearings",
+    "undeclared friction/preload",
+    "unimplemented elastic/rotational assembly trajectories"
+  ]
+}

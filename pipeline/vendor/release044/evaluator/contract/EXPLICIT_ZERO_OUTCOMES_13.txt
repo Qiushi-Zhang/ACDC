@@ -1,0 +1,31 @@
+EXPLICIT SCORE OUTCOMES / full-fem.13
+
+User-authorized reporting policy, 2026-11-24:
+Invalid submissions score zero overall with the actual rejection reason. A
+criterion lacking a complete supported certificate contributes zero by policy,
+with a specific reason and its original evaluation status retained. Existing
+occurrence partial credit keeps every verified passing occurrence; unknown
+occurrences contribute zero. The original certificate is never changed to NO.
+
+engine/outcome_policy.py projects a strict raw/report pair into a separately
+bound numerical score report. Its schema is explicit-unverified-zero-v1. It
+binds both original reports and the scoring profile, validates finite arithmetic,
+retains engineering versus policy decisions and distinguishes score_complete
+from evaluation_complete. A numeric policy score does not certify engineering
+feasibility or successful completion of every test. For FEM errors/not-run,
+physical_strength_verdict remains null. Verified AS-01 failure retains its
+previous HC-05 policy zero. No physical thresholds, loads, supports, meshes,
+weights or nominal models change under this reporting policy.
+
+The 17-criterion100-point and non-FEM93.8-point profiles keep their allocations.
+A controller may stop the authorized up-to-ten-total-design continuation early
+only when a valid design has a complete evaluation, not merely because all
+numeric policy contributions have been assigned. Original online feedback and
+attempts are preserved; retrospective policy projections are labeled separately.
+
+Bounded agent interpretation is permitted for ambiguous evidence or model
+attributes. The controller owns the call and cumulative budget. Proposal
+validation must bind the exact evidence/source/release and enforce existing
+physical laws; an agent cannot invent measurements or supplier facts, edit
+geometry, insert support, change mesh or score, or waive numerical checks.
+A diagnostic suggestion alone is advisory and cannot produce a physical result.

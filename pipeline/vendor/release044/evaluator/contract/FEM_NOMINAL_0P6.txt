@@ -1,0 +1,134 @@
+CURRENT SCORING/READINESS: INDEPENDENT_FEM_AND_EXPLAINED_ZERO_V1.txt supersedes inherited assembly-skip statements. Perform early installed-state boundary/load screening and give valid complete stress its normal allowable-based credit.
+
+CURRENT DEVELOPMENT POLICY: nominal-linear-stress-v1, explicitly authorized 2026-11-25.
+See NOMINAL_LINEAR_STRESS_V1.txt. This replaces deformation score gating only.
+
+FULL-FEM.11 UPDATE: see contract/GENERAL_SEATED_FEM_11.txt (or GENERAL_SEATED_FEM_11.txt in this directory). Unloaded rigid modes are now handled by a validated quotient solve; all fixed physical constants, partial-credit and assembly-failure score policy remain. Conditional diagnostics do not rewrite frozen results.
+
+MECHASCENT V2 — FULL BENCHMARK / full-fem.dev-nominal-stress.1
+
+Scope benchmark: all seventeen criteria, 100 points without normalization.
+Scope benchmark_no_torque is preserved: sixteen criteria, 93.8 points; no FEM.
+The full scope inherits every non-FEM input and criterion in FULL_NON_FEM.txt,
+with HC-05 added at 6.2 points. Its historical FEM exclusion applies only to
+benchmark_no_torque. The earlier nominal reversible installation conventions
+remain geometry conventions; they do not establish force, preload or strength.
+
+Submission format is unchanged. No designer mesh, load allocation or certificate
+is accepted. CAD/occurrences, fits, installed hardware, assembly paths, support,
+measured gear geometry/motion and external mounting are independently evaluated
+in the current worker. Only supported mechanical prerequisites authorize FEM.
+Unrelated dimensional, manufacturing, purchasing or objective failures do not by
+themselves erase a valid HC-05 result. A verified AS-01 failure assigns HC-05 zero by the user-authorized scoring
+policy in ASSEMBLY_FAILURE_SCORING_9.txt. FEM is not run and physical strength
+remains unmeasured. Other failed/unresolved mechanical prerequisites retain
+their existing explicit outcomes; no physical strength failure is inferred.
+
+HC-05 is a fixed-resolution nominal linear stress metric, NOT a converged stress
+or physical strength certification. Uniform nominal target 0.6 mm for EVERY
+non-motor physical product solid, including screws and bearing-ring proxies.
+No role-specific mesh overrides. C3D4 first-order tetrahedra; unaveraged element
+stress; MinCircleNodes=48 and conformity can produce smaller actual elements.
+A single resolution does not establish mesh convergence. No hotspot smoothing,
+element deletion or post-result changes to allowables are permitted.
+
+Apply +0.119375 and -0.119375 N m to the supplied motor rotor, with equal opposite
+stator torque. The exact supplied MAD5008EEE240KV rotor/stator is rigid, has one
+internal five-constrained-DOF revolute relation and free rz, and has no internal
+stress field. Full-format material supplied_motor, the canonical supplied_motor
+connection and its verified supplied_motor_internal_revolute alias are supported.
+An omitted motor.model retains the published task default. An arbitrary solid
+cannot acquire this exemption by its name, material label or unsupported role.
+
+Fix xyz only on the four measured base insert-hole faces and four measured output
+insert-hole faces. External mounting checks bind actual receiver ownership and
+screws to these faces. External plates/screws are ideal anchors, not scored FEM
+solids. Logical helicoils/native threaded receivers add no fictitious coil solid.
+Every other physical product occurrence requires a complete stress field in both
+load cases. The native CAD/STEP match and original input hashes remain required.
+
+Materials (MPa): PLA E=2000, nu=.35, allowable tension12, compression20, shear8;
+steel E=200000, nu=.3, von Mises200; aluminum E=69000, nu=.33, von Mises80;
+brass E=100000, nu=.34, von Mises80. PLA utilization is the maximum of tensile
+principal/12, compressive principal/20, and maximum shear/8. Other materials use
+von Mises/allowable. These are fixed nominal benchmark constants.
+
+Contact laws: ideal no-creep cylindrical fit constrains tx,ty,rx,ry,rz, leaving tz;
+deep-groove bearing internal ties constrain translations only; mean thread
+engagement is bonded in six DOFs; countersunk head/seat constrains tx,ty,tz,rx,ry,
+leaving rz; backing planes constrain mean normal translation and two tilts;
+measured axial stops constrain mean axial displacement bilaterally. Finite tooth
+flank patches at measured pitch geometry carry one compressive normal relation
+per pair, with the opposite flank selected for the opposite torque sign.
+For keyed_snap_fit and split_ring_groove, a current-worker measured installed
+form-closure certificate and resolved reversible-installation model are required.
+The evaluator independently extracts every opposing positive-area planar or
+common-Z cylindrical contact between the two occurrences. Planar contacts couple
+mean normal translation and two transverse tilts; cylindrical contacts couple
+mean radial translations and transverse tilts at an on-axis reference point.
+Tangential sliding and axis spin are not bonded. A keyed assembly can restrain
+these motions through differently oriented measured contacts, never its name.
+Finite planar footprints (including non-horizontal faces) and rectangular
+angular/axial cylinder trims are integrated on the 0.6 mm mesh. Irregular curved
+trims remain explicit adapter gaps. Contact area agreement is checked to 8%.
+These are seated, bilateral, frictionless mean-contact conventions, not an
+installation-stress, snap-opening, friction, preload or nonlinear retention model.
+The clip/snap solids retain their full elastic fields; they are not rigid welds.
+
+All elastic body DOFs are retained through algebraic domain condensation. Free
+body gauges are global unknowns, not invented restraints on floating bodies.
+
+The tested geometry family is common world-Z/origin, two-stage straight-flank
+spur planetaries, annular bearing proxies and measured planar axial stops.
+This is evaluator coverage, not a prohibition on other legitimate designs.
+Unknown joints, axes, contact laws or unsupported geometry remain capability
+gaps; no implicit welds, fixture restraints or physical verdicts are invented.
+
+Numerical validity: relative interface/nodal/rigid equilibrium, global force,
+moment and energy residuals <1e-5; mesh/CAD volume error <=4%; stop area error
+<=8%; compressive gear forces >=-1e-7 N. Deformation warnings report body
+rotation >=0.1 rad or elastic displacement/body span >=5%. They do not block
+nominal stress scoring and are not calibrated physical error bounds. Per solid resource
+caps are 360000 nodes and 1800000 tetrahedra; numerical solve address space8GiB;
+one numerical thread. Resource exhaustion, singularity, missing/empty patches,
+missing/extra part coverage or invalid residuals are evaluator errors/null score.
+
+When AS-01 does not trigger the existing assembly-failure policy zero, HC-05
+YES/6.2 requires complete numerically valid fields in both signed torque cases
+and every element's utilization <=1. NO/0 requires complete numerically valid
+fields in both cases and at least one utilization >1. Deformation warnings do
+not change this nominal model verdict or score. The same linear stresses and
+scaled-load diagnostics remain visible, including their model limitations.
+Physical strength certification, real-world calibration and mesh convergence
+are not implied. Execution/numerical failures and incomplete stress fields
+still remain unscored, never converted into engineering NO.
+
+Limitations retained: bilateral seated contact, ideal no-creep/bonded transfer,
+no contact opening/slip or preload, no rolling-element/Hertz/thread-root/insert
+pullout detail, isotropic PLA, no print anisotropy, fatigue or residual stress,
+one seated phase per torque sign, no full-rotation contact analysis. Numerical
+checks and passing regression fixtures do not establish universal correctness.
+
+Catalog facts are interpreted by bounded GPT-6-Astra HIGH calls on independent
+supplier snapshots. Programmatic checks bind source hashes, quotes, exact stock
+selection and unit membership. Stock length is not finished CAD length. Missing
+supplier mass or dimensions, unmodeled stock modifications and undefined motion
+inertia remain explicit unresolved findings. They cannot be replaced by guessed
+facts, zeros or a normalized partial total.
+
+Nominal screw modification convention
+------------------------------------
+An optional screw_schedule.csv binds instance_id, stock_length_mm and
+finished_overall_length_mm. If a screw is shortened, add modification with exact
+value distal_shank_cut. The complete file is input-hashed. Stock selection is
+verified against independently sourced length, shank/head dimensions, drive and
+material. The evaluator measures the finished straight cylindrical shank,
+unchanged countersunk head and full planar distal disk. Stock must be longer;
+the cut must leave a positive shank. A declaration/CAD contradiction is invalid
+input; unsupported geometry or missing source facts is unresolved, not a pass.
+The nominal threaded-shank and separately checked installed engagement models
+remain in force. This convention assumes an ideal deburred square cut, excludes
+machining loads, heat, burrs, thread-start damage and corrosion/coating changes,
+and does not certify a real manufacturing process. Procurement counts the stock
+unit once; product mass and FEM use the finished CAD. Other modifications require
+a tested adapter. No submitted CAD is modified by the evaluator.

@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "sign": 1,
+      "relative_displacement_error": 3.0130340998359087e-15,
+      "rigid_anchor_reaction": [
+        -8.881784197001259e-17,
+        -0.9999999999999999,
+        -7.410487247973007e-20,
+        -1.6643116207416737e-29,
+        -6.603590784912683e-17,
+        -0.1999999999999999
+      ],
+      "printed_elastic_body": "arbitrary_B",
+      "rigid_bodies": [
+        "generic_1",
+        "named_like_a_bearing"
+      ],
+      "quotient_certificate": {
+        "rank": 12,
+        "nullity": 0,
+        "null_residual": 0.0,
+        "null_load_norm": 0.0,
+        "null_load_relative": 0.0,
+        "load_compatible": true,
+        "interface_relative_residual": 1.4071386001851733e-15,
+        "rigid_equilibrium_relative_residual": 3.645374508272594e-16,
+        "gauge_coordinate_residual": 0.0,
+        "gauge_interface_variation": 0.0,
+        "gauge_work_variation": 0.0,
+        "independent_constraints": 12,
+        "physical_constraints_added": 0,
+        "displacement_unique": true,
+        "interpretation": "Conditional seated stress; free-mode coordinates are a numerical gauge, not physical supports"
+      }
+    },
+    {
+      "sign": -1,
+      "relative_displacement_error": 3.0130340998359087e-15,
+      "rigid_anchor_reaction": [
+        8.881784197001259e-17,
+        0.9999999999999999,
+        7.410487247973007e-20,
+        1.6643116207416737e-29,
+        6.603590784912683e-17,
+        0.1999999999999999
+      ],
+      "printed_elastic_body": "arbitrary_B",
+      "rigid_bodies": [
+        "generic_1",
+        "named_like_a_bearing"
+      ],
+      "quotient_certificate": {
+        "rank": 12,
+        "nullity": 0,
+        "null_residual": 0.0,
+        "null_load_norm": 0.0,
+        "null_load_relative": 0.0,
+        "load_compatible": true,
+        "interface_relative_residual": 1.4071386001851733e-15,
+        "rigid_equilibrium_relative_residual": 3.645374508272594e-16,
+        "gauge_coordinate_residual": 0.0,
+        "gauge_interface_variation": 0.0,
+        "gauge_work_variation": 0.0,
+        "independent_constraints": 12,
+        "physical_constraints_added": 0,
+        "displacement_unique": true,
+        "interpretation": "Conditional seated stress; free-mode coordinates are a numerical gauge, not physical supports"
+      }
+    }
+  ]
+}

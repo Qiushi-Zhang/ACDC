@@ -1,0 +1,50 @@
+{
+  "status": "COMPLETE_SCOPED",
+  "reviewed_utc": "2026-11-30T05:55:37.335312+00:00",
+  "reviewer": "Supervising assistant: direct review after all seven component regressions and both current-format mechanical replays completed",
+  "personally_viewed": [
+    "inspection_sections.png",
+    "inspection_actual130_fields.png",
+    "inspection_prior101_fields.png"
+  ],
+  "input_geometry": {
+    "actual_run": "130 D0 unchanged STEP/native CAD",
+    "step_sha256": "0038948ccbb4659bb5f38a98747ed8940b0ba8be30f607ca919e0c84c5c50670",
+    "native_sha256": "85bebcaa35a5affb7e68f5af1085deaf411088fb887af7a146ae76ec85b9c909"
+  },
+  "findings": [
+    "Original CAD sections show the partial carrier/cap cylindrical patch and edge-intersecting base recess. Inventory has 67 valid product solids; organizational native groups are not extra product material.",
+    "C0:Face24/K0:Face4 contact is a partial arc, not a full annulus: radius2.5mm, axial length1mm, area4.63647609mm2. Whole-patch normal-velocity proof and35 independent motion witnesses preserve opening/sliding/spin without invented restraints.",
+    "Part installation passes. Tool checking examines all operations and records40 anchor convention failures; those are not physical collision evidence, and original130 did not receive this now-disclosed convention.",
+    "Four rubbing findings remain at C0:Face26/J1:Face3, C0:Face26/K1:Face3, F0:Face12/J0:Face3, F0:Face12/K0:Face3.",
+    "Current 72.7mm height exceeds50mm; manufacturing16/21 and rotation16/20 preserve genuine failures and partial credit.",
+    "Actual and converted fixture each have two valid signed21printed-body solves. Independently checked84 fields and declared load paths/anchors. Current C1 utilizations1.6257533519878271/1.7855665229122308; converted fixture output3.195203805567759/3.244257438323936. These are nominal measured strength failures, not unsolved-FEM policy zeros.",
+    "Original base/output face anchors and121 declared connections are accounted for; physical input torque119.375Nmm/output1910Nmm restored from documented coordinate scaling. No extra physical restraints added by this repair.",
+    "Current-format and legacy tests have different purposes. Converted101 adds48contacts and changes12bearing laws; it is not an equivalent historical submission. Seven original legacy cases validate shared support/assembly components only.",
+    "Pinned slicer amounts vary for six converted-fixture parts with identical mesh/settings inputs. All differences retained; verdicts and points unchanged. Specific internal cause remains undetermined."
+  ],
+  "additional_production_defects_found_in_reviewed_scope": [],
+  "limitations": [
+    "Finite tested surface/trim and assembly families only.",
+    "Nominal linear fixed0.6mm FEM, not calibrated physical certification; large-rotation diagnostic retained.",
+    "SRC-01 not run offline; no total score claimed.",
+    "Current mechanics1738.8s vs production1800s cap; paid sourcing/runtime headroom not validated.",
+    "Neither old-format regressions nor two current-format cases establish arbitrary-design coverage."
+  ],
+  "evidence_sha256": {
+    "inspection_geometry.json": "ea7e259ba88c11607362596ec6530138ac152aeddf97b982ba7695e3ee74d51b",
+    "inspection_sections.png": "2686807325129f8cc8c34fed756f55263ffdfba3628a2b1b52587b84908a2f14",
+    "inspection_actual130_fields.png": "f6f500ce3815052a4ddb540b6f1886cee80d2b11842610cea50cb7a8766a11ba",
+    "inspection_prior101_fields.png": "da5d1edcdd4aa8f85f1389bd41b10e8a153bf2d34e927d329660b64f51de1c85",
+    "actual_field_audit.json": "448d888b5415e50024921b2cb84f3b1957fc1dde1464f8b1d4d658efada505b0",
+    "final_field_audit.json": "a2fb3e26b81cd1bbc6275e88fd8293b4bf147ac459695a0c96642b37a5d0c47a",
+    "loadpath_audit.json": "1d3071ef404017ae91d3d827dcdadbabbdf29de6393bd6ee6d4b6ad82dd695aa",
+    "motion_audit.json": "309614e8c89b1445bf882bedfac349f6c5df81ec47899f4d7f568099b207ff1f",
+    "replay_comparison.json": "7ee37487a016a1c6e2a5272785d7f251ec802746badb3552809afcab9c01da1d",
+    "deep_prior_comparison.json": "5a9bf30442c51cc8e16f54e24f9042b4d2f8c7b921f785769e8c18c51f4e664d",
+    "slicer_variance_audit.json": "5279635ea6912fe883156eeea572990c3593af388c8e585697d3b89f627d3957",
+    "validation_scope.json": "8758138f6cb31af8f86b7ea4afcf989c0a22dd7c3e34289e3d5b791643f51fad",
+    "fixture_conversion_review.json": "999c251c9c36ed13ed3c491d33b0d64b55b2fbb89469f6327a28234d730860a5"
+  },
+  "legacy_component_summary_sha256": "86c9e51dd1cbef7babe218ca866fcbd7c81be6955e0a0d1fa307ad4aa9227b45"
+}

@@ -1,0 +1,94 @@
+--- 206p/vendor/release044/evaluator/engine/prismatic_cover.py
++++ 206q207-cache/vendor/release044/evaluator/engine/prismatic_cover.py
+@@ -151,8 +151,63 @@
+     return None
+ 
+ 
++# Reuse only already certified slab construction, never an unverified proposal.
++# A second cone-refinement pass previously repeated every slice, union and
++# containment construction even when the source bytes were identical.
++_base_covers=[]
++def _base_fingerprints(entries):
++    from assembly_geometry import fingerprint
++    return [(fingerprint(profile),fingerprint(prism),fingerprint(piece))
++            for lo,hi,profile,prism,piece in entries]
++
++def _remember_base(shape,entries,meta):
++    from assembly_geometry import fingerprint
++    import copy
++    _base_covers.append((fingerprint(shape),entries,_base_fingerprints(entries),copy.deepcopy(meta)))
++    if len(_base_covers)>4:_base_covers.pop(0)
++
++def _find_base(shape):
++    from assembly_geometry import fingerprint
++    from outcomes import IntegrityFailure
++    key=fingerprint(shape)
++    for source_hash,entries,hashes,meta in reversed(_base_covers):
++        if key==source_hash:
++            if _base_fingerprints(entries)!=hashes:
++                raise IntegrityFailure('INTEGRITY_HALT cached certified slab mutation')
++            return entries,meta
++    return None
++
++def _refine_base(shape,entries,meta):
++    import copy
++    slabs=[];evidence=[]
++    for (lo,hi,profile,prism,piece),oldrow in zip(entries,meta['slabs']):
++        row=copy.deepcopy(oldrow);errors=[]
++        cone=conical_enclosure(shape,piece,lo,hi,errors,maximum_volume=float(prism.Volume))
++        if cone is not None and cone[0].Volume<prism.Volume:
++            solid,params=cone
++            slabs.append((lo,hi,params,solid))
++            row.update(cover_volume_mm3=solid.Volume,uncovered_mm3=0.,
++                       method='verified-conical-enclosure',parameters=params)
++        else:
++            slabs.append((lo,hi,profile,prism))
++        row['candidate_errors']=row.get('candidate_errors',[])+errors
++        row['certified_base_reused']=True;evidence.append(row)
++    # Recheck the full original body after every replacement. Reuse never
++    # relaxes the exact source-containment or final continuous-sweep proof.
++    residual=clone(shape)
++    for _,_,_,prism in slabs:residual=residual.cut(prism)
++    missing=material(residual)
++    if missing>0:raise ValueError('Whole source body not covered: '+str(missing))
++    _find_base(shape) # detect native mutation of any reused certificate
++    return slabs,dict(source_volume_mm3=shape.Volume,whole_uncovered_mm3=missing,
++                      slabs=evidence,certified_base_reused=True)
++
++
+ def cover(shape,optimize_cones=False):
+     """Build axial slabs; generic rectangular supersets are a safe fallback."""
++    if optimize_cones:
++        base=_find_base(shape)
++        if base is not None:return _refine_base(shape,*base)
+     bb=bounds(shape,include_shape_tolerance=False)
+     # Native vertices delimit ordinary straight/conical CAD transitions. They
+     # are only candidate breakpoints: containment, not this list, proves cover.
+@@ -162,7 +217,7 @@
+     # levels rather than asking the kernel for a sub-tolerance box. The two
+     # outer bounds and subsequent per-slab/full-body containment stay binding.
+     levels=axial_levels(raw,bb.ZMin,bb.ZMax,tolerance)
+-    slabs=[];evidence=[]
++    slabs=[];evidence=[];base_entries=[]
+     for lo,hi in zip(levels,levels[1:]):
+         if hi<=lo:continue
+         cutbox=Part.makeBox(bb.XLength+2,bb.YLength+2,hi-lo,A.Vector(bb.XMin-1,bb.YMin-1,lo))
+@@ -224,6 +279,7 @@
+         profile=profiles[-1];residual=material(piece.cut(prism))
+         if residual>0:raise ValueError('Rebuilt profile does not cover its source slab')
+         slabs.append((lo,hi,profile,prism))
++        if not optimize_cones:base_entries.append((lo,hi,profile,prism,piece))
+         evidence.append(dict(lo_mm=lo,hi_mm=hi,source_volume_mm3=piece.Volume,
+                              cover_volume_mm3=prism.Volume,uncovered_mm3=residual,method=method,candidate_errors=errors))
+     # Independent global containment protects against missing axial intervals,
+@@ -232,7 +288,9 @@
+     for _,_,_,prism in slabs:residual=residual.cut(prism)
+     missing=material(residual)
+     if missing>0:raise ValueError('Whole source body not covered: '+str(missing))
+-    return slabs,dict(source_volume_mm3=shape.Volume,whole_uncovered_mm3=missing,slabs=evidence)
++    meta=dict(source_volume_mm3=shape.Volume,whole_uncovered_mm3=missing,slabs=evidence)
++    if not optimize_cones:_remember_base(shape,base_entries,meta)
++    return slabs,meta
+ 
+ 
+ def axial_levels(raw,lo,hi,tolerance):

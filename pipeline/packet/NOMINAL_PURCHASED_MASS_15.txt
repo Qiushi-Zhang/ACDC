@@ -1,0 +1,44 @@
+Nominal purchased-hardware mass and inertia — release full-fem.15
+
+The user authorized treating purchased hardware as aluminum so that the mass
+and inertia metrics do not depend on supplier mass listings. This is a change
+of benchmark convention, not a newly verified fact about supplier products.
+
+For these two metrics only, every represented purchased hardware occurrence
+uses its measured submitted CAD volume and center-of-mass inertia tensor with
+the fixed benchmark density 0.0027 g/mm3 (2700 kg/m3). This includes screw and
+bearing-ring representations. Do not split a catalog bearing mass 50/50: each
+ring contributes its own CAD volume and tensor. Unrepresented bearing balls,
+cages, seals and other internals are not reconstructed or silently added.
+
+A purchased insert represented only in structural metadata uses the existing
+nominal inertia cylinder: radius = nominal metric thread diameter / 2, length
+= insert_length_mm, axis = insertion_axis, and center = the existing measured
+receiver-face/installed-offset placement. Its mass is density*pi*radius^2*length.
+This solid thread-envelope cylinder is an explicit proxy, not actual helical
+insert material. A native threaded feature is not a separate purchased insert.
+
+Custom printed parts retain their published material densities. The supplied
+motor is not purchased hardware: its fixed benchmark mass remains 131 g once,
+and its internal inertia stays excluded. External fixture screws are excluded
+from actuator mass as before. Every purchased logical/physical identity must
+still map exactly once; malformed or incomplete inventories are not repaired
+by assigning a density.
+
+SO-MASS is computed independently of source identity and operating motion.
+Each occurrence's geometric mass and COM inertia can be reported under this
+convention. SO-INERTIA remains the existing output-referred, phase-averaged
+operating inertia, requiring independently verified motion and owner mapping.
+Do not replace it silently with static polar inertia about an arbitrary axis,
+assign a motion rate, or grant a restraint. Missing motion remains an explicit
+policy zero with its reason, never a measured physical failure.
+
+Results must label mass and inertia as nominal aluminum CAD estimates.
+Supplier unit mass is optional source evidence under this rule, so its absence
+does not block SRC-01. Sourcing identity, purchased dimensions, actual material
+conformity, physical support,
+assembly and FEM are separate checks. This convention changes no CAD, FEM
+material/stress limit, torque, support, nominal 0.6 mm mesh, numerical check,
+criterion weight or feasibility rule. It does not certify actual mass/inertia.
+Final comparative scores use one common release; original online feedback and
+all earlier reports remain immutable.

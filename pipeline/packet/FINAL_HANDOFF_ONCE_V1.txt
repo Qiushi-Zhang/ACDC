@@ -1,0 +1,5 @@
+FINAL HANDOFF ONCE — final-handoff-once-v1
+
+submit(final=false) is an optional, recommended provisional format check; its reported errors may be corrected within the same design budget. submit(final=true), or an ordinary final answer, ends the designer stage and freezes the current files exactly, including incomplete or invalid submissions. Acceptance of this hand-in means receipt of files only, not engineering acceptance. Deterministic evaluator admission rejection gives an explained benchmark score0 and feedback to the next configured design. Do not keep resubmitting after final hand-in. Errors in evaluator execution, storage, integrity or transport remain errors and are not converted into design failures. No geometry or physical rules change.
+
+See RSS_SUBMISSION_GUIDE.txt for the exact limits of provisional acceptance. RSS_PRE_EXP_POLICY.txt governs reported credit and ordinary-error continuation.

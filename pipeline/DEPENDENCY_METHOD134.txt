@@ -1,0 +1,71 @@
+Pipeline134 dependency method — validated scoped offline
+
+A prerequisite has two different meanings:
+1. Required to PASS: a proved failure is sufficient to refuse the dependent
+   requirement. Example: a local load-bearing connection violates the nominal
+   installed-state law, so the nominal strength benchmark receives policy zero.
+2. Required MEASUREMENT: the values/model must exist, but its benchmark verdict
+   need not be YES. Example: a wrong target ratio can still supply a measured
+   transmission model; unwanted operating motion can coexist with a solvable
+   externally anchored strength model.
+
+The implementation does not propagate every earlier NO to every later check.
+It follows the actual requirement and keeps independent branches running.
+
+Binary conjunction: all required YES -> YES. At least one valid necessary NO
+-> NO, even if an independent subcheck remains unknown. Otherwise -> unresolved.
+The record retains required jobs, failed witnesses, unknown jobs, and coverage.
+A corrupt/stale/missing certificate cannot provide a failure witness.
+
+Downstream policy zero: the producer identifies the missing required
+measurement by structured dependency IDs. The evaluator follows those IDs to
+verified design failure roots, records their hashes and original rows, and
+retains the original incomplete criterion. Stress/inertia remain null.
+No human-readable reason-string matching authorizes the new projection.
+
+Per-criterion consumption:
+HC-02: measured gear geometry and complete support/motion model. A complete
+        support NO can still be consumed. Early physically invalid support that
+        prevents a model can justify explained HC-02 policy zero.
+HC-03: product geometric envelope. Independent of support, sourcing and FEM.
+HC-04: required output inserts and external output interface. Any necessary
+        measured NO settles the hard criterion without erasing other unknowns.
+HC-05: installed-state geometry, local load-bearing interfaces, anchors and
+        usable transmission model. A witnessed failed necessary condition can
+        settle policy zero while an independent readiness check is unresolved.
+        Assembly paths/tool access and target gear ratio alone are not gates.
+HC-06: all required local receiver/thread/head checks.
+AS-01: state sequence, part paths, tool paths/drivers and external installation.
+        An actual failed necessary path settles AS-01; hidden conventions are
+        not retroactive evidence of designer noncompliance.
+RS-01: actual geometry, constraints, retention and rubbing checks.
+FIT-01: published fit/entry and translation obligations.
+FR-04: stationary constraints and external base mounting.
+FR-03: output motion, output inserts and output mounting. A proven impossible
+        prerequisite model may decide a policy zero, with no fake motion.
+FR-02: overall two-stage/support/stationary conjunction for feasibility;
+        per-rotating-body evidence for points. A global failure does not zero
+        all bodies; unknown unit points remain bounds.
+MF-01: per-printed-body slicer/layer evidence. Unknown units stay in denominator;
+        one body's failure does not erase another body's passing credit.
+SRC-01: sourcing agent's separate per-purchased-unit decisions. No offline
+        repair manufactures a sourcing decision or makes an extra model call.
+SO-MASS: measured whole product inventory and published nominal mass convention.
+SO-DIAMETER/SO-HEIGHT: complete STEP product dimensions, independent of native
+        CAD organizational containers and installed mechanical feasibility.
+SO-INERTIA: usable inventory and output-normalized motion. Proven failure of a
+        necessary motion prerequisite may produce policy zero, physical value
+        null. Wrong target ratio alone does not prove inertia impossible.
+
+Report distinction:
+- score: exact only when every required score contribution is resolved;
+- feasible: false once a valid necessary whole-design criterion fails;
+- measurement coverage: remains incomplete where physical checks did not finish.
+A complete benchmark decision is not a claim that every physical simulation ran.
+
+Preserved semantics:
+Weights, partial-credit denominators, torques, material constants, bearing laws,
+meshing target and stage caps are unchanged. Old runs and scores remain frozen.
+The current broad language/geometry scope remains finite, not universal.
+
+The sourcing merge also preserves a known mechanical failure while another criterion is unknown; validated source failure can establish infeasibility without completing independent measurements.

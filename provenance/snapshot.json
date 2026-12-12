@@ -1,0 +1,14 @@
+{
+  "name": "ACDC",
+  "snapshot": "206u207-tool",
+  "source_package_sha256": "2034db2c1529d091fcf7475451e7e6b75e5ac1177125fa27378bf68fefdd1499",
+  "source_core_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+  "source_files": 903,
+  "parent_package_sha256": "b40b2fbca922145d29723970993c84cb4b4d59ebd63ec3bc66d89a3fef8ed0a3",
+  "upstream_commit": "4e5d52589f622cec0a18a914a7b5ffd344ec4a16",
+  "snapshot_byte_preserved": true,
+  "actual_validation": "Astra207 D4 AS01-only U207 native integration, 25 independent endpoint collisions, 16 criterion/149 producer retention and final personal review. Other criteria retained from T207. No fresh all-criteria U207 or Qwen/DeepSeek integration claimed.",
+  "originating_scope": "Astra207 five-attempt branch only, not a merge of other model-specific experimental descendants.",
+  "credentials_included": false,
+  "runtime_binaries_included": false
+}

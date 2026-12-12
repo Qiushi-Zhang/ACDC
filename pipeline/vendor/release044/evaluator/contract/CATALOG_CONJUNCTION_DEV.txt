@@ -1,0 +1,15 @@
+DEVELOPMENT ONLY — not an amendment to the completed experiment.
+
+Purchasing is a conjunction of required conditions. An independently verified
+violation (for example, a non-exact SKU URL under the unchanged URL rule) decides
+SRC-01 NO even when an unrelated product subtype remains unverified. A missing
+fact never constitutes a violation. Invalid declarations and execution failures
+retain their original categories.
+
+The full gap list and all_subchecks_resolved=false remain in the result. This is
+criterion resolution by a counterexample, not verification of every purchased
+part, not complete evidence coverage, and not an agent override. The supervisor
+continues reporting unresolved subchecks separately. Scoring weights and the
+zero score for a verified SRC-01 failure are unchanged. Prior policy scores and
+feedback remain immutable; this development behavior requires a new frozen
+release before any future production evaluation.

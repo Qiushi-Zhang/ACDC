@@ -1,0 +1,7 @@
+{
+  "version": "mechanism-v2-press-release-draft1",
+  "status": "UNPUBLISHED_PROSPECTIVE_ASSUMPTION",
+  "gravity_load_factor": 2,
+  "model": "Nominal centered axial gravity retention by uniform cylindrical friction after the independently verified annular elastic press fit. Holding uses the same nominal friction coefficient and pressure as that press model, with actual final engaged land area. Both bodies are rigid for the stationary gravity contact check; free unloaded rotation is not treated as a weld.",
+  "excluded": ["Creep and stress relaxation", "Printer and friction variability", "Nonaxial gravity or eccentric gravity moments", "Operational torque or pullout strength certification", "Release dynamics and impact", "Whole-part elastic strength", "Other workpieces and fixture stacks without independent checks"]
+}

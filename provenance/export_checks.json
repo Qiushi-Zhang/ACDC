@@ -1,0 +1,26 @@
+{
+  "status": "PASS_SOURCE_EXPORT_OFFLINE_SCOPE",
+  "pipeline_files": 903,
+  "reference_python_files": 101,
+  "all_python_parses": 632,
+  "wrapper_test_methods": 18,
+  "source_bytes_preserved": true,
+  "reference_bytes_preserved": true,
+  "credential_pattern_scan": "PASS",
+  "no_symlinks": true,
+  "no_private_ledgers_or_keyfiles": true,
+  "max_file_bytes": 1321960,
+  "new_api_calls": 0,
+  "new_cad_runs": 0,
+  "new_native_preflight": false,
+  "limitations": [
+    "Native runtime required separately; not a self-contained installer.",
+    "Machine-specific supervisor reference requires reviewed porting.",
+    "Final U207 actual validation is selectedAS01, not freshwholeevaluation."
+  ],
+  "retained_packaging_failures": [
+    "Initial SSH unknown host; publichostfingerprintverified. SSHkeyauthenticationunavailable, useGitHubconnector.",
+    "Build initially sought resourcelease at N rather than owner runtime; originalownerlease exportedexact.",
+    "Firstwrappertest rejected configuredEUOpenAIregion; separateportableofficialallowlist selects explicitrequestedregion, frozenpipelineunchanged."
+  ]
+}

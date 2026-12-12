@@ -1,0 +1,18 @@
+Catalog transport compatibility correction 10
+
+An exact, evaluator-owned saved request/response exchange can bind a contextual
+supplier identity assertion without the legacy request_key/equivalence fields.
+The compatible extractor instruction is pinned by SHA-256. It explicitly requires
+exact size, material and pack identity and prohibits invented measurements.
+
+The adapter requires exactly one matching full purchase row; the original completed
+GPT-6-Astra HIGH response; unchanged source bytes shown to that request; and exact
+reconstruction of every proposal field from the response. Conflicting values for
+one fact cannot be resolved by silently selecting the last value. A false identity
+assertion is never promoted to true. Independent retrieval receipts, quoted source
+text, source URLs and source hashes remain mandatory in the deterministic consumer.
+
+This is only a producer/consumer compatibility repair. It supplies no absent mass,
+dimensions, motion constraints or physical verdict. It does not alter scoring,
+the strict progression gate, budgets, geometry, or the force/torque/FEM exclusions.
+Missing supplier facts and undefined inertia remain explicitly unresolved.

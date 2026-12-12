@@ -1,0 +1,93 @@
+MECHASCENT V2: NOMINAL BEARING SUPPORT MODEL
+Implementation 2.0.0-dev.2; model bearing-support-rigid-v1
+
+Purpose and result
+------------------
+The bearing scope tests nominal installed rotational support from actual STEP
+geometry plus the declared part/interface inventory. It does not run a design
+agent, an evaluator model call, assembly search, strength simulation, or sourcing.
+A YES is a nominal support result, not a claim of physical smoothness, adequate
+bearing load capacity, manufacturing tolerance, or full-cycle collision freedom.
+
+Input
+-----
+Use the existing assembly.step, design_manifest.json, structural_interfaces.json
+and fit_table.json, plus rotational_support.json (see its generated schema).
+The support document binds the exact STEP SHA-256 and declares:
+* units=mm and nominal_model=bearing-support-rigid-v1;
+* stationary occurrences and the subset prescribed as externally grounded;
+* rotating occurrences, each with an actual reference occurrence and unit axis;
+* hardware occurrences (only fully declared FASTENERs);
+* each bearing's two distinct rings, type, axis, owner occurrence, exact fitted
+  seat connection, and whether the ring is located or may float axially.
+Every physical occurrence has exactly one motion role. Ring and bearing IDs are
+unique. Rigid-group labels and designer-authored PASS flags grant no constraints.
+An incorrectly declared stationary moving part is checked against actual ground,
+not silently excluded. Task-level coverage of which functions must rotate still
+belongs to gearbox kinematics, not to this standalone support predicate.
+
+Published idealizations
+-----------------------
+1. Bodies are rigid, valid single solids. Two plain coaxial annular ring proxies
+   represent a purchased bearing. Their protected inter-ring space must remain
+   free of foreign material. Real raceway/ball geometry is not required.
+2. A complete cylindrical fitted interface with actual opposing faces, positive
+   axial engagement, coaxial axes, and nonpositive nominal diametral clearance
+   is idealized as radially located, tilt constrained, and no-creep in rotation.
+   This does NOT supply axial retention. The rule is explicit: it is not inferred
+   friction, a printer +0.25 mm allowance, or a calculated interference capacity.
+3. Supported internal bearing models at their measured center:
+   radial: constrains tx, ty;
+   single_row_deep_groove: constrains tx, ty, tz;
+   double_row_angular_contact, four_point_contact, crossed_roller:
+     constrain tx, ty, tz, rx, ry.
+   All permit relative rz. Bearing identity/capacity must be checked separately.
+4. An installed nominal M2/M3 screw becomes fixed to its receiver only after
+   independent head-seat, logical insert, thread-engagement/bottoming, and actual
+   local clamp-chain checks. This assumes ideal tightened screw retention, not
+   preload or pullout capacity. Other clamp members gain axial restraint only;
+   radial location and anti-creep need their own measured seats.
+5. Actual opposed planar contacts are unilateral stops. No proximity-only stop
+   and no unanchored washer is promoted to a rigid attachment. The program scans
+   actual faces, so integral shoulders need not be recognized from their names.
+   A contact patch is reduced to an axial row only after proving its pointwise
+   variation vanishes on the verified bilateral motion space. Tipping contact
+   patches require a separate distributed-contact adapter.
+6. Grounded bodies are prescribed ideal external supports. Their fixture strength
+   and installation are outside this scope. Gear meshes do not earn bearing
+   support constraints: tooth forces and coupled gear speeds belong to other
+   criteria. The support probe permits each declared rotor's spin in both senses.
+
+Decision procedure
+------------------
+Measure rings and their functional bore/outer seat faces. Measure all fitted
+seats and independent screw/clamp certificates. Reject material penetration
+outside modeled fitted-seat interference, and detect unmodeled contact forms.
+Build the global rigid-body constraint system from these measurements. Planar
+stops use inequalities, so one shoulder does not become two-sided retention.
+For every rotor, test both signs of each unwanted tx, ty, tz, rx and ry motion;
+require pure intended rz to remain possible in both senses. Check each stationary
+body and each ring against its owner. A floating ring may slide, but must retain
+positive seat engagement between measured finite stops on its owner or on
+independently secured retainers. Retainer proofs omit bearing constraints and
+stop contacts to avoid a ring anchoring its own purported retainer.
+If local capture is absent, only a verified continuous collision-free exit can
+certify a floating-ring escape; blocked or non-simple candidates remain gaps.
+If the global network already fixes the floating ring axially, report that proof.
+Check planar contact for allowed relative spin: direct rubbing cannot substitute
+for a bearing. Each failed support direction retains a residual-checked motion
+witness. LP infeasibility/feasibility is numerical; near-rank-boundary and solver
+errors are evaluator errors, never fabricated engineering failures.
+
+Limits still needing work
+-------------------------
+Detailed/nonannular or split ring geometry; spherical/self-aligning bearings;
+rolling-element proxy bodies; supplied motor internal support; general form
+closure, distributed tipping contact, edge/point support; compliant snap fits;
+noncylindrical seats; arbitrary floating-ring capture/motion certificates;
+finite revolute interference over a full cycle; fit/preload/load/life capacity;
+source identity; task-level motion completeness and gearbox/FEM integration.
+Unknown models receive CAPABILITY_ERROR before admission where detectable.
+An unhandled geometric case after admission receives EVALUATOR_ERROR, not NO.
+These limitations are not permission to forbid otherwise legitimate gearboxes.
+The full benchmark remains development-only and cannot publish a complete score.

@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "assembly_step_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "instance_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "motion_owner": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "instance_id"
+        ]
+      }
+    }
+  },
+  "required": [
+    "assembly_step_sha256",
+    "records"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

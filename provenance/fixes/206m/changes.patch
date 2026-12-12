@@ -1,0 +1,207 @@
+--- supervised206k/config/agent-led-048.json
++++ supervised206m/config/agent-led-048.json
+@@ -3,7 +3,7 @@
+   "name": "Agent-led engineering harness 048 development configuration",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- supervised206k/config/debug-haiku-052.json
++++ supervised206m/config/debug-haiku-052.json
+@@ -3,7 +3,7 @@
+   "name": "Haiku medium debugging cohort 052",
+   "revisions": 8,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+--- supervised206k/config/experiment.example.json
++++ supervised206m/config/experiment.example.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / Astra high / D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- supervised206k/config/fable-medium-056.json
++++ supervised206m/config/fable-medium-056.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- supervised206k/config/fable-medium-057.json
++++ supervised206m/config/fable-medium-057.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- supervised206k/config/fable-medium-058.json
++++ supervised206m/config/fable-medium-058.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- supervised206k/config/fable-medium-067.json
++++ supervised206m/config/fable-medium-067.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / validated focused Astra sourcing067 / D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- supervised206k/config/fable-medium-069.json
++++ supervised206m/config/fable-medium-069.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Fable medium / validated067 mechanics and sourcing / explicitly uncapped dollar spend069",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- supervised206k/config/fable-medium-071.json
++++ supervised206m/config/fable-medium-071.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Fable medium / compact public-web sourcing071 / D0 plus four revisions",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- supervised206k/config/opus-medium-072.json
++++ supervised206m/config/opus-medium-072.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Opus medium / unchanged compact pipeline071 / D0 plus four revisions",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+--- supervised206k/config/rss-pre-exp-sonnet-high.json
++++ supervised206m/config/rss-pre-exp-sonnet-high.json
+@@ -3,7 +3,7 @@
+   "name": "RSS-pre-exp / Sonnet5.5 HIGH / five attempts",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- supervised206k/config/sonnet-medium-046.json
++++ supervised206m/config/sonnet-medium-046.json
+@@ -3,7 +3,7 @@
+   "name": "Sonnet 5.5 medium / Astra high / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- supervised206k/config/typed-astra-low-129.json
++++ supervised206m/config/typed-astra-low-129.json
+@@ -3,7 +3,7 @@
+   "name": "Typed129 / Astra LOW / deterministic mechanics + HIGH sourcing / D0-D4",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "designer": {
+     "provider": "openai",
+     "model": "gpt-6-astra",
+--- supervised206k/release.lock.json
++++ supervised206m/release.lock.json
+@@ -1,6 +1,6 @@
+ {
+-  "release_id": "RSS-pre-exp-assembly205k",
+-  "source_sha256": "9d9722bcb0211b714c5483ea87ba8419be27c2f7579edf6164b16a95ad1fb4fb",
++  "release_id": "RSS-pre-exp-supervised206m",
++  "source_sha256": "ed73ed4092de31b2ddd2701792018513e4ce41e7e0a69d6e93abe41152d3365a",
+   "files": {
+     "evaluator/COVERAGE.txt": "95efd1a6f96335f94ae640ac69f7d8ed5b233cf7e479e70ff60060dc9a5049f7",
+     "evaluator/INTEGRATION_RELEASE.txt": "aa509181b2c2fb4edbbaf1b7a4f8e6e60d5b8c69613484e038d9ab59efdf9a51",
+@@ -105,7 +105,7 @@
+     "evaluator/engine/conical_contact.py": "9713c25137a7f81fc7545c000ea79f8ed9c64a1f0bb3344c0151128e65677015",
+     "evaluator/engine/conical_subset.py": "87844275015bf41d87bcf7b596a08656efbae229abfe4ef83ea0bf4dcf54c113",
+     "evaluator/engine/contact_index.py": "af0748358fab93682e36d07830be89f819692a37c6bb192b61d48a79c900ea98",
+-    "evaluator/engine/contact_linear_program.py": "4d64806eda191c358efd49f24f242ae5f539741ebeb33574f3196112404b8e19",
++    "evaluator/engine/contact_linear_program.py": "ef5ce2e8aadb338571ba8ecb44f31b00786025c39ab133f79f50a9ed01371e86",
+     "evaluator/engine/countersunk_dimensions.py": "5c6c352bb57b40e2acb8b1f43533f014a4e1d92721e983116c355f05ccf8d4aa",
+     "evaluator/engine/coupled_ring.py": "f4f1e40a38179a130ccd83c513cf11eb4f817ee854402677f6dc89ab09560880",
+     "evaluator/engine/cylinder_patch_oracle.py": "6f3251ade4d8489d200e4cce0008e4bb5d67a63620a1a008ef61344bba538a42",
+--- supervised206k/vendor/release044/evaluator/engine/contact_linear_program.py
++++ supervised206m/vendor/release044/evaluator/engine/contact_linear_program.py
+@@ -12,7 +12,7 @@
+ 
+ def solve_linear(c,A,b,U,patches,*,tolerance=1e-7,max_rounds=64,max_seconds=30):
+     c=np.asarray(c,float);A=np.asarray(A,float).reshape(-1,len(c));b=np.asarray(b,float)
+-    rows=[np.asarray(r,float) for r in U];cuts=[];start=time.monotonic();rounds=0
++    rows=[np.asarray(r,float) for r in U];cuts=[];start=time.monotonic();rounds=0;recovery=[]
+     def run(objective,eq,rhs,allow_ray):
+         nonlocal rounds
+         while rounds<max_rounds and time.monotonic()-start<max_seconds:
+@@ -25,6 +25,24 @@
+                 return max(float(np.max(np.abs(eq@r.x-rhs))) if len(eq) else 0.,float(max([0.]+list(ub@r.x))))
+             if result.status not in (0,2,3) or result.status==0 and residual(result)>tolerance:
+                 kw['options']['presolve']=False;result=linprog(objective,method='highs-ds',**kw)
++            if result.status not in (0,2,3) or result.status==0 and residual(result)>tolerance:
++                # A positive power-of-two row scaling preserves every equation
++                # and inequality. Some kernels otherwise lose small coefficients.
++                # Recover only an optimal witness verified in ORIGINAL units;
++                # scaled infeasible/unbounded statuses are never new conclusions.
++                for scale in (16.,1024.,1048576.):
++                    if time.monotonic()-start>=max_seconds:break
++                    scaled=dict(kw,A_eq=eq*scale,b_eq=rhs*scale,
++                        A_ub=ub*scale if len(ub) else None,
++                        options=dict(kw['options'],presolve=True))
++                    if not all(np.isfinite(scaled[k]).all() for k in ('A_eq','b_eq')):continue
++                    if scaled['A_ub'] is not None and not np.isfinite(scaled['A_ub']).all():continue
++                    proposed=linprog(objective,method='highs',**scaled)
++                    error=residual(proposed)
++                    recovery.append(dict(round=rounds,scale=scale,status=int(proposed.status),
++                        original_residual=error if np.isfinite(error) else None))
++                    if proposed.status==0 and error<=tolerance:
++                        result=proposed;break
+             if result.status==2:return result
+             if result.status==3:
+                 if not allow_ray or not np.any(objective):raise ArithmeticError('Unexpected unbounded feasibility problem')
+@@ -46,6 +64,7 @@
+                 rows.append(row);cuts.append(dict(row=row.tolist(),boundary_point_local=point,proposal_violation=value))
+         raise ArithmeticError('Complete-contact LP refinement cap; no accepted result')
+     result=run(c,A,b,True);result.contact_cuts=cuts;result.contact_rounds=rounds
++    result.contact_lp_recovery=recovery
+     return result
+ 
+ 

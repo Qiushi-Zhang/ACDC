@@ -1,0 +1,34 @@
+RSS-pre-exp review199: scoped errors and checked CAD comparisons
+
+This separate descendant preserves the completed198 source and all original
+scores. It does not certify arbitrary CAD or repair OCCT itself.
+
+Runtime contract violations after structural/identity admission are local job
+failures. Independent jobs still run; affected unsupported credit is zero under
+RSS, with the precise submitted-rule violation in feedback. Missing files,
+malformed schemas, ambiguous identity or invalid face bindings remain admission
+barriers. No faulty declaration is silently repaired and no force/constraint is
+inferred. Typed capability gaps permit their independent registered checks.
+
+Native/STEP and bearing-proxy material comparisons require finite nonnegative
+volumes, valid Boolean topology, operand bounds, partition conservation and
+independent-copy identities. A failed kernel consistency check is a processing
+error, not a demonstrated designer mismatch. No healing, increased tolerance or
+fallback acceptance is introduced; equivalence may remain unresolved. Original
+CAD mutation is a protected integrity halt. These necessary checks cannot prove
+all possible Boolean operations correct.
+
+A curved clamp contact with varying axial normal projection requires a complete
+patch certificate. Vertex samples alone grant neither YES nor physical NO.
+Plane and coaxial cylinder/cone constant projections retain their analytic domain.
+This does not add a trimmed-contact solver or certify new physical load paths.
+
+Binary criterion points must match their verdict and fixed weight. Certified
+occurrence credit and bounded objectives retain their rules and denominators.
+HC05 report displays the current weight, while a skipped/failed solve still has
+no measured stress. Protected failures propagate across worker boundaries.
+
+No historical regrading, old/procedural CAD acceptance fixtures or paid calls
+were used for development. See validation199/HISTORY.md and checks.json for the
+exact validation scope. Fresh end-to-end CAD validation is pending; do not label
+this candidate a production-validated or universally bug-free release.

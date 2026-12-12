@@ -1,0 +1,21 @@
+USER-AUTHORIZED ASSEMBLY FAILURE SCORE POLICY — full-fem.9
+
+When all compiled AS-01 obligations have current-worker engineering decisions
+and at least one is NO, AS-01 receives 0/10 and HC-05 receives 0/6.2. The FEM
+solve is not run. HC-05 is labeled BENCHMARK_POLICY / NOT_RUN_ASSEMBLY_FAILURE
+with physical_strength_verdict=null. This is a scoring dependency, not a stress
+failure, overload, or numerical result. Current result hashes and failed AS-01
+obligations are retained. No designer or previous-result certificate is accepted.
+
+AS-01 covers assembly state, part translations, tool paths, driver compatibility
+and external mounting. Missing/unvisited checks, rejected input and evaluator
+errors do not trigger zero. If AS-01 passes, the existing FEM contact/readiness,
+loads/supports, numerical validity and uniform nominal0.6mm mesh rules apply.
+Other mechanical failures, missing source facts, unsupported physics, resource
+limits and numerical errors retain their existing explicit outcomes.
+
+The non-FEM profile remains16criteria/93.8points and does not acquire HC-05.
+The full profile remains17criteria/100points; partial totals are not normalized
+and a total stays unavailable while any other score component is unresolved.
+All original immutable attempts and feedback remain unchanged. Apply the policy
+to subsequent evaluations and versioned common-release final comparisons.

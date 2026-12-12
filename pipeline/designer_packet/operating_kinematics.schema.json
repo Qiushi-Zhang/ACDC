@@ -1,0 +1,431 @@
+{
+  "type": "object",
+  "properties": {
+    "model": {
+      "const": "explicit-operating-joints-170-v1"
+    },
+    "assembly_step_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "units": {
+      "const": "mm_rad"
+    },
+    "root_body": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_body": {
+      "type": "string",
+      "minLength": 1
+    },
+    "output_body": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bodies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "body": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frame_world": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "x_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "z_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "x_axis",
+              "z_axis"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "body",
+          "frame_world"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "joints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "parent": {
+            "type": "string",
+            "minLength": 1
+          },
+          "child": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "enum": [
+              "fixed",
+              "revolute",
+              "prismatic"
+            ]
+          },
+          "origin_parent": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "x_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "z_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "x_axis",
+              "z_axis"
+            ],
+            "additionalProperties": false
+          },
+          "child_frame_at_zero": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "x_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "z_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "x_axis",
+              "z_axis"
+            ],
+            "additionalProperties": false
+          },
+          "axis": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reference_position": {
+            "type": "number"
+          },
+          "limits": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "lower": {
+                    "type": "number"
+                  },
+                  "upper": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "lower",
+                  "upper"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "parent",
+          "child",
+          "type",
+          "origin_parent",
+          "child_frame_at_zero",
+          "axis",
+          "reference_position",
+          "limits",
+          "connections"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "closure_joints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "parent": {
+            "type": "string",
+            "minLength": 1
+          },
+          "child": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "enum": [
+              "fixed",
+              "revolute",
+              "prismatic"
+            ]
+          },
+          "origin_parent": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "x_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "z_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "x_axis",
+              "z_axis"
+            ],
+            "additionalProperties": false
+          },
+          "child_frame_at_zero": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "x_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "z_axis": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "x_axis",
+              "z_axis"
+            ],
+            "additionalProperties": false
+          },
+          "axis": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reference_position": {
+            "type": "number"
+          },
+          "limits": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "lower": {
+                    "type": "number"
+                  },
+                  "upper": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "lower",
+                  "upper"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "parent",
+          "child",
+          "type",
+          "origin_parent",
+          "child_frame_at_zero",
+          "axis",
+          "reference_position",
+          "limits",
+          "connections"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "gear_connections": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "contact_connections": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "model",
+    "assembly_step_sha256",
+    "units",
+    "root_body",
+    "input_body",
+    "output_body",
+    "bodies",
+    "joints",
+    "closure_joints",
+    "gear_connections",
+    "contact_connections"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

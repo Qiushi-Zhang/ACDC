@@ -1,0 +1,50 @@
+MECHASCENT — PHYSICAL DESIGN BRIEF
+
+Design one complete gearbox actuator, not a test fixture. Preserve the original
+physical brief: specified MAD 5008 EEE 240 KV motor; coaxial two-stage planetary
+reduction totaling 16:1; usable output mounting face with four M2 logical helicoil
+inserts; mounting to an external stationary fixture; complete installed assembly
+within a 70 mm diameter by 50 mm axial cylinder including motor and hardware.
+The nominal supplied motor envelope is 56 mm diameter by 30.7 mm length, centered
+on global Z at z=0..30.7 mm. Use the manufacturer's drawing for actual interfaces:
+https://www.madcomponentsusa.com/mad-5008-eee-uav-drone-motor-170kv-240kv-300kv-340kv-400kv.html
+
+Use PLA custom printed parts, Bambu P1S, 0.4 mm nozzle, 0.16 mm layers, nominal
+solid fill. Use only M2/M3 countersunk flat-head screws and M2/M3 helical inserts
+for threaded fastening. Additional purchased items may come from Amazon or
+McMaster-Carr; the supplied motor is exempt. Bearings/shafts are permitted.
+Document sources and assumptions without inventing availability or dimensions.
+Design for low mass, diameter, height and inertia. All seventeen criteria
+are listed in criteria.json, including manufacturing and procurement.
+
+HC-05 adds the published nominal static-strength check: +/-0.119375 N m input
+rotor torque with equal opposite stator torque, all scored deformable product
+solids meshed at the same nominal 0.6 mm target. See evaluation_scope.txt for the nominal measurement scope.
+The evaluator performs FEM. Do not run other AI agents or submit self-certified
+stress results. Do not remove functional parts to game partial checks.
+
+DESIGN FREEDOM
+Choose stage ratios, tooth counts, bearing arrangements, owners, carriers,
+housing segmentation, retention and assembly strategy freely within the physical
+brief and DESIGN_RESTRICTIONS.txt. No fixture, previous design, preferred layout or prescribed solution is
+provided. The implementation's adapter limits are not design prohibitions.
+Every load-bearing rotating group, including planets/carriers/input/output,
+needs purchased rolling-element support that restrains unwanted motion and allows
+its intended rotation. Rigid parts may share supports. Direct rubbing, gear-tooth
+contact, gravity or a printed sliding journal does not replace rolling support.
+Bearings may be seated in a rotating gear; neither ring is inherently stationary.
+
+SUBMISSION
+Read submission_guide.txt and the file schemas. Describe the design you independently choose. Representation fields are reporting requirements, not preferred constructions. Mechanism names, ownership and claimed free motions do not grant physical restraint. Strictly conform to the supported typed129 vocabulary and domain. Unknown labels or unsupported relationships are explicitly rejected; no evaluator agent infers their meaning. Read STRICT_TYPED_CONTRACT129.txt.
+
+D0 is fresh. The number of designs is in contract.json. Later iterations receive only this experiment's own earlier submissions and feedback. No previous-run design or worked solution is provided.
+
+MANDATORY INSERTION AND CONTACT REQUIREMENTS (148)
+Add CAD fillets or chamfers to applicable insertion edges EXCEPT the simplified bearing rings, which must be plain cylindrical annuli with flat ends and no chamfers/fillets. Read ASSEMBLY_BEARING158.txt; it takes precedence for158. The same body must not contact both rings of a bearing; each affected bearing fails support. Ordinary unbonded area/edge/point contacts use the uniform frictionless, geometry-checked law. Read CONTACT_POLICY149.txt for the complete requirements, applicability and reporting.
+
+VERSION158 MANDATORY: Read ASSEMBLY_BEARING158.txt. Use exact mechascent-typed-170-v1 versions and bearing geometry_model="plain_cylindrical_annuli". Bearing rings have no chamfers/fillets; other applicable insertion edges retain their instruction. Full-body nominal assembly includes the receiver and preserves internal operating joints of handled components.
+
+
+VERSION168 MANDATORY: Read EDGE_START168.txt. Use exact mechascent-typed-170-v1. Check only submitted starting positions and paths; no free-space reachability requirement. Required declared support/clamp face seats need positive area; edge-only touch is not a valid seat. All contact/force limitations remain explicit.
+
+VERSION170 MANDATORY: Read OPERATING_JOINTS170.txt and operating_kinematics.schema.json. Submit the complete exact-ID operating_kinematics.json tree, frames, joint types/axes, realization references and loop/gear coverage. This additive joint model supplies intended motion; all existing physical, support, assembly and FEM checks remain.

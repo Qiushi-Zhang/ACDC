@@ -1,0 +1,2 @@
+Separate general evaluator repair of132. No paid experiment authorized. Read RELEASE_READINESS.json for current validation status.
+New code handles native containers, trimmed cylindrical contacts and explicit failure dependencies. Current packet adds exact insert-tool anchor disclosure; historical130 was not given that sentence, so its tool-anchor failures must not be retroactively treated as designer noncompliance.

@@ -1,0 +1,67 @@
+MECHASCENT V2 — NOMINAL SUPPLIED-UNIT MODELS v1
+Published for the scoped pilot; this is a model definition, not a certification
+of real motor internals, factory hole depths, purchased availability or strength.
+The task supplies MAD5008EEE240KV as a functioning purchased motor. We treat its
+internal support as an ideal revolute joint. Other motors/components remain
+capability cases until a published model is provided; they are not physically NO.
+
+Native threads
+--------------
+A nominal receiver on the explicitly supplied motor may be factory tapped instead
+of receiving a helical insert. Its thread already exists when its physical owner
+is present in the assembly state. Do not invent an insert-install operation or a
+coil solid. The existing nominal receiver interval is interpreted as the actual
+native threaded interval. The same measured bore diameter, thread alignment,
+engagement, depth, screw bottoming, head, local clamp and tooling predicates apply.
+Factory dimensions asserted by the designer remain nominal assumptions in this
+pilot; catalog verification is not included in this scope.
+
+Canonical receiver marker: receiver_kind=native_thread in nominal_inserts[].
+Default/missing marker: helical_insert. installation_operation for a native
+receiver binds physical placement of the supplied owner. Final logical receiver
+inventory retains the ID but audit counts native threads separately from inserts.
+Native thread availability requires owner presence before fastening; native
+threads cannot be installed/removed by logical insert operations. Custom threaded
+parts cannot gain this exemption merely through this marker.
+
+For the already published optional extension mechanism, the exact model alias
+"Pre-existing native threaded receiver (no insert lifecycle) with the same nominal
+engagement/bottoming checks as an installed insert" (one continuous string) selects
+this adapter. Its JSON pointer must identify the receiver installation_operation;
+its owner and face references must match that receiver exactly. The extension and
+underlying documents bind the same exact STEP hash. Every in-memory interpretation
+is included in preflight/results; submitted bytes remain unchanged.
+
+Supplied motor internal support
+-------------------------------
+The declared supplied motor must identify its physical MOTOR_STATOR and MOTOR_ROTOR
+occurrences, both SUPPLIED/MOTOR, within exactly one purchased assembly unit.
+A canonical supplied_motor connection with only rz freedom may select this same
+published model through exactly one rotor-relative-to-stator motion query and
+exactly one purchased assembly unit. Its connection frame must also be global Z.
+The optional motor-support extension remains supported and points at that same
+rotational query; duplicate or conflicting bindings are not accepted. The task's motor is coaxial with global Z;
+its declared axis and measured major cylindrical envelopes must agree. Under the
+ideal purchased-motor model, relative tx,ty,tz,rx,ry are constrained and rz remains
+free. No internal bearing seat, thrust capacity or screw load capacity is invented.
+The support constraint applies ONLY between the purchased rotor and stator. Every
+external sun gear, housing attachment, screw and retainer still requires measured
+constraints. Assembly paths, full-cycle contacts and strength are independent.
+
+Recognized request aliases are "Supplied-motor internal revolute support" and the
+previous prose spelling "Supplied-motor internal revolute support between
+motor_stator and motor_rotor" (one continuous string). The latter uses role words,
+not hardcoded occurrence identifiers; actual identities come from the bound
+motion query, role inventory and purchased unit. Unknown requests remain gaps.
+
+Bearing vocabulary compatibility
+--------------------------------
+The connection spelling purchased_deep_groove_ball_bearing_internal may be mapped
+to rolling_bearing ONLY when its two endpoints exactly match the rings of one
+explicit single_row_deep_groove record. Owners, fitted seats, axial retention,
+geometry and free-motion checks still execute. This is reported vocabulary
+normalization, not an attachment or bearing PASS inferred from a label.
+
+No source-specific scores or verdict overrides exist. Input problems are
+REJECTED_INPUT; unsupported models are CAPABILITY_ERROR; failed numerical methods
+remain EVALUATOR_ERROR; only executed nominal predicates produce YES/NO.

@@ -1,0 +1,191 @@
+CURRENT FUNCTIONAL PARTIAL CREDIT: Read PARTIAL_CREDIT_10.txt. MF-01 and FR-02 retain their 10/9 point allocations and separate full-feasibility verdicts. This supersedes earlier binary point allocation for those criteria only.
+
+CURRENT FULL-FEM SCORING: Read INDEPENDENT_FEM_AND_EXPLAINED_ZERO_V1.txt and NOMINAL_LINEAR_STRESS_V1.txt. Run nominal FEM independently of assembly path/tool failure, retaining all installed-state readiness checks. Score valid complete signed stress fields against unchanged allowables. Unevaluable FEM earns an explicitly explained benchmark zero with null stress; assembly remains separate. Integrity/implementation errors stay visible and cannot be presented as measured strength failures.
+
+MECHASCENT V2 — IMPLEMENTED SUBMISSION BINDINGS
+Profile: mechascent-v2.0; implementation full-fem.10; EXPERIMENTAL.
+
+Use the existing planetary STEP+JSON file responsibilities. Keep the old designs
+unchanged. Native STEP geometry, exact reimported face references and the
+mechanical relationship records remain authoritative. Do not provide evaluator
+verdicts, designer FEM, guessed force results or separate unverified certificates.
+
+The published schema files and method_requirements.txt are generated from the
+compiler's definitions. Run preflight before spending evaluator time. Missing
+mandatory declarations are reported by exact file/field before grading. A filled
+record can still describe a mechanically bad design; measurements determine NO.
+
+Supported scopes
+----------------
+interfaces: nominal fastener/insert/interface obligations listed below.
+assembly: those obligations plus state, logical insert lifecycle, rigid part
+translation, and fixed-axis tool paths. Elastic press and relative joint motion
+still need integration; unsupported cases are capability/evaluator errors.
+benchmark_no_torque: complete non-FEM criterion producers; see FULL_NON_FEM.txt
+for additional inputs and published nominal scoring. Release validation is separate.
+benchmark: includes HC-05 under FEM_NOMINAL_0P6.txt; uniform nominal0.6mm,
+17 criteria /100 points. Numerical and model gaps retain null totals.
+bearing: the measured support network under BEARING_SUPPORT_MODEL.txt.
+pilot: assembly, bearing, envelope and nominal hardware only; no strength or
+whole-gearbox certification. Representation extensions pause for an adapter.
+
+File responsibilities and executable records
+--------------------------------------------
+assembly.step: final-world-pose physical geometry, millimetres, one valid solid
+per physical occurrence. Logical inserts have no fictitious physical coil solid.
+Protected bearing geometry, purchased-unit membership and ring ownership remain
+separate concepts. Tool and fixture resources are not product mass/envelope parts.
+
+design_manifest.json: preserve existing physical occurrence IDs, materials,
+functional roles, gear/stage definitions, axes, motor/output/ground interfaces.
+Every physical screw has FASTENER role and exactly one installed_screws record.
+For the output use existing output_instance_id and output_insert_seat_ids fields.
+Each declared output seat binds to its corresponding logical insert record.
+
+structural_interfaces.json: retain connection endpoints, mechanisms, mating
+faces, local frames, free_dofs, hardware, fit_ids and assembly_operation_ids.
+Add profile_version=mechascent-v2.0 and bind assembly_step_sha256 to exact STEP.
+Connection IDs are shared by retention records and assembly lifecycle effects.
+No geometric restraint is granted from a FIXED label or an ownership group alone.
+
+The following typed arrays make the handoff's evidence explicit to the scripts:
+
+nominal_inserts[]:
+  id; face; insertion_axis; thread (M2/M3); insert_length_mm; installed_offset_mm;
+  through (boolean);
+  installation_operation; purchase_unit.
+The ID is logical, distinct from every physical occurrence. face belongs to the
+receiver body. purchase_unit retains the existing selected purchase identity;
+it is not a second physical part or free mass. The full profile accounts for it exactly once through purchase_unit_groups.json. No wire or STI-bore geometry.
+
+installed_screws[]:
+  id (physical screw); insert_id;
+  head {screw, shank_face, head_face, seat_face, thread};
+  thread {screw_face, receiver_face, insertion_axis, screw_thread,
+          receiver_thread, through};
+  driver {drive_id, tool_id, envelope}.
+Repeated identity/thread/receiver references must agree. The compiler checks
+their consistency before measurement. The head and shank are actually measured;
+the receiver pair is checked for alignment, diameter, engagement and bottoming.
+Drive identity uses the published HEX_1P3, HEX_1P5, HEX_2P0 or HEX_2P5 IDs.
+The explicit aliases hex_socket_1.3mm, hex_socket_1.5mm, hex_socket_2.0mm and
+hex_socket_2.5mm mean those same socket sizes. Unrecognized drive descriptions
+need a semantic adapter; a different known size fails compatibility.
+The driver envelope has tip/shaft/handle radius_mm and length_mm fields and must
+not be smaller than the pinned tool library. Source-backed drive/head product
+identity remains a separate procurement obligation, not proved by these records.
+installed_offset_mm is the insert's start measured from the receiver entrance
+along insertion_axis. Offset plus length must fit the measured bore. Thread
+engagement uses this actual installed interval, not the entire hole depth.
+Bottoming checks the complete screw body's tip, not just its cylindrical face.
+
+clamp_stacks[]:
+  id; connection_id; screw; receiver; target; members (head-to-receiver order);
+  axis; thread_faces (screw/receiver pair); contact_faces (one ordered face pair
+  for each adjacent member pair).
+Every bolted connection needs its actual stack. Members must be physical
+occurrences. A distant screw and graph reachability cannot substitute for actual
+opposed local contacts. A positive result is a compression-chain certificate;
+it does not by itself prove full rigid attachment, anti-creep or preload capacity.
+
+fit_table.json: preserve interface records and exact face_ids. A connection's
+fit reference must name the same face pair as its mating_faces. Nominal thread
+receivers are distinct from smooth interference fits. The implemented cylindrical
+compatibility check is not a fit-capacity or printer-calibration calculation.
+
+assembly_plan.json:
+  resources; initial_states; assembly_units; final_requirements; operations.
+initial_states covers every physical product/resource occurrence with presence
+(staged/present) and offset_mm from final CAD pose. final_requirements contains
+occurrences, connections and logical_inserts. assembly_units contains id, kind
+(purchased/custom), members and initial_connections. It does not weld ring owners.
+
+Each operation:
+  id; process_type; instances; translation_path; depends_on;
+  requires_connections; removes_connections; establishes_connections;
+  contact_interface_ids.
+Use establishes_connections only; do not also submit completes_joints. Preserve
+existing tool_axis, tool_tip_path and tool_withdrawal_tip_path for every fasten,
+insert_install or insert_remove operation. The tool's working path follows the
+declared translation displacement, and its entry/work/withdrawal must connect.
+Precisely, work[j] = tool_tip_path[-1] + translation_path[j] - translation_path[0].
+The first withdrawal tip must equal work[-1]. tool_tip_path contains the approach
+only; do not include the work stroke twice. Discontinuous declarations are invalid
+submission data, not evidence of a physically impossible assembly.
+The process name place is a synonym for translate with exactly the same checks.
+Initially present loose parts are checked at their submitted offsets for actual
+material overlap. Their arrival from outside the workspace is outside the168
+metric. Only recognized purchased bearing/motor units may start with internal
+connections active; custom groups still require preceding submitted assembly
+steps. Newly introduced units start at translation_path[0] exactly as supplied.
+No exterior-position requirement, supporting-slab peel, extraction ray or other
+free-space arrival search is performed. A clear start is not a claim that it is
+physically reachable from elsewhere. Check the complete submitted path against
+already-present bodies, including receivers; future bodies are absent.
+
+Logical insert installation uses instances=[logical_insert_id]. Its receiving
+body must already be present. A screw cannot be fastened before its insert is
+installed. A logical insert follows its receiver when that receiver moves. It
+does not require a fake STEP solid or a physical occurrence initial pose.
+Its nominal mandrel is anchored to the measured far end of the receiver bore.
+
+Every establishing operation must also be referenced by the connection record.
+An interference-fit installation must bind its process contact explicitly;
+rigid penetration is not a substitute model for elastic press installation.
+For measured cylindrical pairs with nonnegative clearance within CAD tolerance,
+the full rigid sweep checks the operation and every other obstacle; the fit label
+waives no collision. Actual negative-clearance elastic insertion still requires
+an adapter and remains a capability gap, never an invented rigid collision NO.
+
+If resources is nonempty, provide assembly_fixtures.step whose labels exactly
+match those IDs. Their presence and motion are tracked and collision checked;
+remove them before the final product state. Ideal external holding remains the
+benchmark assumption. No gripper-force or tightening-reaction study is added.
+
+Nominal models
+--------------
+M2/M3 receiver diameter is 2/3 mm; inherited minimum insert/thread engagement is
+1D; blind screws must not geometrically penetrate the bottom. Zero minimum bottom
+gap is an ideal geometric model, not a manufacturing allowance. No universal
+0.25 mm printer offset is introduced. Matching tolerance is 1e-5 mm.
+
+Countersunk heads retain their real geometry. Literal thread helices and drive
+socket tessellation are not required by the nominal interface model. Tool paths
+must engage the actual drive position and axis. Insert mandrel tip radius is
+nominal thread radius; shaft/handle dimensions come from the fixed insert tool.
+No whole foreign-body collision waiver is allowed. Boundary contact is permitted;
+rigid sweep overlap is compared against 1e-7 mm^3 per measured swept component.
+Kernel-invalid/degenerate sweep construction is an evaluator error, not NO.
+
+The output still requires four nominal M2 insert mounting sites. They need no
+permanently installed product screws. Purchased bearings retain distinct rings
+and ownership. Existing 16:1/two-stage, supplied motor, 70 mm/50 mm envelope,
+PLA/printing, sourcing, mass and inertia requirements remain for the full task.
+Torque survival is excluded from the pilot and benchmark_no_torque profiles.
+No score weights or historical benchmark results are changed.
+
+General bearing/process adapters, exact catalog facts, logical mass/inertia and
+full-benchmark integration remain as documented in COVERAGE.txt. These limits do
+not silently prohibit legitimate gearbox architectures. Until they are resolved,
+this is a development package. A scoped debugging pilot is permitted; the
+full benchmark is not release-eligible.
+
+Bearing support extension (2.0.0-dev.2)
+------------------------------------
+For --scope bearing, pilot or benchmark, rotational_support.json must satisfy the
+new generated schema and explicit BEARING_SUPPORT_MODEL.txt. The new scope
+uses measured constraints rather than designer-authored rigid groups.
+Historical submissions are not converted or relabeled as conforming.
+
+Supplied-unit adapters (dev.5)
+Read SUPPLIED_UNIT_MODELS.txt for native supplied-motor threads, the ideal motor
+internal revolute model, explicit extension aliases and their limitations.
+
+Tool endpoint policy168: check the whole nominal tool at the submitted entry
+start and withdrawal end for actual material overlap, then verify the complete
+submitted entry/work/withdrawal paths. No exterior arrival or escape path is
+searched or required. Tool anchoring, present-body poses and receiver collisions
+remain mandatory. Being inside the workspace bounds is not a failure.
+
+Conditional full-profile adapters: see FEM_NOMINAL_0P6.txt for measured seated
+snap/ring contact laws and screw_schedule.csv distal_shank_cut declarations.

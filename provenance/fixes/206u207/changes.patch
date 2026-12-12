@@ -1,0 +1,183 @@
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/agent-led-048.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/agent-led-048.json
+@@ -3,7 +3,7 @@
+   "name": "Agent-led engineering harness 048 development configuration",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/debug-haiku-052.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/debug-haiku-052.json
+@@ -3,7 +3,7 @@
+   "name": "Haiku medium debugging cohort 052",
+   "revisions": 8,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/experiment.example.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/experiment.example.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / Astra high / D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/fable-medium-056.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/fable-medium-056.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/fable-medium-057.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/fable-medium-057.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/fable-medium-058.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/fable-medium-058.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/fable-medium-067.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/fable-medium-067.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / validated focused Astra sourcing067 / D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/fable-medium-069.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/fable-medium-069.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Fable medium / validated067 mechanics and sourcing / explicitly uncapped dollar spend069",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/fable-medium-071.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/fable-medium-071.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Fable medium / compact public-web sourcing071 / D0 plus four revisions",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/opus-medium-072.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/opus-medium-072.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Opus medium / unchanged compact pipeline071 / D0 plus four revisions",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/rss-pre-exp-sonnet-high.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/rss-pre-exp-sonnet-high.json
+@@ -3,7 +3,7 @@
+   "name": "RSS-pre-exp / Sonnet5.5 HIGH / five attempts",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/sonnet-medium-046.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/sonnet-medium-046.json
+@@ -3,7 +3,7 @@
+   "name": "Sonnet 5.5 medium / Astra high / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/config/typed-astra-low-129.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/config/typed-astra-low-129.json
+@@ -3,7 +3,7 @@
+   "name": "Typed129 / Astra LOW / deterministic mechanics + HIGH sourcing / D0-D4",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "designer": {
+     "provider": "openai",
+     "model": "gpt-6-astra",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/release.lock.json
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/release.lock.json
+@@ -1,6 +1,6 @@
+ {
+-  "release_id": "RSS-pre-exp-supervised206t207-path",
+-  "source_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
++  "release_id": "RSS-pre-exp-supervised206u207-tool",
++  "source_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+   "files": {
+     "run_mechanical_supervisor.py": "b45e1efd03d7e5f269bb76226c07b35ab662877a8c82443c2006e65ae50096d0",
+     "supervisor/contact_constraints.py": "277ec867bd8ef0ab700ba38e76069e89e3feee8614938212d84486c9462ede42",
+@@ -311,7 +311,7 @@
+     "evaluator/engine/transmission_model.py": "87af95f2f30389d8859282bb2e83f1e6aae9bcb288f6b22cef32b5f576c90377",
+     "evaluator/engine/catalog_stock_selections.py": "cd594cda5c12ef12d8246b20e06bcdf2fbb274be41ec5bfb1ee7cd50ec3195dd",
+     "evaluator/engine/brep_bounds.py": "58f73d69bb96beb6d95443377bcda8e4583d77ec84cdb83ce7778d40fe5d7460",
+-    "evaluator/engine/tool_paths.py": "c0d5198270210e9132f63878143265d4dae5f22c9a8e8e0f808039a866efa526",
++    "evaluator/engine/tool_paths.py": "9591890b00f0bae4a7e36870c2f1a2f766def7d4533fe304f1154264a69802c5",
+     "evaluator/engine/purchase_inventory.py": "43620837aa3fc43f1395af139fb7b5f4f45fedad54d70970f124157196571bc1",
+     "evaluator/engine/nominal.py": "1a3056f88c019ce039a54fec4d9f88d7ca4f910bbeb4ed7a6c4ba25ce2754f45",
+     "evaluator/engine/redundant_contact.py": "2d34ac4e3d7cb063049228f03d960f22ad12d59237a1343d1acc30bef6d7ef16",
+--- /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/vendor/release044/evaluator/engine/tool_paths.py
++++ /home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/vendor/release044/evaluator/engine/tool_paths.py
+@@ -67,7 +67,7 @@
+     if (target_end-offset).dot(a)>lo+1e-5:
+      results.append(answer('NO','tool_engagement',{'operation':op['id'],'reason':'Removal stroke does not clear the receiver entrance'}));continue
+    else:expected=target_end-A.Vector(*path[-1])+A.Vector(*path[0])
+-   spec=dict(library['insert_tool'],tip_radius_mm={'M2':1.,'M3':1.5}[r['thread']])
++   spec=dict(library['insert_tool'])
+    # Receiver remains an obstacle: nominal mandrel must fit the actual hole.
+   else:return unavailable('SUBMISSION_ERROR','assembly_tools',{'reason':'Operation target has no installed hardware record','operation':op['id']})
+   if axis.dot(direction)<1-1e-7 or (A.Vector(*entry[-1])-expected).Length>1e-5 or (A.Vector(*working[-1])-target_end).Length>1e-5:
+@@ -100,7 +100,7 @@
+   return unavailable('EXECUTION_ERROR','assembly_tools',{'reason':'Mandatory tool-operation coverage differs','expected':sorted(required),'visited':visited})
+  return answer('NO' if any(r['verdict']=='NO' for r in results) else 'YES','assembly_tools',{'checks':results,'all_operations_checked':True,
+   'expected_tool_operations':sorted(required) if required is not None else visited,'checked_tool_operations':visited,
+-  'scope':'Fixed-axis complete nominal tool paths; screw drive represented semantically, mandrel tip nominal M2/M3; ideal external holding'})
++  'scope':'Fixed-axis complete nominal tool paths; screw drive represented semantically, mandrel envelope from published tool library; ideal external holding'})
+ 
+ 
+ def endpoint_arrival(tool,point,installed):

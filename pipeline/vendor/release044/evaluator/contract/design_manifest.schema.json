@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "properties": {
+    "instances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "instance_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "instance_id"
+        ]
+      }
+    }
+  },
+  "required": [
+    "instances"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,38 @@
+{
+  "units": "mm N MPa",
+  "PLA": {
+    "density_g_mm3": 0.00124,
+    "E_MPa": 2000,
+    "nu": 0.35,
+    "tension_MPa": 12,
+    "compression_MPa": 20,
+    "shear_MPa": 8,
+    "model": "nominal isotropic screening; no guarantee of actual printed strength"
+  },
+  "steel": {
+    "density_g_mm3": 0.00785,
+    "E_MPa": 200000,
+    "nu": 0.3,
+    "von_mises_MPa": 200
+  },
+  "aluminum": {
+    "density_g_mm3": 0.0027,
+    "E_MPa": 69000,
+    "nu": 0.33,
+    "von_mises_MPa": 80
+  },
+  "brass": {
+    "density_g_mm3": 0.0085,
+    "E_MPa": 100000,
+    "nu": 0.34,
+    "von_mises_MPa": 80
+  },
+  "joint_defaults": {
+    "M2_preload_N": 20,
+    "M3_preload_N": 40,
+    "thread_friction": 0.15,
+    "clamp_friction": 0.15,
+    "gear_contact_friction": 0
+  },
+  "scope": "All values are fixed benchmark assumptions, not supplier certifications."
+}

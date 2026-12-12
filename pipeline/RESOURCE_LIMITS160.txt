@@ -1,0 +1,14 @@
+PIPELINE160 — DOUBLED FEM MESH COUNT CAPS
+Status: IMPLEMENTED_UNVALIDATED. Parent158 remains frozen.
+User request: increase the mesh limit by one time, interpreted as double.
+
+Per printed elastic body: maximum360000nodes and1800000tetrahedra.
+Updated consistently in mesh ingestion, assembly ingestion, final numerical validation, model policy, profile and evaluator packet/contract.
+
+Unchanged: nominal0.6mm target, minimum48circle nodes, C3D4 elements, geometry-fidelity checks, boundary-extension strategies, material/loads/contact laws,17criteria/weights,8GiB numerical address-space limit and configured experiment stage limits. Current typed submission format remains mechascent-typed-158-v1; no body/attribute change.
+
+This change removes the count guard for meshes within the new range. It does not prove the larger mesh can be solved within memory/time, establish mesh convergence, or fix the separate insert-tool compound enclosure bug seen in159. Resource/numerical errors remain unresolved, never fabricated strength zeros.
+
+Validation here is limited to source diff, syntax/schema/hash and constant consistency checks. No old design replay, procedural fixture, new Claude generation, solver execution or paid call. Fresh current-rule Claude integration and direct CAD/evidence inspection remain necessary for acceptance. No experiment restart or new run is authorized by this cap change.
+
+Inherited validation files and IMPLEMENTATION158.txt describe historical versions, not160 acceptance. See RELEASE_READINESS.json and separate mesh_limits_160/audit.json.

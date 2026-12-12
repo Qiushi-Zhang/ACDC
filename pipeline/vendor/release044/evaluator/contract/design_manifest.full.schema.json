@@ -1,0 +1,201 @@
+{
+  "type": "object",
+  "properties": {
+    "assembly_step_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "instances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "instance_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "material": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "instance_id",
+          "roles",
+          "material"
+        ]
+      }
+    },
+    "axis": {
+      "type": "object",
+      "properties": {
+        "origin_mm": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "origin_mm",
+        "direction"
+      ]
+    },
+    "motor": {
+      "type": "object",
+      "properties": {
+        "instances": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "instances"
+      ]
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "module_mm": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "sun": {
+            "type": "object",
+            "properties": {
+              "instance": {
+                "type": "string",
+                "minLength": 1
+              },
+              "teeth": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "required": [
+              "instance",
+              "teeth"
+            ]
+          },
+          "ring": {
+            "type": "object",
+            "properties": {
+              "instance": {
+                "type": "string",
+                "minLength": 1
+              },
+              "teeth": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "required": [
+              "instance",
+              "teeth"
+            ]
+          },
+          "planets": {
+            "type": "object",
+            "properties": {
+              "instances": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "teeth": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "required": [
+              "instances",
+              "teeth"
+            ]
+          },
+          "carrier": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "module_mm",
+          "sun",
+          "ring",
+          "planets",
+          "carrier"
+        ]
+      }
+    },
+    "output_instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "output_insert_seat_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^.+:Face[1-9][0-9]*$"
+      }
+    },
+    "ground_interface": {
+      "type": "object",
+      "properties": {
+        "instance": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inserts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "instance",
+        "inserts"
+      ]
+    }
+  },
+  "required": [
+    "assembly_step_sha256",
+    "instances",
+    "axis",
+    "motor",
+    "stages",
+    "output_instance_id",
+    "output_insert_seat_ids",
+    "ground_interface"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

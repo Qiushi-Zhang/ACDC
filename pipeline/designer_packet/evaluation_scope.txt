@@ -1,0 +1,39 @@
+EVALUATION SCOPE AND OUTCOMES
+The physical brief and criteria.json govern the task; criteria total100 without renormalization. Full feasibility is separate from additive points. Submission metadata describes the chosen design; it does not certify support, motion, assembly, sourcing or strength. Unsupported physics and evaluator errors remain explicit and are not fabricated physical failures. A deterministic admission rejection earns an explained overall zero. Policy zeros must preserve their reasons and null unmeasured physical values.
+
+The evaluator checks the submitted geometry, all physical occurrences, material and purchase identities, assembly states, part/tool access, fit geometry, support, motion and external mounting. Positive retention and intended rotation must be established from actual geometry; labels alone supply no restraint. No particular construction or layout is prescribed. Use only the published typed129 mechanical laws. No prose extension or agent-inferred mechanical law is accepted.
+
+Nominal scope: ideal geometry and small-motion operating relationships; no calibrated manufacturing clearance, frictional holding capacity, preload, fatigue or physical safety certification. This typed version admits fixed-orientation translation paths; rotational and elastic installation paths are outside the supported contract. Installation force and material survival are not evaluated. These limitations are not recommendations to use any deformable structure. Installation and installed-state behavior are separate obligations.
+
+Hardware reporting uses nominal M2/M3 thread-envelope diameters, at least one diameter of engagement and no geometric bottom penetration. Actual drive identities/envelopes come from tools.json and the chosen purchased item. Literal thread helices/drive tessellation are not required. No blanket printer-clearance offset is imposed. Geometric compatibility does not establish capacity.
+
+HC-05 uses uniform nominal0.6mm linear tetrahedral elements on printed product solids only; purchased/supplied bodies are rigid load-transfer intermediaries,, both +/-0.119375Nm input-rotor torques and equal opposite stator torques, prescribed external output/base conditions and actual material assignments. It is evaluated independently of assembly-path/tool failure when installed-state readiness passes. Complete numerically valid signed stress fields are required. PLA utilization is max(tensile principal/12MPa, compressive principal magnitude/20MPa, maximum shear/8MPa); other materials use the fixed von-Mises allowables. Any utilization>1 fails nominal strength. Displacements/rotations are diagnostics, not extra score gates. A completed unevaluable strength check has explained policy zero with null stress; numerical/integrity errors remain errors. This fixed mesh/linear metric is not mesh convergence, nonlinear contact or physical certification. Designer FEA or self-certified verdicts are not accepted.
+
+Manufacturing checks use the specified printer/material/nozzle/layer settings and independent slicing/layer evidence; all printed occurrences must meet the prescribed manufacturing conditions, including no generated support. MF-01 points are9.45 times the passing printed-occurrence fraction. FR-02 points are8.6 times the passing rotating-component fraction, with the original whole-design feasibility conjunction retained. SRC-01 points are5.95 times the verified matching purchased-unit fraction. Bounded unverified sourcing receives explicit policy zero, distinct from a demonstrated mismatch. Remaining hard criteria use their listed weights on a decided pass.
+
+Nominal objective points:
+SO-MASS =4.35*clamp((281-M_g)/150,0,1).
+SO-DIAMETER =4.35*clamp((70-D_mm)/14,0,1).
+SO-HEIGHT =4.35*clamp((50-H_mm)/19.3,0,1).
+SO-INERTIA =9.45/(1+J_output_kg_m2/0.0001).
+D is the measured conservative geometric upper bound; height uses complete product extent. Product mass includes the supplied motor at131g once. For mass/inertia only, represented purchased hardware uses measured CAD volume/inertia at0.0027g/mm3; logical inserts use their nominal thread-envelope cylinder at their declared installed placement. Printed material density remains as specified; external/temporary fixtures are excluded. These are nominal estimates, not verified supplier masses. Physical material/source checks and FEM allowables are unchanged. Operating inertia is phase-averaged kinetic energy at output+1rad/s, including spin/orbit and attached bodies, excluding supplied-motor internal inertia. Unrestrained motion is not assigned an arbitrary velocity or fake physical inertia.
+
+CONTACT POLICY148
+CONTACT_POLICY149.txt defines insertion-edge instructions, per-bearing same-body ring-isolation failure, and uniform ordinary-contact assumptions. No fillet/chamfer score or weight is added. General edge motion/FEM support is not implied by publication of these assumptions; unsupported computations remain explicit evaluator errors.
+
+VERSION158 MANDATORY: Read ASSEMBLY_BEARING158.txt. Use exact mechascent-typed-170-v1 versions and bearing geometry_model="plain_cylindrical_annuli". Bearing rings have no chamfers/fillets; other applicable insertion edges retain their instruction. Full-body nominal assembly includes the receiver and preserves internal operating joints of handled components.
+
+
+VERSION168 MANDATORY: Read EDGE_START168.txt. Use exact mechascent-typed-170-v1. Check only submitted starting positions and paths; no free-space reachability requirement. Required declared support/clamp face seats need positive area; edge-only touch is not a valid seat. All contact/force limitations remain explicit.
+
+VERSION170 MANDATORY: Read OPERATING_JOINTS170.txt and operating_kinematics.schema.json. Submit the complete exact-ID operating_kinematics.json tree, frames, joint types/axes, realization references and loop/gear coverage. This additive joint model supplies intended motion; all existing physical, support, assembly and FEM checks remain.
+
+NAMING POLICY UPDATE: Read NAMING_POLICY_V1.txt. drive_id/tool_id use exact tools.json keys; no prefixes or aliases. Proven naming violations receive only the documented dependent-criterion policy zeros. Evaluator/numerical/physical capability gaps are not naming violations.
+
+CURRENT RSS SCORING AND CONTINUATION
+Read RSS_PRE_EXP_POLICY.txt. Every ordinary attempt has a numeric reported total;
+independently verified criterion and occurrence credit is retained, unsupported
+credit is zero, and there is no renormalization. Raw physical/unknown/error status
+and original evidence remain separate. Failures and checking errors are provided
+in own-run feedback. Ordinary failures continue to N, protected failures halt.
+Read RSS_SUBMISSION_GUIDE.txt for current submission semantics and check limits.

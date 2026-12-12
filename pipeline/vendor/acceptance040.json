@@ -1,0 +1,57 @@
+{
+  "schema": "mechascent-experiment-acceptance-v1",
+  "status": "ACCEPTED_TESTED_NOMINAL_BENCHMARK_SCOPE",
+  "created_utc": "2026-11-26T00:14:39.634407+00:00",
+  "release_id": "mechascent-zero-shot-040",
+  "source_sha256": "5f96985d8c82aa9bacc3bba4a6eb74094f2c6e19ca2a5ad561bcc707f507075d",
+  "evaluator_files_verified": 297,
+  "source_byte_identical_to_audited_D6": true,
+  "evidence_bindings_verified": 127,
+  "signed_field_hashes_rechecked": 296,
+  "criteria": 17,
+  "maximum_points": 100,
+  "tests": {
+    "development": 520,
+    "isolated_CAD_unique": 579,
+    "historical_exclusions": 23,
+    "duplicate_imports_suppressed": 20
+  },
+  "actual_cases": [
+    {
+      "design": "D2",
+      "score": 15.507136594181945,
+      "decisions": 17,
+      "measured_strength": false,
+      "strength_reason": "READINESS_NOT_ESTABLISHED"
+    },
+    {
+      "design": "D6",
+      "score": 65.83292032879105,
+      "decisions": 17,
+      "measured_strength": true,
+      "strength_reason": "ALLOWABLE_EXCEEDED"
+    },
+    {
+      "design": "D10_SOL",
+      "score": 81.18155967980408,
+      "decisions": 17,
+      "measured_strength": true,
+      "strength_reason": "ALLOWABLE_EXCEEDED"
+    }
+  ],
+  "package_cli_preflight": "PASS",
+  "package_methods": "PASS",
+  "early_readiness_and_separate_assembly_and_explained_zero": "INDEPENDENTLY_AUDITED",
+  "old_reports_and_services_unchanged": true,
+  "new_experiment_started": false,
+  "universal_arbitrary_submission_guarantee": false,
+  "limitations": [
+    "Unsupported submission geometry may still produce an explicit evaluator capability error.",
+    "Unevaluable FEM benchmark zeros are not stress measurements.",
+    "Unknown nondecisive source/bridge subchecks remain explicit.",
+    "Source-model validation is evidence-handling validation, not five independent complete design experiments."
+  ],
+  "audit_source_sha256": "46a979f43c0d31220c5a9bc659c8f46237d9c09258e8217b8beb3c6c1bab1d69",
+  "public_preflight_sha256": "f06e4c36490bcc6ccfa342a344fc89efd884bc8ea22d9b3f11d4f9ae5c51c62e",
+  "public_methods_sha256": "754425ca210232fbdcea51a17a61a4794d11eb8ff8308e9f67b20ca6e5e61ed3"
+}

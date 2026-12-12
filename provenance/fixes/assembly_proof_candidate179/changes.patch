@@ -1,0 +1,180 @@
+--- parent/config/agent-led-048.json
++++ candidate/config/agent-led-048.json
+@@ -3,7 +3,7 @@
+   "name": "Agent-led engineering harness 048 development configuration",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- parent/config/debug-haiku-052.json
++++ candidate/config/debug-haiku-052.json
+@@ -3,7 +3,7 @@
+   "name": "Haiku medium debugging cohort 052",
+   "revisions": 8,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-haiku-5-5",
+--- parent/config/experiment.example.json
++++ candidate/config/experiment.example.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / Astra high / D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- parent/config/fable-medium-056.json
++++ candidate/config/fable-medium-056.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- parent/config/fable-medium-057.json
++++ candidate/config/fable-medium-057.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- parent/config/fable-medium-058.json
++++ candidate/config/fable-medium-058.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / rigorous feedback056 / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- parent/config/fable-medium-067.json
++++ candidate/config/fable-medium-067.json
+@@ -3,7 +3,7 @@
+   "name": "Fable medium / validated focused Astra sourcing067 / D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- parent/config/fable-medium-069.json
++++ candidate/config/fable-medium-069.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Fable medium / validated067 mechanics and sourcing / explicitly uncapped dollar spend069",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- parent/config/fable-medium-071.json
++++ candidate/config/fable-medium-071.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Fable medium / compact public-web sourcing071 / D0 plus four revisions",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-fable-5-2",
+--- parent/config/opus-medium-072.json
++++ candidate/config/opus-medium-072.json
+@@ -3,7 +3,7 @@
+   "name": "Fresh Opus medium / unchanged compact pipeline071 / D0 plus four revisions",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+--- parent/config/rss-pre-exp-sonnet-high.json
++++ candidate/config/rss-pre-exp-sonnet-high.json
+@@ -3,7 +3,7 @@
+   "name": "RSS-pre-exp / Sonnet5.5 HIGH / five attempts",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- parent/config/sonnet-medium-046.json
++++ candidate/config/sonnet-medium-046.json
+@@ -3,7 +3,7 @@
+   "name": "Sonnet 5.5 medium / Astra high / fresh D0 plus five revisions",
+   "revisions": 5,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+--- parent/config/typed-astra-low-129.json
++++ candidate/config/typed-astra-low-129.json
+@@ -3,7 +3,7 @@
+   "name": "Typed129 / Astra LOW / deterministic mechanics + HIGH sourcing / D0-D4",
+   "revisions": 4,
+   "feedback": "best_so_far_with_all_prior_feedback",
+-  "release_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "designer": {
+     "provider": "openai",
+     "model": "gpt-6-astra",
+--- parent/release.lock.json
++++ candidate/release.lock.json
+@@ -1,6 +1,6 @@
+ {
+-  "release_id": "RSS-pre-exp-supervised206q207-cache",
+-  "source_sha256": "518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57",
++  "release_id": "RSS-pre-exp-supervised206r207-proof",
++  "source_sha256": "e33f92aee574b947c44c91b8536bfcdca35aaab350deab4598bf3894a553d7aa",
+   "files": {
+     "evaluator/COVERAGE.txt": "95efd1a6f96335f94ae640ac69f7d8ed5b233cf7e479e70ff60060dc9a5049f7",
+     "evaluator/INTEGRATION_RELEASE.txt": "aa509181b2c2fb4edbbaf1b7a4f8e6e60d5b8c69613484e038d9ab59efdf9a51",
+@@ -146,7 +146,7 @@
+     "evaluator/engine/planar_contact.py": "b02213ac6276ed5e3c1ecb1af5a7e25ce7d795a163c9b9e1719d4916959b8ec6",
+     "evaluator/engine/planar_patch_oracle.py": "9ceb4c10042f986f3a89d18dfdfc5cf7604f560029a88ca846d5d25666570f2c",
+     "evaluator/engine/preserved_checks.py": "b839e558dcbedcc8fd99009f8702ab75afaf64d13f014d651d6993f7be26d5a7",
+-    "evaluator/engine/prismatic_cover.py": "ca09f1ec3980d47368a4c7338dddfb855dfb1d45ab4db81c465c7e0df8744db0",
++    "evaluator/engine/prismatic_cover.py": "555bf42a0b4c0836946c8bb6f3ca21af25edc24ea072ffc5d262a0be4ddbffd0",
+     "evaluator/engine/product_dimensions.py": "34d44ae9ce2511065949132e774596ed7f176baae6d4ff6a4522c30e03d6837a",
+     "evaluator/engine/purchase_inventory.py": "43620837aa3fc43f1395af139fb7b5f4f45fedad54d70970f124157196571bc1",
+     "evaluator/engine/purchased_part_result.py": "6ea2fdba55cdef272cf5be0d4a4ae640816332cc4cf24cecb92f9f638cd2515c",
+--- parent/vendor/release044/evaluator/engine/prismatic_cover.py
++++ candidate/vendor/release044/evaluator/engine/prismatic_cover.py
+@@ -276,8 +276,12 @@
+             prism=optional_candidate(rebuild,piece,errors,dict(kind='rectangular-superset',lo_mm=lo,hi_mm=hi))
+             method='rectangular-superset-fallback'
+         if prism is None:raise ValueError('No verified source-slab enclosure; '+str(errors))
+-        profile=profiles[-1];residual=material(piece.cut(prism))
+-        if residual>0:raise ValueError('Rebuilt profile does not cover its source slab')
++        profile=profiles[-1]
++        # optional_candidate has just accepted this exact prism only after
++        # valid finite piece.cut(prism) == 0. No intervening geometry operation
++        # occurs: reuse that proved zero instead of repeating the same Boolean.
++        # The independent full-source subtraction below is still mandatory.
++        residual=0.
+         slabs.append((lo,hi,profile,prism))
+         if not optimize_cones:base_entries.append((lo,hi,profile,prism,piece))
+         evidence.append(dict(lo_mm=lo,hi_mm=hi,source_volume_mm3=piece.Volume,

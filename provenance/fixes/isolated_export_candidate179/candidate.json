@@ -1,0 +1,31 @@
+{
+  "status": "IMPLEMENTED_UNVALIDATED",
+  "source": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-s207-isolated",
+  "parent": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-r207-proof",
+  "parent_package_sha256": "0eb162ec641a0c21bc45a8c5a132c708a897539eb2ccac22636a65ab4c84296f",
+  "package_sha256": "03e40af65126e34057e6367efc9336e7ee7e14c2224756dc3999bbec5a2bcc03",
+  "source_sha256": "d8fc80fc09a25ab9f65c34c5bdae4d67a10b8c0cb53b03c1844dd84771fe82c9",
+  "files": 903,
+  "byte_preserved": 886,
+  "changed_files": [
+    "config/agent-led-048.json",
+    "config/debug-haiku-052.json",
+    "config/experiment.example.json",
+    "config/fable-medium-056.json",
+    "config/fable-medium-057.json",
+    "config/fable-medium-058.json",
+    "config/fable-medium-067.json",
+    "config/fable-medium-069.json",
+    "config/fable-medium-071.json",
+    "config/opus-medium-072.json",
+    "config/rss-pre-exp-sonnet-high.json",
+    "config/sonnet-medium-046.json",
+    "config/typed-astra-low-129.json",
+    "release.lock.json",
+    "vendor/release044/evaluator/fem/extract.py",
+    "vendor/release044/evaluator/fem/native_export.py",
+    "vendor/release044/evaluator/fem/native_step_worker.py"
+  ],
+  "upstream_commit": "4e5d52589f622cec0a18a914a7b5ffd344ec4a16",
+  "scope": "Isolate disposable STEP audit in fresh pinned process; require original-source reload byte-equal to every measured parent BRep and unchanged original/file hashes; original BRep feeds unchanged mesh/face/load/solver path.120schildcap inside unchangedtotaldeadline. Actualnewimplementation integration pending."
+}

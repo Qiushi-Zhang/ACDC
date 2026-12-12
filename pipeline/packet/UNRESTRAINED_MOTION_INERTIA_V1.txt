@@ -1,0 +1,4 @@
+Development scoring revision: unrestrained-motion-inertia-v1
+User authorized 2026-11-25: proven unrestrained motion is an inertia benchmark failure worth zero points.
+The evaluator must retain a checked motion direction satisfying every measured support and gear equation, all unilateral inequalities, and zero change in normalized output rate. Verified finite-capture axial floating bearing rings retain their existing exemption.
+SO-INERTIA is DECIDED NO, zero points, with J_output_kg_m2 null. This is a witnessed benchmark design failure, not a fabricated inertia measurement. Missing prerequisites, execution failures, or an unverified claim of freedom remain unresolved. Other criterion weights, nominal mass, verified operating-inertia calculations, FEM and submitted geometry are unchanged. Prior frozen releases/results remain immutable.

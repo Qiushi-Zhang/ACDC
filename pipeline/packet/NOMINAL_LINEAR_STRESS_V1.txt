@@ -1,0 +1,31 @@
+NOMINAL LINEAR STRESS POLICY v1 — DEVELOPMENT REVISION
+
+Authorized by the user on 2026-11-25: remove deformation limits as score gates
+for the nominal simulation benchmark, with physical calibration left explicit.
+This policy supersedes conflicting deformation-gating statements in inherited
+historical contract notes for THIS development revision only. Frozen full-fem.18
+and every original report remain unchanged. The inherited pilot_release.json
+is parent provenance, not this development revision's release certificate;
+new execution snapshots and their source manifests bind the changed code.
+
+HC-05 retains 6.2 points and uniform nominal 0.6 mm C3D4 meshes. Both required
++/-0.119375 Nm motor cases, actual materials and fixed allowables, all original
+anchors, contact laws and installed-state mechanical admission remain.
+The later INDEPENDENT_FEM_AND_EXPLAINED_ZERO_V1.txt supersedes the inherited
+assembly-failure skip and defines explicitly explained unevaluable-FEM zeros.
+No CAD/reference mesh or computed stress is modified by this scoring change.
+
+Numerically valid complete fields in both signs are mandatory. All utilizations
+<=1 gives nominal YES/6.2; any utilization >1 gives nominal NO/0. Former limits
+0.1 rad body rotation and 5% elastic displacement/body span remain diagnostic
+warnings only. They cannot produce MODEL_OUTSIDE_REGIME as a score blocker.
+Invalid numerics, missing fields, invalid inputs and non-execution remain
+separate outcomes. No agent can override those checks or supply invented facts.
+
+Report the numerical stresses, full-load utilization, deformation diagnostics,
+policy identity and unchanged numerical evidence. Preserve any scaled-load
+linear diagnostic with its scope. Never present a nominal pass/fail as calibrated
+physical safety or a measured failure. Physical calibration, mesh convergence,
+contact opening/slip, nonlinear geometry/materials and print anisotropy remain
+outside this fixed nominal metric. No extra nonlinear solver is required solely
+to decide HC-05 under this authorized policy.

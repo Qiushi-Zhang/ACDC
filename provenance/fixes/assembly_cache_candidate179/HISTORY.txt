@@ -1,0 +1,44 @@
+Entry ID / UTC date / agent:
+ASTRA207-179-H / 2026-12-04T20:44:21.473166+00:00 / Astra207 supervisor
+
+Status and exact scope/version:
+Assembly cache candidate206q207-cache IMPLEMENTED,42inertmethods/527parsesPASS; nativeprofilepending, notacceptedsource.
+
+Trigger and authorization:
+169/171/172/174/175/179 supportedgeneralrepair inquiry: actualD2PlaceRelayPinion60stimeout eventuallyYES98.981s, repeated35–39scoverpasses.
+
+Affected requirements and preserved fixes:
+Samepath/staging/obstacles/material/1e-7volume/1e-6guard/60soperation600sassembly; parent206p includes206mLP/206nrestriction/206oselective/206pmass.
+
+Problem and root cause:
+Optionalcone refinement reconstructs alreadyverified slabs, repeatssections/Booleanunions/containment. Boundedcache canreuseexactverified base material while stillrechecking finalwholebodycoverage.
+
+Method in own words:
+Cache atmost4certifiedbasecovers by exactserializedsourcehash; bind everyprofile/prism/sourcepiece fingerprint and metadata copy. Refinecones againstsameactualpieces; repeatfullsource subtraction andcachemutationcheck beforeanycertificate.
+
+Exact files changed:
+/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-q207-cache/vendor/release044/evaluator/engine/prismatic_cover.py plusrelease/configbindings only; separatecandidate/tests/diff/manifest andownprofilelauncher/helper.
+
+Superseded behavior / unchanged:
+Avoid redundant baseconstruction only; originalproofs, errors/protected propagationand allsourcesremain. No universalperformance/completenessclaim.
+
+Validation and outcomes:
+42inertmethods incl34retaineddispatch invocations+8cache/proofflowguards;527parsesPASS,887parentfilesbytepreserved. Actualunchangedtargetprofileunder120sdiagnosticcap pending.
+
+Independent evidence/hash bindings:
+candidate 97bd421248ca4fe48f8b8207b28170339e19f93fe9729d64975a34281f980a4f core518293f1a06765c950d13bbba970fd89246ea20708fd5476ac36971922096e57; parent2166d7fa8287cd2c86d509113c2fa266b7f2b56411690fe99a23034234ab76e1. Originalrequest40/init/sourceinput boundbylauncher.
+
+Failures retained:
+Original60stimeoutand98.981sprofile preserved; prior205lregressedproposalnotselected. Newcacheperformance notpresumed.
+
+Score/numerical/API impact:
+No regrade/newscore/providercall/designerattempt. Propercredit unchangeduntil175adjudication andselectedprogrammaticrerun.
+
+Limitations and unfinished work:
+Targetdiagnosticneedsactualnativeexecution/review; possiblecachemiss/overhead/regressionstaysunknown. No fullassemblyintegration.
+
+Next action / prerequisites / sessions:
+Queueoneexactnativeprofileundersharedlease; currentcoupledmetrics6496continuesuninterrupted. 120sdiagnostic isnotextensionof60sbenchmarkbudget.
+
+Central metadata contribution:
+Coordinator singlewriter maymerge. Ownstatusandcontributiononly; noordinarysourcepromotion orcentraledit.

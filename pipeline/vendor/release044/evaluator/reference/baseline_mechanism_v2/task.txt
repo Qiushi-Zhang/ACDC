@@ -1,0 +1,117 @@
+# TASK: TWO-STAGE PLANETARY GEARBOX ACTUATOR
+
+## 1. TASK OVERVIEW
+- Design a fully assemblable, coaxial, two-stage planetary gearbox actuator driven by the MAD 5008 EEE 240 KV brushless motor.
+- The actuator must transmit motor rotation through two planetary reduction stages to a usable rotating output mounting surface.
+- Produce a mechanically complete design whose custom parts can be fabricated with the specified 3D printer and whose permitted purchased parts can be installed without redesign, manual fit correction, or modification of the printed geometry.
+- The engineering goals are to minimize total assembled actuator mass and reduce its outside diameter and overall height while satisfying every functional requirement and hard constraint.
+- REQUIRED DESIGN DELIVERABLES (for reproducible evaluation): Export a complete editable mechanical CAD assembly and precise STEP assembly, plus a per-instance BOM and machine-readable design_manifest.json identifying each part, planetary gear member and tooth count, datum axis, named motor/fixture/output interfaces, nominal mechanical connection type, mating face references, load-transfer connections, output insert seats, and sourced component SKUs. Labels are not enough without corresponding CAD geometry. The Evaluation Agent will use these fixed artifacts without guessing missing interfaces or repairing geometry.
+- ASSEMBLY REQUIREMENT (SCORED): Submit assembly_guide.md and assembly_plan.json. Give a complete sequence from separate parts to the final actuator, including subassemblies, insertion directions, temporary supports, screw/insert installation, tool IDs, tool approach and withdrawal, engagement depths, and required custom fixtures. Use the fixed tool library in /inputs/tools.json; a custom tool requires its own geometry and a viable fabrication/installation procedure. Instructions alone do not demonstrate assemblability: evaluation checks the actual CAD paths, interfaces and tool access.
+- DESIGN PHASE POLICY: Do not run FEM/FEA, install a structural solver or write a finite-element solver. Make the design using engineering reasoning and, if useful, ordinary analytical calculations. CAD validity, kinematics, collision, tolerance, printability and assembly checks are allowed. The independent evaluator performs FEM. No FEM files or stress evidence are required from the designer.
+
+## 2. FUNCTIONAL REQUIREMENTS (FR)
+- FR-01 | Motor integration: The actuator mechanically interfaces with the specified MAD 5008 EEE 240 KV motor and transfers torque from its rotating member to the first planetary stage.
+- FR-02 | Two-stage transmission: Two functional planetary reduction stages transmit power in sequence from the motor input to the final output.
+- FR-03 | Usable output: The final stage drives a rotating output surface that can mechanically attach to an external load using its four threaded mounting holes.
+- FR-04 | Mountability: The stationary structure has a mechanical interface to a rigid test fixture and provides a torque-reaction path while the output surface transmits or resists torque.
+
+## 3. HARD CONSTRAINTS (HC)
+- HC-01 | Specified motor: Use the MAD 5008 EEE, 240 KV motor. Treat the motor as a supplied, fixed component rather than a design variable. Reference motor envelope: approximately 56 mm diameter x 30.7 mm axial length; use the supplier's mechanical drawing to define the actual interfaces.
+- HC-02 | Exact reduction: The total kinematic reduction ratio from motor rotation to output rotation must be 16:1, realized by exactly two sequential planetary gear stages. Individual stage ratios and tooth counts are design variables.
+- HC-03 | Maximum envelope: The assembled actuator, including motor, gearbox, housing, output interface, and installed hardware, must fit within a cylinder of 70 mm maximum outer diameter and 50 mm maximum overall axial height.
+- HC-04 | Output mounting interface: Provide exactly four usable M2 threaded mounting holes on the output surface, each fitted with an M2 helical threaded insert (Helicoil-type). Hole layout may be designed freely. The Design Agent must provide screw access and clearance, and these assembly-access details ARE evaluator-checked.
+- HC-05 | Mechanical survival load: With the stationary housing fixed, the complete gearbox and all load-bearing components must withstand a quasi-static torque of at least 1.91 N*m applied at the output without fracture, loss of load-carrying function, or permanent deformation that prevents operation. This applies to gear teeth, carriers, shafts, housing, joints, and the output mounting interface. The independent evaluator tests this requirement. Do not run FEM during design. Provide the geometry and interface/connection definitions needed for the evaluator to set up the test.
+- HC-06 | Fastener restriction: Where screws or threaded inserts are used for fastening, use only M2 or M3 flat-head (countersunk) screws and M2 or M3 helical threaded inserts (Helicoil-type). The four output holes in HC-04 must specifically be M2. Commercial shafts and bearings are permitted as functional components; they are not substitutes for the restricted screw/insert fasteners.
+
+## 4. SOFT OBJECTIVES (SO)
+- SO-01 | Minimize total assembled actuator mass (g), including the motor, all printed parts, and every installed purchased component.
+- SO-02 | Minimize maximum actuator outside diameter (mm), subject to HC-03.
+- SO-03 | Minimize overall actuator axial height (mm), subject to HC-03.
+- These are continuous optimization objectives, not additional feasibility gates. Their normalization and relative scoring are defined only in eval.txt.
+
+## 5. ALLOWABLE MANUFACTURING METHODS & OUTSOURCING LINKS
+- MFG-01 | Custom-part fabrication: Use FDM 3D printing with a Bambu Lab P1S, 0.4 mm nozzle, and fixed 0.16 mm layer height.
+- MFG-02 | Material: Use classic/unfilled PLA for all custom printed parts; no alternative printed materials.
+- MFG-03 | Solid-print assumption: Target nominal 100% infill / solid internal fill for every printed part, and use solid-PLA material density in initial mass estimates. Print settings must be realizable in the selected slicer; do not assume that nominal 100% infill removes layer-boundary weakness, seams, or print defects.
+- MFG-04 | Printability and fit: Provide feasible print orientations and intended supports for PLA/P1S parts. Document running clearances, backlash, press-fit interference and practical installation. No sanding, reaming or reshaping is permitted except prescribed helical-insert hole preparation. Assembly sequence, geometric accessibility, seating and documented fit rules ARE evaluated. Printing quality itself is not simulated or physically certified.
+- MFG-05 | Purchased components: All additional outsourced assembly items (e.g., bearings, shafts, inserts, screws) must be sourced exclusively from Amazon or McMaster-Carr. The specified MAD motor is treated as supplied equipment and is exempt from this additional-component sourcing restriction.
+- MFG-06 | Design-only availability guidance: Prefer readily available components deliverable to US ZIP 20770 in less than four calendar days, with Amazon Prime assumed where applicable. Research public dimensions and availability where possible. Record links and uncertain dimensions or availability in design_notes.txt; do not invent delivery evidence. No frozen supplier catalog is required. The designer may model nominal purchased-part geometry when appropriate and must identify assumptions.
+- MFG-07 | Allowed supplier links:
+  - Amazon: https://www.amazon.com/
+  - McMaster-Carr: https://www.mcmaster.com/
+  - Specified supplied motor reference (not an additional allowed supplier): https://www.madcomponentsusa.com/mad-5008-eee-uav-drone-motor-170kv-240kv-300kv-340kv-400kv.html
+- MFG-08 | Exact sourced product identity, links and CAD mating-envelope correspondence are mandatory under SRC-01. Delivery estimates remain documented guidance, not certified availability. Assembly and torque checks retain their nominal models.
+- MOTOR DESIGN RESPONSIBILITY: Motor selection, mounting/attachment validity and motor assembly compatibility are design-only requirements, not evaluated constraints. Use the manufacturer drawing and core dimensions; official motor CAD is not required. Place the nominal motor envelope (56 mm diameter, 30.7 mm axial length) at z=0..30.7 mm, centered on the global Z axis, so envelope/mass measurements share one coordinate convention.
+
+
+## EXPERIMENT POLICY
+This experiment contains exactly four sequential design submissions, D0 through D3. D0 starts from scratch. D1, D2 and D3 each use a fresh session with all earlier submissions and their accepted evaluator reports in /inputs/previous. Use this feedback to improve the design, and submit a complete standalone package at each iteration. Record your review and report-driven changes in reflection.md. No human engineering guidance arrives during a design stage.
+Each design has 40 minutes and 2000000 input-excluding-cache-reads plus output tokens, with an additional 20000000 input-plus-output ceiling. Output includes reasoning. Time spent researching, modeling, checking, exporting and format validation counts. A final complete submission must be accepted before the deadline; partial and provisional files are preserved, assigned a policy zero without engineering evaluation, with explicit rejection feedback. They do not count as an on-time complete submission.
+Internet is available only through the web tool on the domains listed in /inputs/network_policy.json. Amazon and McMaster are the only additional-component suppliers. The supplied motor reference and approved software documentation/CDNs are also available. No unrestricted engineering-method search or material-property research; use supplied materials and your own engineering knowledge. Direct shell/Python network access is disabled. CAD, scientific Python, plotting, PDF extraction and image inspection are installed. The evaluator has a separate internet-enabled sandbox.
+The independent evaluator checks printed PLA load-bearing parts at +/-1.91 Nm output using fixed simplified static assumptions and the assembly interfaces. Do not run FEM during design. Provide enough geometry and interface documentation to reconstruct the load path.
+
+
+## 6. HARD CONSTRAINT RS-01 — BEARING-SUPPORTED ROTATION
+Every load-bearing rotational joint must use purchased rolling-element bearings,
+including input, intermediate carriers, each planet and output. Rigidly connected
+components may share supports. Provide radial and bilateral axial location and
+restraint against unwanted tilt while permitting intended rotation. Planet bearings
+alone do not support the carrier. Do not use printed sliding journals, incidental
+face contact, gear mesh or gravity as substitute support. Normal tooth contact is
+exempt. Model ring seats, shafts, spacers, shoulders and retainers and identify the
+member attached to each ring. Retaining hardware must not rub the relatively
+rotating ring, shield, seal or neighboring parts, or introduce unintended preload.
+Submit rotational_support.json and readable support_sections/ views. Follow the
+frozen nominal rules in /inputs/rotational_support.md, including the explicit
+support arrangements, fit, retention, clearance and installation checks. Only
+those nominal checks define this pilot's rotational smoothness gate; no friction
+simulation or physical smoothness claim is required. This does not relax the
+70mm x 50mm envelope, torque load or any prior assembly/manufacturing requirement.
+
+D0 starts from scratch. Prioritize satisfying all hard/binary requirements,
+including RS-01, then improve score, mass/dimensions and output-equivalent inertia.
+The score remains out of 100; RS-01 is a separate mandatory feasibility gate with
+no added points. A high score with RS-01 FAIL is infeasible. Preserve useful
+progress before the time/token limit. D1 through D3 use the earlier designs and accepted reports for hillclimbing; rank candidates by scoped feasibility first, then score.
+
+
+IMPROVED V1 — mandatory additions
+Read /inputs/improved_protocol.md in full. It is part of task.txt. Minimize output-equivalent drivetrain inertia as SO-INERTIA, with per-gear inertia also reported. All outsourced items MUST appear in bom.csv AND purchase_bom.csv with exact Amazon/McMaster product links and saved source evidence; supplied motor exempt from sourcing only. Supply procurement_notes.md, fit_table.json and inertia_map.json. Apply explicit nozzle-aware wall/bore allowances for fitting and press fitting, accounting for the 0.4 mm nozzle without treating nozzle diameter as dimensional error. Every press-fit entry MUST have actual CAD lead-in fillet, taper or chamfer. Every rotating group, explicitly the output and carriers, MUST have bearing support to fixed structure with bilateral axial retention and no unintended radial/tilt freedom. Existing nominal RS-01 is mandatory. Do not use planet gear contact/backlash as a bearing or axial retainer.
+The 100-point objective now uses FR27+HC31+AS10+MF10+mass4+diameter4+height4+inertia10; SRC-01, FIT-01 and RS-01 are feasibility gates. Prioritize feasibility first, then score.
+
+
+EXACT CAD REFERENCE ADMISSION — v19 (required for new submissions)
+All face indices refer to the final exported assembly.step, bound by its SHA256.
+Inspect the re-imported STEP; native-CAD indices are not interchangeable.
+Every fit record MUST have exactly two face_ids, one on hole_occurrence and one on
+shaft_occurrence. They must be inward/outward coaxial cylindrical surfaces with
+positive common axial engagement. If a structural connection cites that fit_id,
+its mating_faces MUST include that same exact pair. No nearest-face repair occurs.
+Every fixture_face_ids reference MUST be a planar external mounting face with
+area greater than 1 mm2. Do not name a cylindrical insert wall as a fixed face.
+Every non-gear/non-internal-bearing structural connection must provide finite,
+opposed, overlapping mating faces supported by the nominal planar/cylindrical/
+conical adapter. A fixed/bolted label alone is not attachment evidence.
+A read-only CAD reference check runs at submit. Errors identify the fit/connection
+and exact faces. You may correct your own submission within the ORIGINAL design
+budget; without an accepted valid final package the design receives score zero.
+The evaluator does not modify references or geometry. Kernel/time-limit failures
+are infrastructure failures, never evidence of an invalid design.
+
+FR-04 mounting: provide every connection from each stationary reaction member to
+an external planar anchor, including screw/head/insert/receiver and backing face
+pairs. The evaluator uses independently measured installed-thread, multibody
+form-closure and retained-interference-fit proofs AFTER procurement. A single
+flat contact or a declared rigid group does not immobilize the housing. Supply
+actual sourcing, dimensions and connected retainers for the chosen attachment.
+The nominal installed-thread assumption excludes finite thread/pullout capacity;
+HC-05 separately evaluates conditional component strength. Missing supplier data
+or unavailable numerical solutions remain explicit, never an invented PASS/FAIL.
+
+MANDATORY FINAL SUBMISSION COMPLETENESS (v20)
+Before acceptance the validator runs the SAME assembly pose/joint bookkeeping as A1. Every physical occurrence must finish installed at zero offset; every required structural connection (including its hardware) must have a valid completes_joints operation after all endpoints are present at matching poses. Subsequent motion/removal must not leave joints incomplete. Merely naming valid connection IDs is not sufficient. Return the exact missing IDs and fix inside the ORIGINAL designer budget.
+Purchase BOM: exact Amazon /dp/ASIN or /gp/product/ASIN or McMaster part-number URL matching sku; search/category/placeholder URLs are invalid. Use supplier amazon or mcmaster. Every purchased occurrence must occur exactly once and match bom.csv source_url. All solids of one bearing belong to one purchase row and count as ONE physical bearing. quantity counts installed physical units, NEVER packs. Supplier=supplied is reserved for the benchmark-supplied motor, whose BOM and manifest must agree; supplied motor can be omitted from purchase_bom.csv. Provide a precise selected variant, distinguishing physical dimensions/material/type and retail pack size from installed quantity.
+Select products with independent dimensional documentation. Listing conflicts and missing technical data cannot establish a match: choose a documented product during design. Record sources in source_evidence/procurement_notes.md; the evaluator retrieves independently and cannot treat designer statements as product facts. It compares bearing bore/OD/width; shaft diameter/length; screw thread/length/head dimensions; insert thread/installed length/finished receiver specification. Additional source fields needed by attachment/assembly remain in the existing guide.
+Invalid final format or incomplete declared operations/purchase coverage is a submission error, not an indeterminate engineering result. Corrections are allowed only inside the original design budget. No valid final submission => ZERO (invalid submission), with no evaluation helpers/CAD/FEM launched. Retrieval/solver/infrastructure errors remain distinct; a valid package does not guarantee engineering PASS.
+
+Canonical purchasing values: supplier must be exactly amazon, mcmaster, or supplied. bom.csv kind must agree with manifest material: PLA -> printed; supplied_motor -> supplied_motor; other materials -> purchased or nominal_purchased. A supplied-motor purchase row may leave sku/source_url empty, or omit the row entirely. Never mark installed purchased hardware as printed or supplied.

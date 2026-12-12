@@ -1,0 +1,2910 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "body": "astra_medium_experiment_103/Base",
+      "facets": 11116,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/MotorStator",
+      "facets": 3524,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/MotorRotor",
+      "facets": 2516,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/MotorBaseScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/MotorBaseScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/MotorBaseScrew2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/MotorBaseScrew3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1",
+      "facets": 8868,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Output",
+      "facets": 8718,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/CenterPin",
+      "facets": 1508,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/InputAdapter",
+      "facets": 6148,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1",
+      "facets": 2312,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1Cap",
+      "facets": 2956,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1Bearing0Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1Bearing0Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1Bearing1Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1Bearing1Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1CapScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1CapScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1Washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Sun1PinScrew",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1A",
+      "facets": 2312,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1ACap",
+      "facets": 2956,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1ABearing0Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1ABearing0Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1ABearing1Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1ABearing1Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1ACapScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1ACapScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1AWasher",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1APinScrew",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1B",
+      "facets": 2312,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BCap",
+      "facets": 2956,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BBearing0Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BBearing0Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BBearing1Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BBearing1Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BCapScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BCapScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BWasher",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet1BPinScrew",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1Cap",
+      "facets": 2956,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1Bearing0Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1Bearing0Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1Bearing1Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1Bearing1Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1CapScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Carrier1CapScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2A",
+      "facets": 2312,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2ACap",
+      "facets": 2956,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2ABearing0Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2ABearing0Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2ABearing1Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2ABearing1Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2ACapScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2ACapScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2AWasher",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2APinScrew",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2B",
+      "facets": 2312,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BCap",
+      "facets": 2956,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BBearing0Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BBearing0Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BBearing1Inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BBearing1Outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BCapScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BCapScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BWasher",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/Planet2BPinScrew",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/CenterPinScrew",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/RotorScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/RotorScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/RingHousing",
+      "facets": 6458,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/HousingScrew0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/HousingScrew1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/HousingScrew2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_103/HousingScrew3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_stator",
+      "facets": 4042,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_rotor",
+      "facets": 3524,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/base",
+      "facets": 11646,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/housing",
+      "facets": 7500,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/input_cap",
+      "facets": 4652,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/sun1",
+      "facets": 5060,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/carrier1",
+      "facets": 8836,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/output",
+      "facets": 13132,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_0",
+      "facets": 2796,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_0_cap",
+      "facets": 3284,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_1",
+      "facets": 2796,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_1_cap",
+      "facets": 3284,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_0",
+      "facets": 2796,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_0_cap",
+      "facets": 3284,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_1",
+      "facets": 2796,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_1_cap",
+      "facets": 3284,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/sun2_cap",
+      "facets": 3972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_washer1_0",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_washer1_1",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_washer1_2",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_washer2_0",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_washer2_1",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_washer2_2",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_0_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_0_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_0_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_0_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_1_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_1_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_1_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_1_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_2_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_2_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_2_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b1_2_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_0_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_0_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_0_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_0_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_1_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_1_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_1_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_1_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_2_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_2_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_2_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/b2_2_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_base_screw_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_base_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_base_screw_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_base_screw_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_top_screw_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/motor_top_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/housing_screw_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/housing_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/housing_screw_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/housing_screw_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/input_screw_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/input_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_screw1_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_screw1_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_screw1_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_0_cap_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_0_cap_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_1_cap_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet1_1_cap_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_screw2_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_screw2_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/pin_screw2_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_0_cap_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_0_cap_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_1_cap_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/planet2_1_cap_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/sun2_cap_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_101/sun2_cap_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_stator",
+      "facets": 3540,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_rotor",
+      "facets": 3032,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/base_cup",
+      "facets": 10608,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/ring_housing_1",
+      "facets": 6024,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/ring_housing_2",
+      "facets": 7528,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/carrier_1",
+      "facets": 15078,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/output_carrier",
+      "facets": 12578,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1",
+      "facets": 4612,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1_clip",
+      "facets": 988,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1_washer",
+      "facets": 1386,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2",
+      "facets": 6124,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2_clip",
+      "facets": 988,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2_washer",
+      "facets": 1386,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4",
+      "facets": 2840,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4_clip",
+      "facets": 972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4_washer",
+      "facets": 1134,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4_bearing_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4_bearing_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4_bearing_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4_bearing_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_coupler",
+      "facets": 6812,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_base_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_base_screw_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_base_screw_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_base_screw_4",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_sun_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/motor_sun_screw_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/gear_coupler_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/gear_coupler_screw_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_1_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_1_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_2_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_3_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_1_4_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/sun_2_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_1_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_2_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_3_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/planet_2_4_pin_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/interstage_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/interstage_screw_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/housing_screw_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/housing_screw_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/housing_screw_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_096/housing_screw_4",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_stator",
+      "facets": 3020,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_rotor",
+      "facets": 3524,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/housing",
+      "facets": 33920,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/sun1",
+      "facets": 6972,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/sun2",
+      "facets": 8186,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/planet1_0",
+      "facets": 3044,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/planet1_1",
+      "facets": 3044,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/planet1_2",
+      "facets": 3044,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/planet2_0",
+      "facets": 3252,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/planet2_1",
+      "facets": 3252,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/planet2_2",
+      "facets": 3252,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/carrier1",
+      "facets": 12500,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/output",
+      "facets": 12132,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_0_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_0_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_0_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_0_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip1_0",
+      "facets": 940,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap1_0",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw1_0",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_1_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_1_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_1_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_1_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip1_1",
+      "facets": 912,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap1_1",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw1_1",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_2_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_2_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_2_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_2_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip1_2",
+      "facets": 912,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap1_2",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw1_2",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_3_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_3_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_3_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B1_3_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip1_3",
+      "facets": 912,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap1_3",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw1_3",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_0_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_0_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_0_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_0_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip2_0",
+      "facets": 940,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap2_0",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw2_0",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_1_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_1_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_1_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_1_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip2_1",
+      "facets": 912,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap2_1",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw2_1",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_2_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_2_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_2_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_2_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip2_2",
+      "facets": 912,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap2_2",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw2_2",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_3_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_3_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_3_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/B2_3_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/clip2_3",
+      "facets": 912,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap2_3",
+      "facets": 2394,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/cap_screw2_3",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_base_screw0",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_base_screw1",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_base_screw2",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_base_screw3",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_sun_screw0",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/motor_sun_screw1",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/sun2_screw0",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/sun2_screw1",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_094/sun2_screw2",
+      "facets": 1382,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/motor_stator",
+      "facets": 2516,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/motor_rotor",
+      "facets": 2524,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/motor_base_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/motor_base_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/motor_base_screw2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/motor_base_screw3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/base",
+      "facets": 8580,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/case_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/case_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/case_screw2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/case_screw3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/housing",
+      "facets": 10528,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/sun_screw0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/sun_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/sun1",
+      "facets": 5626,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/shaft1",
+      "facets": 1508,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main1_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main1_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main1_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main1_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main_clip1",
+      "facets": 1000,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/shaft2",
+      "facets": 1508,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main2_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main2_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main2_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main2_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/main_clip2",
+      "facets": 1000,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/carrier1",
+      "facets": 10290,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/carrier_screw1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0",
+      "facets": 3864,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0_b0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0_b0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0_b1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0_b1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0_clip",
+      "facets": 996,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0_cap",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_0_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1",
+      "facets": 3864,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1_b0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1_b0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1_b1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1_b1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1_clip",
+      "facets": 996,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1_cap",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_1_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2",
+      "facets": 3864,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2_b0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2_b0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2_b1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2_b1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2_clip",
+      "facets": 996,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2_cap",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet1_2_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/carrier2",
+      "facets": 8962,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/carrier_screw2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0",
+      "facets": 3360,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0_b0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0_b0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0_b1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0_b1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0_clip",
+      "facets": 996,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0_cap",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_0_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1",
+      "facets": 3360,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1_b0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1_b0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1_b1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1_b1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1_clip",
+      "facets": 996,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1_cap",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_1_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2",
+      "facets": 3360,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2_b0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2_b0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2_b1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2_b1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2_clip",
+      "facets": 996,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2_cap",
+      "facets": 1638,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "astra_medium_experiment_090/planet2_2_screw",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/motor_stator",
+      "facets": 3020,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/motor_rotor",
+      "facets": 3020,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/base_plate",
+      "facets": 11644,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/housing",
+      "facets": 6368,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/sun1",
+      "facets": 5340,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/planet1_0",
+      "facets": 1308,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet1_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet1_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/planet1_1",
+      "facets": 1308,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet1_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet1_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/planet1_2",
+      "facets": 1308,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet1_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet1_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/planet2_0",
+      "facets": 1308,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet2_0_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet2_0_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/planet2_1",
+      "facets": 1308,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet2_1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet2_1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/planet2_2",
+      "facets": 1308,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet2_2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_planet2_2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/carrier1",
+      "facets": 4316,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_c1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_c1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/carrier2",
+      "facets": 7052,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_out_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/brg_out_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_stator_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_stator_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_stator_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_stator_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_housing_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_housing_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_housing_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_housing_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_sun_0",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_sun_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_sun_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "fable_medium_experiment_071/scr_sun_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/motor_stator",
+      "facets": 2516,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/motor_rotor",
+      "facets": 2020,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/base",
+      "facets": 10612,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/ring_housing",
+      "facets": 7160,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/sun1",
+      "facets": 4988,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/carrier1",
+      "facets": 3720,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/planet1a",
+      "facets": 1200,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/planet1b",
+      "facets": 1200,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/planet2a",
+      "facets": 1200,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/planet2b",
+      "facets": 1200,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/carrier2",
+      "facets": 5560,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp1a_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp1a_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp1b_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp1b_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp2a_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp2a_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp2b_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bp2b_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bc1_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bc1_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bc2_inner",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/bc2_outer",
+      "facets": 1008,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_stator_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_stator_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_stator_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_stator_4",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_ring_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_ring_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_ring_3",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_ring_4",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_sun_1",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    },
+    {
+      "body": "opus_medium_experiment_072/scr_sun_2",
+      "facets": 1130,
+      "exact_mesh_match": true,
+      "source_brep_unchanged": true
+    }
+  ],
+  "body_count": 484
+}

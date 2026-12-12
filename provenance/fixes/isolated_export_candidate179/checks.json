@@ -1,0 +1,22 @@
+{
+  "status": "PASS_PROTOCOL_ONLY",
+  "methods": 13,
+  "failures": 0,
+  "errors": 0,
+  "package_python_parses": 528,
+  "package_sha256": "03e40af65126e34057e6367efc9336e7ee7e14c2224756dc3999bbec5a2bcc03",
+  "implementation_sha256": {
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-s207-isolated/vendor/release044/evaluator/fem/native_export.py": "b69e3288b3801d553e864b2b6f083a1652d4cff4709e68c59a11baad3756ea38",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-s207-isolated/vendor/release044/evaluator/fem/native_step_worker.py": "694551cb4ff2cecc990ba970c14550c56ad5e6c70a71548f47e5ef91373a87ff",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-s207-isolated/vendor/release044/evaluator/fem/extract.py": "9e732b222b6bc064db000a3fef92d3acce494ec2eb662cbb2937be5805c9df87"
+  },
+  "log_sha256": "18349f8a78b24943ae3fd2681c0ed92ad10880d94df15a0c646ba25196739871",
+  "tests_sha256": "f47fb8fa9e6a4f94ddec02a41bd9b43c3e085f1083432d1b8ff2fe92535db8dd",
+  "retained_assembly_checks": {
+    "path": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/thread_split_179/contributions/207/assembly_proof_candidate179/checks.json",
+    "sha256": "09a328a10137d4353d4a4b5e8dd24d84b6a581254d39557e7aaf0ab3b23807dd",
+    "methods": 49,
+    "implementation_byte_identical": true
+  },
+  "actual_native_integration": false
+}

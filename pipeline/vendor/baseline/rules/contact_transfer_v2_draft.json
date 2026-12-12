@@ -1,0 +1,17 @@
+{
+  "version": "planar-contact-transfer-v2-draft",
+  "status": "UNPUBLISHED_PROSPECTIVE_ASSUMPTION",
+  "measurement_tessellation_deflection_mm": 0.1,
+  "midpoint_refinements": 1,
+  "maximum_contact_cells": 2048,
+  "model": "Two rigid bodies; unilateral frictionless compression through actual opposing planar contact. Nonoverlapping fully contained triangular cells carry uniform normal pressure. Every cell uses the smaller endpoint material compressive allowable from materials.json; operation loads and gravity use the gripper rule load factor. Force and moment equilibrium and every capacity bound are independently verified. Operation endpoints bound intermediate loads by convexity. The receiving body must independently pass the stationary grip check for the resulting reactions and its own loads.",
+  "excluded": [
+    "Thread, spring, press-fit and adhesive transfer",
+    "Friction between workpiece bodies",
+    "Whole-body elastic stress, bending, buckling and fracture",
+    "Stability margin or retention under arbitrary loads",
+    "Other loaded bodies and joint networks",
+    "Initial/final support and simultaneous moving tools",
+    "Grounding a submitted body by declaration"
+  ]
+}

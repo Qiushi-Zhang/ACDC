@@ -1,0 +1,210 @@
+{
+  "type": "object",
+  "properties": {
+    "units": {
+      "const": "mm"
+    },
+    "assembly_step_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "nominal_model": {
+      "const": "bearing-support-rigid-v1"
+    },
+    "grounded": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "stationary": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "rotating": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "instance": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "axis": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "direction": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "direction"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "instance",
+          "reference",
+          "axis"
+        ]
+      },
+      "minItems": 1
+    },
+    "hardware": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "bearings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "bearing_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "axis": {
+            "type": "object",
+            "properties": {
+              "origin_mm": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "direction": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "origin_mm",
+              "direction"
+            ]
+          },
+          "inner_ring": {
+            "type": "object",
+            "properties": {
+              "instance": {
+                "type": "string",
+                "minLength": 1
+              },
+              "owner": {
+                "type": "string",
+                "minLength": 1
+              },
+              "seat_connection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "axial_mode": {
+                "enum": [
+                  "located",
+                  "floating"
+                ]
+              }
+            },
+            "required": [
+              "instance",
+              "owner",
+              "seat_connection",
+              "axial_mode"
+            ]
+          },
+          "outer_ring": {
+            "type": "object",
+            "properties": {
+              "instance": {
+                "type": "string",
+                "minLength": 1
+              },
+              "owner": {
+                "type": "string",
+                "minLength": 1
+              },
+              "seat_connection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "axial_mode": {
+                "enum": [
+                  "located",
+                  "floating"
+                ]
+              }
+            },
+            "required": [
+              "instance",
+              "owner",
+              "seat_connection",
+              "axial_mode"
+            ]
+          }
+        },
+        "required": [
+          "bearing_id",
+          "type",
+          "axis",
+          "inner_ring",
+          "outer_ring"
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "units",
+    "assembly_step_sha256",
+    "nominal_model",
+    "grounded",
+    "stationary",
+    "rotating",
+    "hardware",
+    "bearings"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

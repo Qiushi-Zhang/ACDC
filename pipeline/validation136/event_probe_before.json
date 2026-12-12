@@ -1,0 +1,173 @@
+{
+  "phase": "before",
+  "source": "136",
+  "input": {
+    "structural_interfaces.json": {
+      "connections": [
+        {
+          "id": "clamp",
+          "a": "p",
+          "b": "q",
+          "mechanism": "bolted",
+          "hardware": [
+            "s"
+          ]
+        },
+        {
+          "id": "thread",
+          "a": "s",
+          "b": "q",
+          "mechanism": "thread_engagement",
+          "hardware": [
+            "s"
+          ]
+        }
+      ],
+      "installed_screws": [
+        {
+          "id": "s",
+          "insert_id": "i"
+        }
+      ],
+      "nominal_inserts": [
+        {
+          "id": "i"
+        }
+      ],
+      "clamp_stacks": [
+        {
+          "id": "stack",
+          "connection_id": "clamp",
+          "screw": "s",
+          "members": [
+            "s",
+            "p",
+            "q"
+          ]
+        }
+      ]
+    },
+    "assembly_plan.json": {
+      "operations": [
+        {
+          "id": "event",
+          "instances": [
+            "s"
+          ],
+          "process_type": "fasten",
+          "establishes_connections": [
+            "thread"
+          ],
+          "removes_connections": [],
+          "tool_axis": [
+            0,
+            0,
+            1
+          ],
+          "tool_tip_path": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "tool_withdrawal_tip_path": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "indirect_clamp",
+          "instances": [
+            "p"
+          ],
+          "process_type": "place",
+          "establishes_connections": [
+            "clamp"
+          ],
+          "removes_connections": [],
+          "tool_axis": [
+            0,
+            0,
+            1
+          ],
+          "tool_tip_path": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "tool_withdrawal_tip_path": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    "design_manifest.json": {
+      "instances": [
+        {
+          "instance_id": "s"
+        },
+        {
+          "instance_id": "p"
+        },
+        {
+          "instance_id": "q"
+        }
+      ]
+    },
+    "rotational_support.json": {
+      "bearings": []
+    }
+  },
+  "result": {
+    "schema": "typed-relation-bindings-v1",
+    "bolted": {
+      "clamp": {
+        "screws": [
+          "s"
+        ],
+        "stacks": [
+          "stack"
+        ]
+      }
+    },
+    "screw_operations": {
+      "s": [
+        "event"
+      ]
+    },
+    "required_tool_operations": [
+      "event"
+    ],
+    "errors": []
+  }
+}

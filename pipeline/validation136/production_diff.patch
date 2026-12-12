@@ -1,0 +1,263 @@
+--- 134/vendor/release044/evaluator/engine/bearing_support.py
++++ 136/vendor/release044/evaluator/engine/bearing_support.py
+@@ -319,6 +319,10 @@
+    except ValueError as exc:raise Gap('Complete distributed planar boundary unavailable: '+str(exc))
+    evidence['distributed_planar_contacts']['boundary_oracles']=net.planar_patches
+    evidence['distributed_planar_contacts']['unresolved']=[]
++  if 'submission_contract.json' in ctx['documents']:
++   from retention_claims import evaluate as evaluate_claims
++   try:evidence['declared_retention_checks']=evaluate_claims(net,sh,ctx['documents'],r,evidence['bearings'])
++   except ValueError as exc:raise Gap('Declared retention claim: '+str(exc))
+   ground=r['grounded'][0]
+   for n in r['stationary']:
+    evidence['queries'].append(net.query('stationary:'+n,n,ground,[0,0,1],list(sh[n].CenterOfMass)))
+@@ -414,9 +418,9 @@
+   evidence['matrix']=dict(bodies=net.names,length_scale_mm=net.scale,equalities=[x.tolist() for x in net.eq],unilateral_rows=[x.tolist() for x in net.ub],equality_labels=net.labels)
+   if net.planar_patches:evidence['matrix']['planar_patches']=net.planar_patches
+   evidence['limits']='Infinitesimal nominal support, ideal fitted ring anti-creep and ideal installed screw retention. No fit/preload capacity, life, assembly feasibility, gear-driven kinematics or full-cycle collision claim.'
+-  failed=clamp_failures or rubbing or any(q['verdict']=='NO' for q in evidence['queries']+evidence['ring_ownership'])
+-  if not failed and any(q['verdict'] is None for q in evidence['ring_ownership']):
+-   return unavailable('PIPELINE_GAP','bearing_support',dict(evidence,reason='Finite ring retention remains unresolved; instantaneous contact network is complete'))
++  failed=clamp_failures or rubbing or any(q['verdict']=='NO' for q in evidence['queries']+evidence['ring_ownership']+evidence.get('declared_retention_checks',[]))
++  if not failed and any(q['verdict'] is None for q in evidence['ring_ownership']+evidence.get('declared_retention_checks',[])):
++   return unavailable('PIPELINE_GAP','bearing_support',dict(evidence,reason='Finite ring retention or a declared signed claim remains unresolved; full physical support evidence retained'))
+   return answer('NO' if failed else 'YES','bearing_support',evidence)
+  except PhysicalNo as exc:
+   evidence['reason']=str(exc);return answer('NO','bearing_support',evidence)
+--- 134/vendor/release044/evaluator/engine/benchmark_mounting.py
++++ 136/vendor/release044/evaluator/engine/benchmark_mounting.py
+@@ -64,7 +64,8 @@
+             before=dict(poses,**{n:path[0]});poses[n]=path[-1];introduced.add(n)
+             trace.append(dict(operation=op['id'],poses_before=before,poses_after=dict(poses)))
+         if introduced!=ids:raise ValueError('External procedure does not introduce exactly the plate and screws')
+-        checks.append(evaluate_trace(local,answer('YES','external_trace',dict(steps=trace))))
++        checks.append(evaluate_trace(local,answer('YES','external_trace',dict(steps=trace)),
++            required_operations=[op['id'] for op in group['operations'] if set(op['instances']) & set(screws)]))
+         expected=(docs['design_manifest.json']['ground_interface']['inserts'] if group['kind']=='base'
+                   else [inserts_id for inserts_id,r in inserts.items() if r['face'] in docs['design_manifest.json']['output_insert_seat_ids']])
+         if sorted(targets)!=sorted(expected):
+--- 134/vendor/release044/evaluator/engine/retention_claims.py
++++ 136/vendor/release044/evaluator/engine/retention_claims.py
+@@ -0,0 +1,87 @@
++"""Verify signed, explicitly declared ring stops on measured CAD constraints.
++
++These diagnostic networks never add restraints to the physical support model.
++All ring incident restraints except its fitted seat and named stops are removed;
++the other measured bodies retain their constraints, so a loose cap is not a stop.
++Internal bearing ties cannot supply independent retention of either ring.
++"""
++import copy
++import numpy as np
++from support_network import Network
++
++def isolated_network(net,ring,seat_label,allowed_labels=()):
++    out=Network(net.centers);i=net.idx[ring]
++    def incident(row):return bool(np.any(np.abs(np.asarray(row)[i:i+6])>1e-14))
++    def allowed(label):return any(label.startswith(prefix+':') for prefix in [seat_label,*allowed_labels])
++    for row,label in zip(net.eq,net.labels):
++        if label.startswith('bearing:'):continue
++        if not incident(row) or allowed(label):out.eq.append(row.copy());out.labels.append(label)
++    out.ub=[row.copy() for row in net.ub if not incident(row)]
++    out.planar_patches=[copy.deepcopy(p) for p in net.planar_patches
++        if ring not in {ref.rsplit(':Face',1)[0] for ref in p['faces']}]
++    return out
++
++def add_contact(net,shapes,refs):
++    from cad_predicates import face,contact_surface_centroid
++    a,af=face(shapes,refs[0]);b,bf=face(shapes,refs[1]);patch=af.common(bf)
++    if af.distToShape(bf)[0]>1e-5:return dict(valid=False,reason='Declared stop faces have a gap',faces=refs)
++    if patch.Area>1e-6:
++        kinds=[type(f.Surface).__name__ for f in (af,bf)]
++        if kinds==['Plane','Plane']:
++            normal=np.asarray(list(af.normalAt(0,0)));other=np.asarray(list(bf.normalAt(0,0)))
++            if normal@other>-1+1e-7:return dict(valid=False,reason='Stop face normals are not opposed',faces=refs)
++            from planar_patch_oracle import measure
++            proof=measure(net,shapes,dict(faces=refs,normal=normal.tolist(),point_mm=list(contact_surface_centroid(patch))))
++        elif kinds==['Cone','Cone']:
++            from cone_patch_oracle import measure
++            proof=measure(net,a,b,af,bf,refs)
++        elif kinds==['Cylinder','Cylinder']:
++            from cylinder_patch_oracle import measure
++            proof=measure(net,a,b,af,bf,refs)
++        else:raise ValueError('Declared retention contact requires an unsupported surface adapter: '+str(refs))
++        net.planar_patches.append(proof)
++        return dict(valid=True,faces=refs,proof=proof)
++    from line_contact import measure,ContactGap
++    from bearing_support import face_bounds_separate
++    try:proofs=measure(shapes[a],shapes[b],face_bounds_separate)
++    except ContactGap as exc:raise ValueError('Declared retention edge contact: '+str(exc))
++    selected=[p for p in proofs if [a+':Face'+str(p['face_indices'][0]),b+':Face'+str(p['face_indices'][1])]==refs]
++    if not selected:raise ValueError('Declared retention faces lack a complete positive-area or line-contact certificate: '+str(refs))
++    for p in selected:
++        for point in p['endpoints_mm']:net.ub.append(net.row(a,b,p['normal'],point))
++    return dict(valid=True,faces=refs,line_proofs=selected)
++
++def evaluate(net,shapes,docs,support,measured_bearings):
++    si=docs['structural_interfaces.json'];connections={c['id']:c for c in si['connections']};results=[]
++    for bearing,measured in zip(support['bearings'],measured_bearings):
++        for key in ('inner_ring','outer_ring'):
++            record=bearing[key];ring=record['instance']
++            for direction,sign in [('positive',1),('negative',-1)]:
++                ids=record['retention_connections'][direction];labels=[]
++                for cid in ids:
++                    c=connections[cid]
++                    if c['mechanism']=='bolted':
++                        for stack in si['clamp_stacks']:
++                            if stack['connection_id']==cid:
++                                labels.extend(['clamp:'+stack['id'],'installed_screw:'+stack['screw']])
++                    elif c['mechanism']=='thread_engagement':
++                        labels.extend('installed_screw:'+n for n in (c['a'],c['b']))
++                diagnostic=isolated_network(net,ring,'seat:'+record['seat_connection'],labels)
++                contacts=[];gaps=[]
++                for cid in ids:
++                    c=connections[cid]
++                    if c['mechanism']!='surface_contact':continue
++                    for refs in c['mating_faces']:
++                        if ring in {ref.rsplit(':Face',1)[0] for ref in refs}:
++                            try:contacts.append(dict(connection=cid,**add_contact(diagnostic,shapes,refs)))
++                            except ValueError as exc:gaps.append(dict(connection=cid,faces=refs,reason=str(exc)))
++                # An omitted unsupported contact cannot justify a motion witness.
++                # A separately measured false mandatory claim still suffices NO.
++                witness=None if gaps else diagnostic.motion(diagnostic.row(ring,record['owner'],measured['axis'],measured['point_mm']),sign)
++                verdict=('NO' if any(not p['valid'] for p in contacts) else None if gaps
++                         else 'NO' if witness['available'] else 'YES')
++                results.append(dict(bearing=bearing['bearing_id'],ring=ring,owner=record['owner'],direction=direction,
++                    connections=ids,verdict=verdict,contacts=contacts,witness=witness,capability_gaps=gaps,
++                    rule='Named direct stops plus measured attachment of surrounding bodies, excluding all internal bearing ties and unlisted ring contacts',
++                    finding_scope='Declared signed retention claim; does not replace the full physical support network'))
++    return results
+--- 134/vendor/release044/evaluator/engine/tool_paths.py
++++ 136/vendor/release044/evaluator/engine/tool_paths.py
+@@ -16,7 +16,7 @@
+  state=assembly_state(ctx,{})
+  return evaluate_trace(ctx,state)
+ 
+-def evaluate_trace(ctx,state):
++def evaluate_trace(ctx,state,required_operations=None):
+  """Internal reuse for an independently constructed external-mount trace.
+ 
+  The public compiler only routes evaluate(); submitted trace certificates are
+@@ -27,8 +27,17 @@
+  library=json.loads((Path(__file__).resolve().parents[1]/'reference/baseline_mechanism_v2/tools.json').read_text())
+  inserts={r['id']:r for r in si.get('nominal_inserts',[])};screws={r['id']:r for r in si.get('installed_screws',[])}
+  steps={s['operation']:s for s in state['evidence']['steps']};results=[]
++ required=set(required_operations) if required_operations is not None else None;visited=[]
++ if required is None and 'submission_contract.json' in docs:
++  from typed_relations import compile_relations
++  binding=compile_relations(docs)
++  if binding['errors']:return unavailable('SUBMISSION_ERROR','assembly_tools',{'issues':binding['errors']})
++  required=set(binding['required_tool_operations'])
+  for op in plan['operations']:
+-  if op['process_type'] not in ('fasten','insert_install','insert_remove'):continue
++  if required is not None:
++   if op['id'] not in required:continue
++  elif op['process_type'] not in ('fasten','insert_install','insert_remove'):continue
++  visited.append(op['id'])
+   if len(op['instances'])!=1:return unavailable('PIPELINE_GAP','assembly_tools',{'reason':'Multi-tool simultaneous operation needs synchronized path adapter','operation':op['id']})
+   identity=op['instances'][0];axis=A.Vector(*op['tool_axis']);axis.normalize();entry=op['tool_tip_path'];withdrawal=op['tool_withdrawal_tip_path'];before=steps[op['id']]['poses_before']
+   path=op['translation_path'];working=working_path(op)
+@@ -81,7 +90,10 @@
+     r=pair(tool,obstacle,points);r.update(operation=op['id'],obstacle=n,phase=phase);results.append(r)
+  if any(r['category'] not in ('ENGINEERING','PIPELINE_GAP') for r in results):return unavailable('EXECUTION_ERROR','assembly_tools',{'checks':results})
+  if any(r['verdict'] is None for r in results) and not any(r['verdict']=='NO' for r in results):return unavailable('PIPELINE_GAP','assembly_tools',{'checks':results})
++ if required is not None and (set(visited)!=required or len(visited)!=len(required)):
++  return unavailable('EXECUTION_ERROR','assembly_tools',{'reason':'Mandatory tool-operation coverage differs','expected':sorted(required),'visited':visited})
+  return answer('NO' if any(r['verdict']=='NO' for r in results) else 'YES','assembly_tools',{'checks':results,'all_operations_checked':True,
++  'expected_tool_operations':sorted(required) if required is not None else visited,'checked_tool_operations':visited,
+   'scope':'Fixed-axis complete nominal tool paths; screw drive represented semantically, mandrel tip nominal M2/M3; ideal external holding'})
+ 
+ 
+--- 134/vendor/release044/evaluator/engine/typed_contract.py
++++ 136/vendor/release044/evaluator/engine/typed_contract.py
+@@ -89,6 +89,9 @@
+         p='assembly_plan.json/operations/'+str(op.get('id'))
+         if op.get('process_type') not in PROCESSES:err(p+'/process_type','Unknown/unimplemented process; exact registry value required')
+         if any(k in op for k in ('rotation_path','orientation_path','helical_path')):err(p,'Rotating/helical assembly trajectories are outside this version; never discarded')
++    if not errors:
++        from typed_relations import compile_relations
++        errors.extend(compile_relations(docs)['errors'])
+     return errors
+ 
+ def validate_geometry(ctx):
+--- 134/vendor/release044/evaluator/engine/typed_relations.py
++++ 136/vendor/release044/evaluator/engine/typed_relations.py
+@@ -0,0 +1,79 @@
++"""Cross-record semantic invariants, independent of object/operation names.
++
++No CAD inference or physical restraints are granted here. This single binding
++record is used by admission and mandatory tool-obligation dispatch.
++"""
++def compile_relations(docs):
++    si=docs['structural_interfaces.json'];plan=docs['assembly_plan.json']
++    connections={c['id']:c for c in si['connections']}
++    screws={s['id']:s for s in si.get('installed_screws',[])}
++    inserts={s['id']:s for s in si.get('nominal_inserts',[])}
++    bodies={b['instance_id']:b for b in docs['design_manifest.json']['instances']}
++    errors=[];bindings={};required=[];screw_events={s:[] for s in screws}
++    def err(path,reason):errors.append(dict(path=path,reason=reason))
++    for c in connections.values():
++        if c['mechanism']!='bolted':continue
++        stacks=[s for s in si.get('clamp_stacks',[]) if s['connection_id']==c['id']]
++        expected={s['screw'] for s in stacks}
++        allowed={n for s in stacks for n in s['members']}
++        allowed.update(screws[n]['insert_id'] for n in expected if n in screws)
++        hardware=set(c['hardware'])
++        if not expected or not expected<=hardware or hardware-allowed:
++            err('structural_interfaces.json/connections/'+c['id']+'/hardware',
++                'Hardware must include every associated clamp screw and only members/receivers of its actual clamp stacks')
++        actual_screws={n for n in hardware if n in screws}
++        if actual_screws!=expected:
++            err('structural_interfaces.json/connections/'+c['id']+'/hardware','Connection screws differ from associated clamp-stack screws')
++        bindings[c['id']]=dict(screws=sorted(expected),stacks=[s['id'] for s in stacks])
++    for op in plan['operations']:
++        acting=set(op['instances']);established=[connections[k] for k in op['establishes_connections'] if k in connections]
++        participating=set()
++        for c in established:
++            candidates=(set(bindings[c['id']]['screws']) if c['mechanism']=='bolted' else
++                        {c['a'],c['b']} & set(screws) if c['mechanism']=='thread_engagement' else None)
++            if candidates is not None:
++                if not acting & candidates:
++                    err('assembly_plan.json/operations/'+op['id'],'Establishing screw relation '+c['id']+' requires its actual screw as the acting participant')
++                participating.update(acting & candidates)
++        if participating:
++            required.append(op['id'])
++            if op['process_type']!='fasten' or len(acting)!=1:
++                err('assembly_plan.json/operations/'+op['id'],'Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure')
++            for n in participating:screw_events[n].append(op['id'])
++        released=[connections[k] for k in op.get('removes_connections',[]) if k in connections]
++        removing=set()
++        for c in released:
++            candidates=(set(bindings[c['id']]['screws']) if c['mechanism']=='bolted' else
++                        {c['a'],c['b']} & set(screws) if c['mechanism']=='thread_engagement' else None)
++            if candidates is not None:
++                if not acting & candidates:
++                    err('assembly_plan.json/operations/'+op['id'],'Releasing screw relation '+c['id']+' requires its actual screw as the acting participant')
++                removing.update(acting & candidates)
++        if removing:
++            required.append(op['id'])
++            if op['process_type']!='remove' or len(acting)!=1:
++                err('assembly_plan.json/operations/'+op['id'],'Releasing an installed screw requires a singleton remove operation and complete tool procedure')
++        if op['process_type']=='fasten' and (len(acting)!=1 or not acting<=set(screws) or not participating):
++            err('assembly_plan.json/operations/'+op['id'],'Fasten must operate one installed screw and establish its actual thread or clamp relation')
++        logical=acting & set(inserts)
++        if logical and op['process_type'] not in ('insert_install','insert_remove'):
++            err('assembly_plan.json/operations/'+op['id'],'Logical insert operations must use insert_install or insert_remove')
++        if logical or op['process_type'] in ('insert_install','insert_remove'):
++            required.append(op['id'])
++        if participating or removing or logical or op['process_type']=='fasten':
++            if not all(k in op for k in ('tool_axis','tool_tip_path','tool_withdrawal_tip_path')):
++                err('assembly_plan.json/operations/'+op['id'],'Mandatory hardware operation lacks tool axis, approach or withdrawal')
++    for n,events in screw_events.items():
++        if not events:err('structural_interfaces.json/installed_screws/'+n,'Installed screw lacks an explicit fastening/connection-establishment operation')
++    for b in docs['rotational_support.json']['bearings']:
++        for key in ('inner_ring','outer_ring'):
++            ring=b[key]
++            for sign,ids in ring['retention_connections'].items():
++                direct=[connections[i] for i in ids if i in connections and ring['instance'] in (connections[i]['a'],connections[i]['b'])]
++                # A fitted cylindrical seat has no axial stop. Internal bearing,
++                # motor and gear laws cannot certify independent ring retention.
++                if not any(c['mechanism'] in ('surface_contact','bolted','thread_engagement') for c in direct):
++                    err('rotational_support.json/bearings/'+b['bearing_id']+'/'+key+'/retention_connections/'+sign,
++                        'Signed ring retention needs a declared direct physical stop, clamp or thread; a sliding seat/internal bearing is insufficient')
++    return dict(schema='typed-relation-bindings-v1',bolted=bindings,screw_operations=screw_events,
++                required_tool_operations=sorted(set(required)),errors=errors)

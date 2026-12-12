@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "methods": 21,
+  "failures": 0,
+  "errors": 0,
+  "CAD_fixtures": 0,
+  "API_calls": 0,
+  "scope": "protocol fault injection and per-occurrence evidence routing, not CAD acceptance"
+}

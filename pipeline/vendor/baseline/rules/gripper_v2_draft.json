@@ -1,0 +1,19 @@
+{
+  "version": "parallel-gripper-v2-draft",
+  "status": "UNPUBLISHED_PROSPECTIVE_ASSUMPTION",
+  "pad_width_mm": 4,
+  "pad_height_mm": 4,
+  "jaw_thickness_mm": 2,
+  "jaw_back_height_mm": 20,
+  "bridge_thickness_mm": 4,
+  "opening_stroke_per_jaw_mm": 5,
+  "minimum_width_mm": 1,
+  "maximum_width_mm": 60,
+  "normal_force_per_jaw_N": 20,
+  "friction_coefficient": 0.1,
+  "load_factor": 2,
+  "perturbation_force_N": 0.01,
+  "perturbation_moment_Nmm": 0.01,
+  "model": "Ideal externally actuated rigid two-jaw assembly tool with bounded normal reactions and nominal Coulomb friction. Four constant-traction rectangular cells per fully seated planar pad; inner polyhedral friction cone. Rigid workpiece during quasistatic handling, with nominal local pressure/shear screens. Tool dimensions/capacities are benchmark assumptions, not a commercial product certification.",
+  "excluded": ["Workpiece global elastic stress and crushing/buckling", "Actual printed surface friction", "Handling acceleration and impact", "Tool/finger compliance", "Access, jaw travel, withdrawal and foreign-body clearance unless independently verified", "Multi-body retention unless independently verified"]
+}

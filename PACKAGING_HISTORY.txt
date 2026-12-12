@@ -1,0 +1,15 @@
+Entry ID / UTC date / agent: ACDC-PUBLICATION / 2026-12-12T03:19:40.572Z / Codex
+Status and exact scope/version: VALIDATED_SCOPED source export of final Astra U207 plus portable supervisor wrapper.
+Trigger and user authorization: User requested packaging and publication on branch ACDC in Qiushi-Zhang/ACDC.
+Affected requirements / preserved fixes: All 17 criteria, five attempts per model, fault attribution, unresolved release hold, selective reevaluation, exact lineage.
+Problem and root cause: Experimental launchers contain originating-machine paths and runtime assumptions; five completed attempts do not prove universal evaluator correctness.
+Method: Copy the final source byte-for-byte, separate portable startup tools from archival supervisor reference, disclose validation scope and dependencies.
+Exact changes: README.md, SETUP.md, WORKFLOW.md, MONITORED_EXPERIMENT_PROMPT.md, tools/, configs/, provenance/, supervision_reference/; pipeline/ remains exact.
+Superseded / unchanged: Portable handoff replaces originating-machine startup instructions only. Frozen pipeline and experiments remain unchanged.
+Validation: 903 source-file matches, 101 reference-file matches, 632 Python parses, 18 offline wrapper methods, credential and private-file scans; no new native preflight.
+Evidence and hashes: provenance/package_manifest.json, snapshot.json, supervision_reference_manifest.json, export_checks.json, export_manifest.json.
+Retained failures: SSH key authentication unavailable; GitHub connector used. Initial export lease location and official OpenAI regional endpoint wrapper assumptions corrected; frozen source untouched.
+Score / numerical / API impact: None. No new design, CAD evaluation or provider calls. Historical scores retain original version limitations.
+Limitations: Native runtime separately required; supervisor reference requires reviewed porting; current model availability/rates not checked; U207 validation is selected AS-01 only.
+Next action / prerequisites: Publish and verify exact Git tree; new campaigns require local owner authorization and actual runtime preflight.
+Updated records: This publication history and owner contribution; existing central experimental history preserved.

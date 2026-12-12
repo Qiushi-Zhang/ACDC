@@ -1,0 +1,113 @@
+import contextlib
+import copy
+import json
+import tempfile
+import types
+import unittest
+from pathlib import Path
+from unittest.mock import patch, Mock
+from mechascent.evaluate import evaluate, evaluate_via_runtime
+from mechascent.files import tree, write
+from test_package import config
+from test_inspection import failure, finish
+
+
+class EvaluationInspectionTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.root=Path(self.temp.name)
+        self.source=self.root/'source';self.source.mkdir();write(self.source/'design.json',{'value':1})
+        self.out=self.root/'evaluation';self.c=config();self.c['evaluator']['seconds']=30
+        self.raw=failure();self.raw['input_hashes']=tree(self.source)
+        self.raw['legacy_binding']={}
+        self.agent=Mock(side_effect=finish);self.work=Mock(return_value=self.raw)
+        self.acquire=Mock(return_value={'products':[],'agent_calls':0})
+        self.research=Mock(return_value=False)
+        self.binding={'source_sha256':self.c['release_sha256']}
+    def tearDown(self):self.temp.cleanup()
+    @contextlib.contextmanager
+    def fixtures(self):
+        def module(**kwargs):return types.SimpleNamespace(**kwargs)
+        def coverage(raw,criteria):
+            return {'criterion_decisions_complete': all(x.get('status')=='DECIDED' for x in raw.get('benchmark_report',{}).get('criteria',[{}]))}
+        mods={
+            'supervisor.mechanical_runtime':module(snapshot=lambda *a:{'sha256':self.c['release_sha256']},worker=self.work),
+            'supervisor.mechanical_coverage':module(inventory=coverage),
+            'supervisor.catalog_pipeline':module(requests=lambda *_:([{'id':'stock'}],[]),acquire=self.acquire,needs_research=self.research),
+            'supervisor.source_retrieval':module(Collector=lambda *_:None),
+            'registry':module(CRITERIA=[]),
+        }
+        with patch.dict('sys.modules',mods),patch('mechascent.evaluate.imports'),patch('mechascent.evaluate.verify',return_value=self.binding),patch('mechascent.evaluate.SelectedEvidenceTransport',return_value=module(information=self.agent)):
+            yield
+    def run_evaluation(self,**kw):
+        with self.fixtures():return evaluate(self.source,self.out,self.c,api=object(),keys={},**kw)
+    def test_fem_error_calls_selected_agent_and_retains_null_score(self):
+        r=self.run_evaluation()
+        self.assertEqual(self.agent.call_count,1);self.assertEqual(self.work.call_count,1)
+        self.assertEqual(r['status'],'EVALUATOR_ERROR');self.assertIsNone(r['score'])
+        self.assertEqual(r['information_resolution']['agent_calls'],1)
+        self.assertEqual(self.agent.call_args.args[0]['issue']['method'],'all_component_static_strength')
+    def test_worker_exception_is_inspected_and_original_failure_preserved(self):
+        original=ValueError('bad normal');self.work.side_effect=original
+        with self.assertRaises(ValueError) as exc:self.run_evaluation()
+        self.assertIs(exc.exception,original);self.assertEqual(self.agent.call_count,1)
+        audit=json.loads((self.out/'failure.json').read_text())
+        self.assertEqual(audit['stage'],'mechanical_worker');self.assertIsNone(audit['score'])
+        self.assertEqual(audit['information_resolution']['agent_calls'],1)
+    def test_source_transport_error_is_classified_without_recursive_call(self):
+        self.research.return_value=True;self.acquire.side_effect=ConnectionError('private provider payload')
+        with self.assertRaises(ConnectionError):self.run_evaluation()
+        self.assertEqual(self.agent.call_count,0)
+        audit=json.loads((self.out/'failure.json').read_text())
+        self.assertEqual(audit['stage'],'source_acquisition')
+        self.assertNotIn('private provider payload',json.dumps(audit))
+        self.assertTrue(all(r['disposition']=='TRANSPORT_HALT' for r in audit['information_resolution']['issue_records']))
+    def test_worker_timeout_does_not_restart_or_extend_deadline(self):
+        self.work.side_effect=TimeoutError()
+        with self.assertRaises(TimeoutError):self.run_evaluation()
+        self.assertEqual(self.work.call_count,1);self.assertEqual(self.agent.call_count,0)
+        a=json.loads((self.out/'failure.json').read_text())
+        self.assertEqual(a['information_resolution']['issue_records'][0]['disposition'],'DEADLINE_HALT')
+    def test_inspection_transport_failure_not_recursively_inspected(self):
+        self.agent.side_effect=ConnectionError('private transport data')
+        with self.assertRaises(ConnectionError):self.run_evaluation()
+        self.assertEqual(self.agent.call_count,1);self.assertFalse((self.out/'failure_inspection').exists())
+        self.assertTrue((self.out/'information/audit.json').exists())
+    def test_integrity_failure_never_calls_agent(self):
+        with self.fixtures(),patch('mechascent.evaluate.verify',side_effect=ValueError('hash differs')):
+            with self.assertRaises(ValueError):evaluate(self.source,self.out,self.c,api=object(),keys={})
+        self.assertEqual(self.agent.call_count,0)
+        a=json.loads((self.out/'failure.json').read_text())
+        self.assertEqual(a['information_resolution']['status'],'INTEGRITY_HALT')
+    def test_local_only_records_issue_without_transport(self):
+        r=self.run_evaluation(local_only=True)
+        self.assertEqual(self.agent.call_count,0)
+        self.assertEqual(r['information_resolution']['issue_records'][0]['disposition'],'LOCAL_ONLY')
+    def test_runtime_launch_failure_gets_separate_halt_receipt(self):
+        with patch('mechascent.runtime.command',side_effect=OSError('missing dependency')):
+            with self.assertRaises(OSError):evaluate_via_runtime(self.source,self.out,self.c,{},self.root/'ledger',{})
+        a=json.loads((self.root/'evaluation.inspection.json').read_text())
+        self.assertEqual(a['disposition'],'RUNTIME_UNAVAILABLE');self.assertEqual(a['agent_calls'],0)
+    def test_valid_complete_scores_are_unchanged_and_do_not_call_agent(self):
+        self.raw['status']='COMPLETE';self.raw['benchmark_report']={'criteria':[{'id':'HC-05','status':'DECIDED','verdict':'NO'}],'score':81.25,'feasible':False}
+        self.raw['results'][0].update(status='DECIDED',verdict='NO')
+        r=self.run_evaluation()
+        self.assertEqual(r['score'],81.25);self.assertEqual(r['paid_calls'],0)
+        self.assertEqual(self.agent.call_count,0)
+    def test_criterion_decision_does_not_hide_an_execution_error(self):
+        self.raw['benchmark_report']['criteria'][0]['status']='DECIDED'
+        self.raw['benchmark_report']['score']=81.25
+        r=self.run_evaluation()
+        self.assertEqual(self.agent.call_count,1);self.assertIsNone(r['score'])
+        self.assertEqual(r['status'],'EVALUATOR_ERROR')
+    def test_rejected_submission_is_reported_as_policy_zero_without_agent_call(self):
+        self.raw.clear()
+        self.raw.update(status='REJECTED_INPUT',score=None,issues=[{'reason':'Final list mismatch'}],
+                        input_hashes=tree(self.source))
+        r=self.run_evaluation()
+        self.assertEqual(r['status'],'REJECTED_INPUT');self.assertEqual(r['score'],0)
+        self.assertIs(r['feasible'],False);self.assertEqual(self.agent.call_count,0)
+        self.assertEqual(r['submission_rejection']['issues'],self.raw['issues'])
+        self.assertFalse(r['coverage']['criterion_decisions_complete'])
+        self.assertEqual(json.loads((self.out/'result.json').read_text()),r)
+
+if __name__=='__main__':unittest.main()

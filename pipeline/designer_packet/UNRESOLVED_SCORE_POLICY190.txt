@@ -1,0 +1,1 @@
+Historical local190 reporting rule is superseded in this RSS-pre-exp package. Read RSS_PRE_EXP_POLICY.txt: verified occurrence credit is preserved; only unsupported credit is zero. Frozen local190 and experiment191 remain unchanged.

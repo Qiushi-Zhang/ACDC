@@ -1,0 +1,62 @@
+RSS-pre-exp submission semantics and checking scope
+
+This guide clarifies existing requirements; it adds no geometry rule, schema field,
+constraint, score weight or design recipe. RSS_PRE_EXP_POLICY.txt governs reported
+scores and ordinary-attempt continuation. Physical rules and their raw results
+remain separate. Complete parent relationships and physically supported motion are
+required, but physical correctness may be assessed during engineering evaluation.
+Failed/unsupported contributions receive the applicable zero while independently
+verified credit is retained under the existing partial-credit rules.
+
+CONNECTION LIFECYCLE
+For every establishes_connections entry, after the operation moves its instances:
+both endpoint bodies and all physical hardware of the connection must be present;
+at least one such member must belong to this operation.instances; and the tracked
+translation offsets must agree with the declared final relative placement.
+A dependency or contact_interface_ids entry alone does not establish a connection.
+Release connections before movement and establish them after movement. Thread and
+clamp activation additionally requires the associated screw to act. Do not invent
+movements, omit required connections or claim absent components are present.
+These requirements apply to every connection, not only screws and clamps.
+
+HANDLING GROUPS AND CUSTOM PREASSEMBLY
+An assembly_units entry is treated as an intact handling unit throughout the
+trace, not as a group that becomes active at a later operation. Its members must
+co-move whenever any member moves. Simultaneous first introduction of multiple
+product bodies is supported only for an exactly matched verified purchased unit.
+A custom group cannot be assumed preassembled merely by listing its members.
+Its construction needs prior truthful assembly operations and active connections;
+the evaluator must also support and verify the applicable staging evidence.
+Do not invent a staging-certificate field: none is added by this guide. Unsupported
+staging remains an explicit checker gap, not a fabricated physical failure.
+
+PROVISIONAL CHECKS
+submit(final=false) is optional but recommended within the same stage budget.
+It checks required files, compiler/schema/reference semantics and STEP validity.
+Acceptance does not certify every chronological connection lifecycle, native/STEP
+correspondence, physical joint realization, collision, fit, support or FEM result.
+The same bytes may fail a later check. No engineering score or design coaching is
+returned during design. Final hand-in ends the stage once, even if incomplete.
+Read all own-run feedback and full referenced evidence before the next revision.
+
+OPERATING RELATIONS
+Every non-root physical body, including screws and each bearing ring, must have
+exactly one tree parent; extra physical loops use closure_joints. Define frames,
+axes, types, limits and actual realization connections explicitly. A fixed bearing
+attachment must include its seat and both signed retention sets. All required
+references must be included; additional relevant connections are not forbidden
+merely because they are additional. A joint label alone grants no physical credit.
+The combined constraints must describe intended motion without unsupported or
+contradictory freedoms. A successfully built declared matrix is not a physical
+acceptance certificate. Assembly chronology remains a separate requirement.
+
+CURRENT SCORING AND PRECEDENCE
+FR-02 occurrence credit uses the complete certified population of rotating product
+occurrences, not merely the number of bearings. MF-01 retains its published full
+population. Verified YES units retain their credit; failed/unknown units add zero.
+Other criteria retain their existing binary/objective rules. Never renormalize.
+Ordinary design/evaluation errors consume an attempt and continue through N;
+protected cancellation, integrity, identity, accounting and spending failures halt.
+Raw unknown/error outcomes remain identifiable despite numeric reported scores.
+Older unknown-total, whole-criterion-zero or ordinary-error-stop statements are
+superseded by RSS_PRE_EXP_POLICY.txt for this package only.

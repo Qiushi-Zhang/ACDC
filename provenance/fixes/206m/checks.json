@@ -1,0 +1,21 @@
+{
+  "status": "PASS_TARGETED_SCOPE",
+  "source": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-m",
+  "package_sha256": "a6e1fb38a2cc17685466f94727254f73d1708562c967cff93b2dbcbeabc1b69a",
+  "python_parses": 527,
+  "lp_protocol_methods": 8,
+  "retained_transmission_checks": 5,
+  "captured_motion_LPs": 601,
+  "captured_motion_status": "COMPLETE",
+  "scope": "Algebra/protocol and exact actual207D0 captured matrix only; full unchanged-CAD evaluation pending. No new CAD fixture or designer API.",
+  "evidence_hashes": {
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_m/candidate.json": "54d42c3041c9d4c601393828aec2851cb7ecb031d79b9e81a7d26058c81f32a1",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_m/changes.patch": "dce38bd8f4a62a6be58be8cb33e20026782818ab93eb73074898e5385d573e78",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_m/lp_tests_final.log": "75ff54e727b57e4bd7b88956ed0c92c4b9a416e6f0976707e8fb54aa385ac0bd",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_m/retained_transmission.json": "4c6193f2953fd55b61b607f15b61107fa197bfa795523cc749fe2c044ffdd759",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_m/captured_motion_check_v2.json": "fec03595a1e8553d73b9468db718f0f9b4c8fb4f6da087e9770f36be295be624",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_m/captured_motion_failure.json": "f4d9a0d894e0318e56c3e19036813254a2e83c0448570175bd72834a1b30297a",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_m/motion_bound_probe.json": "7bbbc424b310bce4d6fcb0419a47936347144e783c1ff1d98ce21ff515b11779"
+  },
+  "limits": "Three bounded dyadic retries; only original-units finite feasible optimal witnesses accepted; full analytic contacts still checked. Existing 1e-7 tolerance, 30s refinement budget and protected faults retained."
+}

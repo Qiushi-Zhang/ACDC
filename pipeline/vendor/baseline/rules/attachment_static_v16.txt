@@ -1,0 +1,44 @@
+Prospective cohort revision attachments-static-v16
+
+Assembly algorithms, thresholds, 1000-second limit and scoring remain unchanged.
+All criterion weights, mandatory gates and per-role/FEM resource caps are unchanged.
+Prior immutable releases, old CAD, scores, feedback and manifests are not revised.
+
+NEW NOMINAL ASSUMPTIONS
+The static transfer method and limitations are in fast_fem_protocol.md. A solved
+rigid-body balance does not establish kinematic stability, physical attachment
+adequacy, tooth-contact pressure accuracy, tolerance robustness or breaking torque.
+Unmeasured structural connections cannot silently be omitted to obtain a complete
+strength certificate. Protected bearing proxy internals and independently grounded
+fixture endpoints have explicit measured exceptions, recorded in the load model.
+
+Support: nominal M2/M3 screws and helical inserts with independently sourced matched
+thread dimensions and actual measured engagement may be treated as installed and
+secured against loosening. This is an ideal installed-thread kinematic assumption,
+not a computation of tightening, formation, pullout or finite friction capacity.
+Screws require >=1D metal engagement, actual countersunk head seating, no measured
+bottoming and no final-pose solid interference. Insert receivers require exact
+finished-STI dimensional correspondence, nominal metal material, matching thread
+diameter/pitch and >=1D measured engagement. Unsupported/missing evidence remains
+explicit; assembly installation and strength are independently evaluated.
+
+Clamps: measured zero-gap opposing planar/conical/cylindrical contact witnesses may
+be combined ONLY against independently secured components. A unilateral-contact
+linear-program check must suppress all six relative motions before rigid ownership
+is credited. Loose retainers cannot seed their own proof; no assumed clamp friction.
+Screened interference seats still require independently connected opposed axial
+stops under the existing support rule. No new press-fit axial-friction assumption.
+
+Format: every bearing inner/outer ring requires bearing_attachments references in
+structural_interfaces.json, checked against actual measurement and ownership.
+A declaration identifies intended geometry; it supplies no engineering PASS.
+The public format and examples are in the cohort mechanism_submission.txt.
+
+Feedback: prioritize, but retain, the compact causal evidence ledger. Name the body,
+interface/face, measured threshold or precise missing evidence and output file.
+Preserve manufacturing images, source-space locations and optional compressed 3D
+paths. No designer FEM or slicer access.
+
+Validation is bounded: actual component/geometry positives and negatives plus saved
+CAD full-pipeline execution. It does not certify all planetary architectures or
+that an arbitrary future CAD will mesh within the unchanged limits.

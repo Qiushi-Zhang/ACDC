@@ -1,0 +1,76 @@
+RS-01 nominal bearing support v2 — prospective rule change, 2026-11-21
+
+User-authorized convention: assess the arrangement and nominal constraints, not
+printer-calibrated interference capacity. A declared fitted/clamped connection is
+ideal after its exact references, opposed mating geometry, engagement and relevant
+nominal fit dimensions/hardware are checked. Record actual clearance. Do not apply
+a universal printer offset from the illustrative 3 mm pin / 3.25 mm hole example.
+No fit stress, preload capacity, sourcing, installation-path or whole-cycle
+clearance result is a prerequisite for THIS criterion. Those remain independent
+checks. This changes the earlier combined R1–R6 rule; do not overwrite old scores.
+
+Systematic hybrid procedure
+1. Identify all actual occurrences, structural body groups, bearing units, separate
+   inner/outer rings, ring owners, attachments and intended revolute joints. Check
+   exact coverage and the final STEP hash. Never execute submitted Python.
+2. Use an agent for semantic interpretation only when the submitted relationship
+   cannot be mapped unambiguously. First inspect the emitted agent_requests.json
+   and targeted measurements. Existing shared normalize.prepare may interpret
+   alternative metadata when explicitly enabled, using metered Astra HIGH. Do not
+   ask an agent to guess a numerical support verdict. This entry point emits
+   targeted review requests; it does not automatically launch an external agent.
+3. bearing_nominal_cad.py measures exact submitted faces and ring geometry using
+   the pinned CAD kernel. No nearest-face repair or designer-name special cases.
+   Opposed cylindrical seats need common axial engagement. Fitted/threaded seats
+   need matching exact-face nominal dimensions. Nominal clamps require named
+   hardware, actual mating contact and a geometrically connected fastener with
+   both threaded engagement and head/retaining contact. These are ideal installed
+   attachments, not a verified tightening force or load-capacity certificate.
+4. bearing_nominal.py converts verified relationships to constraints. Do not
+   collapse rings just because a designer calls their group rigid. Floating rings
+   stay independent when the declared seat preserves axial freedom. Form closure
+   supplies only constraints proved by opposing CAD contact witnesses. An
+   uncertain extra contact between endpoints already rigidly fixed by other
+   verified attachments is retained as a nonblocking diagnostic; it supplies no
+   additional constraint. An uncertain connection across moving bodies blocks
+   PASS because it might alter or lock the intended motion.
+5. bearing_nominal_network.py solves the entire rigid-body constraint graph.
+   Ordinary single-row deep-groove bearings supply radial and axial point support;
+   two separated support planes can remove tilt. Explicit supported moment-bearing
+   types have their own ideal constraint rows. Gear mesh never supplies support.
+   For each intended joint require no relative tx/ty/tz/rx/ry, allow rz, and require
+   connection to an authorized fixture. Check all structural members move with
+   their group. A floating secondary bearing is legal if the complete arrangement
+   locates the body axially. Every ring is checked relative to its owner: no
+   unintended race rotation, radial movement or tilt; axial movement is allowed
+   only at a declared floating seat. A clearance pilot may identify the seat while
+   a separate measured clamp supplies its actual restraint. Rings in moving gears/carriers are handled identically.
+6. Check actual installed foreign-solid penetration of the inter-ring annulus.
+   Include completely contained solids; boundary distance does not rule these out.
+7. PASS requires complete evidence under these conventions. FAIL requires a
+   demonstrated violation in the fully modeled support graph or measured interior
+   intrusion. Missing data, unsupported adapters and kernel errors stay explicit
+   UNRESOLVED, separate from physical failure. For unfamiliar mechanisms the agent
+   may identify existing evidence or propose a reusable adapter; test and publish
+   that adapter before it can influence a verdict. Never edit the design to pass.
+
+Supported scope and limits
+- Arbitrary placements/axes and bearing-mediated chains between moving bodies.
+- Registered ideal radial, single_row_deep_groove, double_row_angular_contact,
+  four_point_contact, crossed_roller types, and the task-supplied motor exemption.
+- The current ring CAD adapter requires coaxial cylindrical ring surfaces, a
+  complete circumferential cylinder, overlapping centered rings, and explicit
+  group/ring identity. Nonstandard or split-surface geometry may need an adapter.
+- Unilateral angular-contact pairs, flexible/deforming supports, non-revolute task
+  motions, unmodeled contacts, preload and load capacity are not generalized by
+  relabeling them as ordinary rigid bearings. Infinitesimal nominal restraint does
+  not prove full-cycle clearance, friction, smoothness, fatigue or physical fit.
+- No claim of correctness for every future mechanism. Unknowns have targeted
+  evidence requests rather than guessed decisions or silent numerical passes.
+
+Standalone invocation under the pinned FreeCAD runtime:
+  bearing_support_check.py ORIGINAL_SUBMISSION NEW_OUTPUT_DIRECTORY
+Artifacts: measurements.json, result.json, agent_requests.json, provenance.json.
+The shared evaluate.py uses the same result for prospective RS-01 and retains the
+old combined support diagnostics separately. No old controller is automatically
+switched and no historical evaluation or score is changed.

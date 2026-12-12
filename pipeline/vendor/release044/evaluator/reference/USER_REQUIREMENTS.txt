@@ -1,0 +1,83 @@
+USER REQUIREMENTS AND DECISION STATUS
+
+EXPLICIT USER INSTRUCTIONS
+
+1. Develop an assembly submission format for the planetary gearbox benchmark,
+   learning from the latest four-iteration run and other MechAscent experiments.
+2. The design agent must express a complete feasible assembly sequence and all
+   mechanical relationships. Evaluation validates that submitted procedure.
+   Automatic discovery of a replacement assembly procedure is not required by
+   the latest assembly-scope clarification in the destination chat.
+3. Do not imitate a simple part-grouping example. The format should accommodate
+   the variety of designs that can arise from this task.
+4. Use simplified screw and bearing models. Only M2/M3 flat-head (countersunk)
+   screws are allowed for fastening. Use M2/M3 helical inserts. A helicoil receiver
+   is represented as a nominal M2/M3 hole of appropriate depth or a through hole.
+5. Co-design the submission format with the programmatic + agentic evaluator.
+   Every conforming submission should yield an accurate, definitive YES/NO under
+   the evaluation model, rather than a late "missing evidence" result.
+6. Carry this work into programmatic pipeline check to optimize the entire
+   pipeline together. This handoff replaces waiting for an independently finished
+   format as the next development step.
+
+IMPORTANT LIMIT ON WHAT WAS AGREED
+
+The assistant proposed a bounded nominal model and strict admission to prevent
+unsupported cases from reaching engineering evaluation. The user did NOT select
+an option explicitly accepting arbitrary restrictions on valid gearbox designs.
+The user instead challenged the possibility that an in-format design might still
+be undecidable by the evaluator. The assistant acknowledged that this is a flaw
+in the current system and that the stronger guarantee is not yet established.
+
+Do not claim the user agreed to exclude all difficult geometries, rotation,
+unfamiliar supports or alternative planetary architectures. Identify any proposed
+restriction, its impact on legitimate task designs, and the required checker
+work. Do not hide evaluator limitations by adding arbitrary admission exclusions.
+
+ASSISTANT RECOMMENDATIONS, NOT ALREADY IMPLEMENTED
+
+- Preserve mechanism-v2's mechanical coverage; add PMAP's explicit dependencies,
+  connection lifecycles, initial/final state and named feature bindings.
+- Prefer authoritative STEP + JSON for this pipeline; optional AML export.
+- Use shared, versioned nominal hardware/tool definitions. Do not allow the
+  designer to shrink tool envelopes to make an access check pass.
+- Treat supplied relationships and dimensions as claims to verify against CAD,
+  not as constraints automatically granted by a FIXED or bolted label.
+- Couple public schema, semantic admission, mechanical adapters and regression
+  tests in the same release. An admitted in-domain case that cannot be evaluated
+  exposes a pipeline/contract defect, not an invented design failure.
+
+EXISTING PLANETARY TASK TO PRESERVE UNLESS THE USER CHANGES IT
+
+Read baseline_mechanism_v2/task.txt and improved_protocol.md in full. Key facts:
+- MAD 5008 EEE 240 KV supplied motor, exactly two sequential planetary stages,
+  total reduction 16:1, maximum diameter 70 mm and total height 50 mm.
+- Four M2 insert-equipped output mounting holes; usable output and stationary
+  reaction interface; quasi-static output torque +/-1.91 N*m under frozen models.
+- PLA custom parts, Bambu P1S, 0.4 mm nozzle, 0.16 mm layers and the stated print
+  assumptions. Procurement, mass, inertia, envelope and manufacturing remain in
+  scope; do not replace the whole benchmark with an assembly-only test.
+- Purchased rolling-element support at load-bearing rotational joints, with
+  distinct ring owners and radial/axial/tilt support while preserving rotation.
+- Existing nominal assembly assumes ideal external holding/actuation. Do not
+  silently require hand/gripper strength, tightening reaction or temporary-fixture
+  force analysis. Explicitly submitted fixture geometry remains collision checked.
+- Motor mounting validity is design-only in the frozen task; supplied motor
+  internal support and external fixture boundaries have specific exemptions.
+
+PRECEDENCE FOR THE NEW HARDWARE CONVENTION
+
+The user's nominal M2/M3 receiver instruction supersedes historical demands for
+literal STI bore/wire geometry in the prospective profile. Copied historical
+documents remain unchanged for provenance and therefore still contain the old
+requirements. Do not issue them unchanged as the new designer guide.
+
+The new instruction does not authorize guessing head dimensions, drive sizes,
+engagement minima, blind-hole bottom clearance, bearing clearances or print
+compensation. These must be explicitly defined and justified in the joint
+format/evaluator work. No blanket 0.25 mm printer correction was approved.
+
+The nominal receiver instruction concerns helicoil receiver holes. It does not
+say every screw passage/clearance hole must have exactly nominal diameter.
+The output's four installed inserts need not have product screws permanently
+installed: external load attachment is a separate boundary/access requirement.

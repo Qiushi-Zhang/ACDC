@@ -1,0 +1,33 @@
+{
+  "status": "PASS_SCOPED_REUSE",
+  "full_replay_source_sha256": "36911f71bb34ac353e56c2195739331054d2a6d7eafba159fceba14eab8ab54f",
+  "final_source_sha256": "f4db8504052456596ab8fd614c38eb90364037b1bcaf98317673685bce7af70d",
+  "post_replay_changes": [
+    "evaluator/engine/typed_relations.py",
+    "evaluator/engine/bearing_support.py",
+    "evaluator/engine/retention_claims.py"
+  ],
+  "fixtures": [
+    {
+      "fixture": "actual130",
+      "compiled_documents_jobs_and_input_hashes_identical": true,
+      "jobs": 193,
+      "required_tool_population_identical": true,
+      "all_signed_claims_and_measurements_identical_except_added_empty_gap_field": true,
+      "claims": 24
+    },
+    {
+      "fixture": "converted101",
+      "compiled_documents_jobs_and_input_hashes_identical": true,
+      "jobs": 193,
+      "required_tool_population_identical": true,
+      "all_signed_claims_and_measurements_identical_except_added_empty_gap_field": true,
+      "claims": 48
+    }
+  ],
+  "scope": "Full replay remains explicitly bound to initial136. Final corrections add rejection of contradictory event participants and per-claim error aggregation. Final actual-CAD claim tests and exact compiler/dispatch comparison cover changed successful paths. Unchanged field/solver/assembly implementations reuse full replay evidence; this is not a falsely re-bound final-core full rerun.",
+  "limitations": [
+    "Finite fixtures and branch-specific verification, not a proof for arbitrary designs.",
+    "Unknown-claim error propagation is tested separately; no unsupported geometry is forced into a score."
+  ]
+}

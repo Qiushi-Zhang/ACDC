@@ -1,0 +1,46 @@
+INDEPENDENT FEM AND EXPLAINED ZERO v1 — DEVELOPMENT REVISION
+
+Explicitly authorized by the user: run FEM independently of assembly path/tool
+failure; if no valid complete FEM result is available, give HC-05 zero and
+report why. This supersedes ASSEMBLY_FAILURE_SCORING_9.txt for this revision.
+Original releases, submissions, geometry, meshes and reports remain immutable.
+
+Policies: assembly-independent-fem-v1 and unevaluable-fem-zero-v1.
+AS-01 continues to use every original assembly check and score. Completed
+installation path/tool/driver failures alone do not skip nominal installed-state
+FEM. All original final-state geometry, local engagement, support topology,
+anchor, runtime/source integrity, uniform 0.6 mm meshing, both signed torques,
+materials, allowables, contact laws and full-field numerical checks remain.
+
+HC-05 is worth 6.2 points; seventeen criteria still sum to 100 points.
+Valid complete fields use nominal-linear-stress-v1 unchanged: utilizations <=1
+in both signs pass; any utilization >1 fails. Deformation is diagnostic only.
+The report identifies the critical component, material, signed load and
+utilization. A measured failure is labeled "Benchmark strength failure".
+
+A completed readiness refusal, load-incompatible rigid model, failed numerical
+or field-coverage gate, or bounded timeout yields "FEM unevaluable—benchmark
+zero". Report the precise reason code, original failure evidence, current
+input/code/prerequisite bindings, attempted/not-run stage and artifact hashes.
+Stress and physical strength remain null: a benchmark zero is not zero stress,
+an allowable exceedance, or an invented physical failure. No supports, stiffness,
+contact laws or physical values may be invented to obtain a score.
+
+Input rejection, changed source/runtime/code and unexpected implementation
+errors stay explicit integrity/execution errors. Existing reasoned score
+projection can assign their unverified contribution zero, but cannot label them
+successfully evaluated or conceal the defect. Benchmark decision coverage,
+measured-strength coverage and exhaustive subcheck coverage remain separate.
+
+Apply the same rules to every agent. Independent FEM does not guarantee every
+possible CAD design has a valid stress solution. An explained policy decision
+is a resolved benchmark score, not a claim that an unavailable solve succeeded.
+
+Early pipeline order: after submission-schema admission, measure all installed-state
+FEM prerequisites, screen the original boundary/load system, then mesh and solve.
+Installation path/tool, sourcing and manufacturing work do not delay this screen.
+Canonical obligation/report order stays unchanged and actual execution order is
+recorded. fem_readiness.json reports NOT_READY or READY_TO_ATTEMPT_FEM before
+meshing. Readiness does not guarantee later mesh validity or convergence. A valid
+complete result always receives the ordinary allowable-based credit, even when
+assembly fails; do not default it to zero because another criterion failed.

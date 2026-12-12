@@ -1,0 +1,25 @@
+REQUIRED SUBMISSION REVIEW V1 — controller054
+
+Before designing, review the complete submission packet delivered in the initial
+prompt and call acknowledge_submission_requirements. Design tools remain locked
+until you explicitly acknowledge reading it, the rejection-zero consequence, and
+the required cross-file/CAD relationships. Files remain accessible in /inputs.
+
+A final submission rejected for missing files, invalid fields or inconsistent
+part/face/seat/connection/motion/grounding references receives 0/100 experiment
+points, with the exact rejection reasons. Valid JSON is not sufficient. Use
+submit(final=false) for correctable pre-submit checks within the design budget.
+Final hand-in ends the stage once, even if incomplete; no automatic retry is added.
+Reading/acknowledgement and a provisional check do not certify engineering success.
+
+Current policy precedence over older notes:
+- SUBMISSION_REJECTION_POLICY_V1 and FINAL_HANDOFF_ONCE_V1 govern rejected finals.
+- NOMINAL_INSERT_FEATURE_V1 removes remote termination recognition gating for
+  declared plain nominal M2/M3 cylinders; local feature checks remain.
+- MEASURED_SEAT_ORIGIN_V1 governs verified CAD-derived seat origins.
+- NOMINAL_LINEAR_STRESS_V1 makes deformation thresholds diagnostics only.
+- INDEPENDENT_FEM_AND_EXPLAINED_ZERO_V1 supersedes the assembly-failure FEM skip.
+- UNRESTRAINED_MOTION_INERTIA_V1 and DESIGN_BLOCKED_CRITERION_ZERO_V1 govern their
+  specifically evidenced policy zeros; unavailable physical values remain null.
+Unexpected evaluator/coding/integrity errors are not submission-format failures.
+No scoring weights, geometry, loads, materials or mechanical checks change here.

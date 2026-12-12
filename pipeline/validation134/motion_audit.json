@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "support_evidence_sha256": "ecca0ee18c973d5e9bff4c886e4b9cddb4a939c6c695d05578122073b3d54b7b",
+  "assembly_step_sha256": "0038948ccbb4659bb5f38a98747ed8940b0ba8be30f607ca919e0c84c5c50670",
+  "unique_available_witnesses": 35,
+  "fresh_cad_partial_cylinder_pairs": 12,
+  "max_matrix_equality_residual": 1.7057135527089626e-13,
+  "max_matrix_unilateral_residual": 8.881784197001252e-16,
+  "max_fresh_cad_normal_velocity": 6.800116025829085e-16,
+  "method": "Fresh BRep points/outward normals and saved body translations/angular velocities; direct analytic angular maxima at both original axial endpoints. No production oracle rows used for CAD check."
+}

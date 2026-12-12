@@ -1,0 +1,18 @@
+{
+  "status": "PASS_PROTOCOL_ONLY",
+  "methods": 13,
+  "failures": 0,
+  "errors": 0,
+  "package_python_parses": 528,
+  "package_sha256": "b40b2fbca922145d29723970993c84cb4b4d59ebd63ec3bc66d89a3fef8ed0a3",
+  "implementation_sha256": {
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path/vendor/release044/evaluator/fem/native_export.py": "56a1e507f721dc82cf7ecdea0b1f3a80f4a081de7dd1bd4e8486e64edaa07d96"
+  },
+  "evidence_hashes": {
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_t179/test_native_path_protocol.py": "1fdade2b1f011c6b164d4a061fbef295b88208a4b7f93a1249f68468ced8729d",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_t179/protocol_tests.log": "c2cc8fcb6058b61f7aeb2cf9ec8afe58f68a8f7fd39eab431f3d24faa0c55a50",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_t179/changes.patch": "c441f5cc46e575a280c9c4e350ba061d23f0319c728cd3af06e6e72d14f0509c"
+  },
+  "actual_integrated_extract": false,
+  "ordinary_source_promoted": false
+}

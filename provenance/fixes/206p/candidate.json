@@ -1,0 +1,39 @@
+{
+  "status": "IMPLEMENTED_UNVALIDATED",
+  "created_at": "2026-12-04T18:18:34.227101+00:00",
+  "authorization": [
+    169,
+    171,
+    172,
+    174,
+    175
+  ],
+  "source": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-p",
+  "parent": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-o",
+  "parent_package_sha256": "58b15030221be644cb65db0ff1a9d5ad7381c25640f978b83bdbe0a15ac121e5",
+  "package_sha256": "2166d7fa8287cd2c86d509113c2fa266b7f2b56411690fe99a23034234ab76e1",
+  "parent_core_sha256": "ac2e5cf0679eb250fbadaaafa5f9e2582d6e05ed642ecc91a5ff0c961266a84a",
+  "source_sha256": "9fa53d5bd4b3880b12b0e97c14083d723c0463e1b655a40ce22d0ae453e92c8e",
+  "files": 902,
+  "changed_files": [
+    "config/agent-led-048.json",
+    "config/debug-haiku-052.json",
+    "config/experiment.example.json",
+    "config/fable-medium-056.json",
+    "config/fable-medium-057.json",
+    "config/fable-medium-058.json",
+    "config/fable-medium-067.json",
+    "config/fable-medium-069.json",
+    "config/fable-medium-071.json",
+    "config/opus-medium-072.json",
+    "config/rss-pre-exp-sonnet-high.json",
+    "config/sonnet-medium-046.json",
+    "config/typed-astra-low-129.json",
+    "release.lock.json",
+    "vendor/release044/evaluator/engine/nominal_mass_metric.py"
+  ],
+  "byte_preserved": 887,
+  "upstream_commit": "4e5d52589f622cec0a18a914a7b5ffd344ec4a16",
+  "scope": "Correct logical-insert nominal mass selection by declared receiver membership, retaining exact unit coverage, one logical member, native-thread exclusions, proxy formula, densities and all physical guards.206o selected-criterion hook retained. No native selective reevaluation yet; not accepted ordinary source.",
+  "parent_history": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/adaptive_hillclimb_206/revision_o/HISTORY.md"
+}

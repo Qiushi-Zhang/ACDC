@@ -1,0 +1,23 @@
+{
+  "role": "design",
+  "iteration": "D3",
+  "required_files": [
+    "assembly.step",
+    "assembly.FCStd",
+    "bom.csv",
+    "design_manifest.json",
+    "build.py",
+    "design_notes.txt",
+    "assembly_guide.md",
+    "assembly_plan.json",
+    "structural_interfaces.json",
+    "reflection.md",
+    "rotational_support.json",
+    "purchase_bom.csv",
+    "procurement_notes.md",
+    "fit_table.json",
+    "inertia_map.json"
+  ],
+  "submission_complete": true,
+  "design_reflection_visibility": "withheld from evaluator; do not put prior scores/design comparisons in other files"
+}

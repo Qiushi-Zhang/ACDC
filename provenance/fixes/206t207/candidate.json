@@ -1,0 +1,29 @@
+{
+  "status": "IMPLEMENTED_UNVALIDATED",
+  "source": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path",
+  "parent": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/RSS-pre-exp-supervised-206-s207-isolated",
+  "parent_package_sha256": "03e40af65126e34057e6367efc9336e7ee7e14c2224756dc3999bbec5a2bcc03",
+  "package_sha256": "b40b2fbca922145d29723970993c84cb4b4d59ebd63ec3bc66d89a3fef8ed0a3",
+  "source_sha256": "92e42cb9dd033aac81910f3f566d37f28a3544836c4d33c656247383750a2041",
+  "files": 903,
+  "byte_preserved": 888,
+  "changed_files": [
+    "config/agent-led-048.json",
+    "config/debug-haiku-052.json",
+    "config/experiment.example.json",
+    "config/fable-medium-056.json",
+    "config/fable-medium-057.json",
+    "config/fable-medium-058.json",
+    "config/fable-medium-067.json",
+    "config/fable-medium-069.json",
+    "config/fable-medium-071.json",
+    "config/opus-medium-072.json",
+    "config/rss-pre-exp-sonnet-high.json",
+    "config/sonnet-medium-046.json",
+    "config/typed-astra-low-129.json",
+    "release.lock.json",
+    "vendor/release044/evaluator/fem/native_export.py"
+  ],
+  "upstream_commit": "4e5d52589f622cec0a18a914a7b5ffd344ec4a16",
+  "scope": "Resolve ownfrozenpackage/engine imports inside newbatchfunction before use in ordinaryintegrated extraction process. Source-relative only; noenvironment/guard/physics change. Actualextractintegrationpending."
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS_TARGETED_SCOPE",
+  "package_sha256": "2034db2c1529d091fcf7475451e7e6b75e5ac1177125fa27378bf68fefdd1499",
+  "core_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+  "protocol_checks": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/checks.json",
+  "actual_native_endpoint_operations": 25,
+  "original_endpoint_collisions": 0,
+  "published_endpoint_collisions": 25,
+  "source_input_unchanged": true,
+  "evidence_hashes": {
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/tool_radius_D4_u196c/audit.json": "467539dca6e3490030c576b070de78dce9113d77e9d28ca9cf8a763fd4d4dc2e",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/tool_radius_D4_u196c/binding.json": "9fc91014decba794677fda130ccd386301040052d2c5f82e35d7c37d2d7255e7",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/tool_radius_D4_u196c/status.json": "466b040b3a0ea3b65de498ed4dc4a0fe8e1582891819d55dfe71a243100b4415",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/tool_radius_D4_u196c/reused_state.json": "762643b386fda1385b6bb958bd79d9da4489ef4824bad7955f5f4277a0147899",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/tool_radius_D4_prior_trace196.json": "3ff9428bb291f24785e212de4a4899229e71509a3db3027e646880566e8b7cd3",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/outputs/mechascent_v2/zero_shot_supervisor_20261125/adaptive_hillclimb_206/reviews/207/D4/tool_radius_discrepancy196.json": "59c6ae799a4c5cb28fc9f91359fbda36a17b4c4e1b49cf49249f7feb5971a4e8",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/outputs/mechascent_v2/zero_shot_supervisor_20261125/adaptive_hillclimb_206/reviews/207/D4/tool_dependency_scope196.json": "f7fa6936b0de4cff5fce62e9ff337aba3d6eb8b35f7b531d79f1d2793cde3573",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/outputs/mechascent_v2/zero_shot_supervisor_20261125/adaptive_hillclimb_206/reviews/207/D4/strength_personal_review196.json": "ca0ea1b46005f536566af5a2acd98e0d0665c1e667bd8b10b1c40fc4cb91cefd",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/checks.json": "d90dc7916433111b4fa0f55ee6d215af9941b3293edfb391e9e53a383a16d70f",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/changes.patch": "70f0304342b79dfa4ec1516d9c0f7b5216710b064c4d561e92e71c5c925c24d8",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/candidate.json": "1ac640fa4128c2d24aaa81aff95cd696856e8f59f3285b0be13f3bcba4e04d06",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/designer_packet/tools.json": "1ad38355636746e7542a2ae65ab0aa481ab29bbdeb70aa21e4d6a4cdf06f693e",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool/vendor/release044/evaluator/engine/tool_paths.py": "9591890b00f0bae4a7e36870c2f1a2f766def7d4533fe304f1154264a69802c5",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/outputs/mechascent_v2/zero_shot_supervisor_20261125/adaptive_hillclimb_206/experiments/207/D4/submissions/D4/1b3aede79cea/assembly_plan.json": "b6b168bc75911e4aa5d75c85549ac5363083ad7134c2cf6d2d754a2fe7d16930",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/outputs/mechascent_v2/zero_shot_supervisor_20261125/adaptive_hillclimb_206/experiments/207/D4/submissions/D4/1b3aede79cea/engineering_checks.md": "3db5239a9f0757997ef225b5cce16884feadf611a5dd7ebfb3d5b5ddee96f7a4",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/runtime/tool207_v7/checks.json": "ff27d2a1797ac6806aa3fd550a46adc2c8146c68b6062f1f52cfe15f45d4da05"
+  },
+  "scope": "Actual unchangedD4 native measured receiver/work endpoints under both source spec assignments; positive exact overlap proves necessary tool collision. No continuous full producer/criterion regrade yet; that is the authorized selected run.",
+  "full_integration_accepted": false
+}

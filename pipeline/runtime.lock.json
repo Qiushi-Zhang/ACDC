@@ -1,0 +1,28 @@
+{
+  "scope": "Pinned runtime executables, primary CAD modules, numerical libraries and slicer profiles; remaining transitive dependencies must be provisioned from the same runtime bundle",
+  "files": {
+    "freecad": {
+      "AppRun": "66ea3745e20852699e2bbc692b45d21f60d936d292497964a0f6d44a5600259c",
+      "packages.txt": "899ec868df2441309b5e5d64e4c808af1061093bc392c4d2ceb8663814551b7d",
+      "usr/bin/ccx": "8531b4c661056b7a6d6f70fc054887a4c4b809db0a800a6e75a2633edd10f9c1",
+      "usr/bin/gmsh": "85db8c3b7ef90509b23f813b9bbf983ba9bfcd5ea90099525fb5aa7ec7b564a5",
+      "usr/lib/FreeCAD.so": "1d6c8ab324b343ca10587d9a2bd6018b8bb3c1e3fcb882dd219625808f6cbe57",
+      "usr/lib/Part.so": "c0a063363f61e75ad36cf350b4ae8542583ab05db827134eb5cf6c1e8d3b4a26"
+    },
+    "bambu": {
+      "bambu-release.json": "0c2e37b0100be487756223af197cd5e2dc3418e220559aeb54e4740608759c68",
+      "profiles/filament.json": "0d4bd5b85d8e21ad09d9f8a729333ddbb969f42dfd6a75137d83f104324d82ec",
+      "profiles/machine.json": "d0a32dc99c10cf6717050f24c419003a9755135a4af57b416df707d2485adff8",
+      "profiles/process.json": "2c19fdf9cbf82bc63b0fed9eedc78ba5d5275de1d62c9edf728efd5a03d569b7",
+      "squashfs-root/bin/bambu-studio": "bb906b566bc99d743da964ad0d66a4828a4df97615a59b4ecfce128220b5c7c3",
+      "xvfb/root/usr/bin/Xvfb": "0081b27338b510ec5e2068a93c6db31480872de9bb082f347f3747ef1648e794"
+    },
+    "cadlibs": {
+      "cadquery-2.6.1.dist-info/METADATA": "57a18bdb0be4f9eb61b9c16403f98a6ca2fbcc2c01149f1cb54871109cbdfba3",
+      "numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so": "b185dfe64b07180bedc7c15fb2735b0d0f4f4e09eb9c15bd8e67f74568aebcbf",
+      "numpy-2.5.4.dist-info/METADATA": "e2b909d6a37d76c2bc130f528d7fed0c517322bce16dc7846b6a6df30e200403",
+      "scipy/sparse/linalg/_dsolve/_superlu.cpython-312-x86_64-linux-gnu.so": "3312d4b53c769c7ab911a2fce4a74a8f8c1ec7eff1d96199ae87deda3f4006ef",
+      "scipy-1.18.1.dist-info/METADATA": "6d1ebfbce110009e25e8249fea05e21c0449735144e9bd8df1a52931f957c1ea"
+    }
+  }
+}

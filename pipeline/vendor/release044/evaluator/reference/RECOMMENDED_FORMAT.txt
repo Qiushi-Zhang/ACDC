@@ -1,0 +1,195 @@
+RECOMMENDED SUBMISSION CONTRACT — DEVELOPMENT PROPOSAL
+Status: handoff proposal. Field additions below are NOT a published schema.
+
+1. START FROM THE ACTUAL PLANETARY CONTRACT
+
+Use precise final-world-pose STEP geometry and linked typed JSON. Keep editable
+CAD and reproduction source, but do not execute designer build scripts as trusted
+evaluator code. Bind references to the exact final exported/reimported STEP hash.
+
+Retain these responsibilities, even if the receiving chat consolidates files:
+
+assembly.step / assembly.FCStd
+  Final nominal geometry and editable CAD. Every physical occurrence has a stable
+  ID. Assembly product geometry is separated from tool and fixture resources.
+
+design_manifest.json
+  Occurrences, material, functional roles, both planetary stages, gear membership
+  and teeth, axes, motor/output/ground interfaces, and four output insert seats.
+  A physical part may perform multiple functions. Do not force one part per gear
+  role or force a specific carrier/ring architecture through record names.
+
+structural_interfaces.json
+  Connection IDs, exact endpoints and mating faces, local frames, structured
+  permitted DOFs, mechanism types, hardware/fit/operation references, structured
+  assumptions, and bearing-ring attachment evidence.
+
+rotational_support.json
+  Every rotating group and individual planet, bearings, distinct inner/outer-ring
+  owners, support planes and axes, radial/axial/tilt support, floating arrangements,
+  ring-specific retention, clearance and support paths to ground/supplied motor.
+
+fit_table.json
+  Measured hole/shaft interfaces, intended fit model, finite engagement intervals,
+  leads/entries, nominal dimensions and any explicitly authorized allowances.
+  A nominal thread receiver is not a smooth interference-fit interface.
+
+assembly_plan.json and assembly_guide.md
+  Authoritative typed operations and their state transitions, plus a readable
+  rendering of the same procedure. The guide must not introduce unmodeled steps.
+
+bom.csv / purchase_bom.csv / purchase_unit_groups.json / procurement_notes.md
+  Unit identity, quantities, exact selected products and sources, compound bought
+  units, and the supplied-motor exception. One bearing is one purchase, not one
+  purchase per modeled ring/core. Source facts need independent verification.
+
+print_orientation.json / print_parts/ / inertia_map.json / support_sections/
+  Preserve the manufacturing, per-part export, mass/inertia and support evidence
+  needed by the rest of the benchmark. Consult frozen guide for conditional files.
+
+build.py / design_notes.txt / reflection.md
+  Reproducibility, stated design assumptions and optimization history. Reflection
+  stays withheld from blind evaluators as in the historical experiment.
+
+The copied contract.json is the exact historical required-file list. Do not infer
+that the list above changes that historical submission or is already enforced.
+
+2. KEEP THE MODEL GENERAL THROUGH DISTINCT CONCEPTS
+
+A purchased/manufactured UNIT is not necessarily one CAD SOLID.
+A product/subassembly GROUP is not necessarily a rigid BODY GROUP.
+A mechanical CONNECTION is not an assembly OPERATION.
+A nominal INTERFACE is not literal thread/rolling-element geometry.
+A geometric contact claim is not a collision exemption or a verified attachment.
+
+Represent a relation graph, including loops and multi-part fastening stacks.
+Do not encode the mechanism only as a binary assembly tree. Support repeated
+occurrences, preassembled purchased units and intermediate subassemblies without
+automatically making their internal kinematic relations rigid.
+
+3. ADD EXPLICIT STATE AND DEPENDENCY FIELDS
+
+Preserve existing operation IDs and the useful existing tool/translation fields.
+Choose one authoritative spelling for completion effects. For example retain
+completes_joints or migrate to establishes_connections, never maintain two
+independent conflicting lists.
+
+Proposed additions to the assembly model:
+  profile_version / evaluator_policy_id: exact shared semantics and capability set.
+  initial_states: occurrence/unit presence and pose; staged versus already present.
+  final_requirements: product membership, final poses and required active relations.
+  assembly_units: explicit members of each intact purchased or temporary moving unit.
+  depends_on: prerequisite operation IDs, with cycle/reference checks.
+  requires_connections: relations that must be active before the operation.
+  removes_connections: explicitly released relations, with operation-defined timing.
+  contact_interface_ids: narrowly bound intended contacts for this process.
+  process_type / process_contract_id: typed process and its evaluator method.
+
+Retain a single explicit serial execution order initially. Dependencies express
+causality, not permission to assume unverified simultaneous motion. If concurrent
+motion is needed, define synchronization and its checker before admitting it.
+
+Rules the semantic checker must enforce:
+- No teleportation: movement begins at the tracked pose; placement ends correctly.
+- No manufactured parts granted as an already assembled custom mechanism.
+- Purchased bearing/motor internal relationships may be preassembled under their
+  declared purchased-unit model; this does not preinstall them into printed parts.
+- Complete all physical product occurrences and required connections at the end.
+- A later move/removal cannot leave a formerly completed connection falsely active.
+- Move all bodies carried by a rigid assembly, unless an explicit permitted joint
+  motion justifies the difference. Do not treat gear mesh or bearing freedom as welds.
+- Tool approach, working stroke and withdrawal form one continuous procedure.
+- Check temporary fixture presence, geometry and removal where used. Keep the
+  benchmark's ideal holding assumption unless explicitly revised.
+
+The historical translation convention uses offsets from final CAD geometry. Keep
+it for compatibility unless migrating every consumer. Full pose/rotation/helical
+paths are possible extensions, but their mere encoding is not a working checker.
+Do not admit an unrestricted custom process/parameters bag to bypass verification.
+
+4. ADD NAMED, CAD-BOUND FEATURES AND TYPED GEOMETRY ROLES
+
+Proposed named feature record:
+  id, occurrence_id, representation_id, kind, exact face_ids,
+  local/world frame convention, declared finite extent and units.
+Kinds must have explicit supported measurement rules. Reuse the same feature IDs
+for fit, connection, retention, tool engagement and operation contact references.
+Coordinates and radii remain claims; the evaluator measures the bound geometry.
+
+Proposed representation roles:
+  physical_brep: literal nominal part envelope/mating geometry.
+  nominal_interface_proxy: explicitly idealized thread/insert/bearing interface.
+  conservative_collision_envelope: access/sweep bound, not a literal drive socket.
+  visual_only: ignored for engineering, never used to prove a required interface.
+
+Each representation has a source artifact/hash and a defined permitted use.
+Separate protection volumes from material volumes so mass/inertia are not counted
+twice. Bind features to one representation. No whole-body contact waivers.
+
+5. ENCODE THE USER'S HARDWARE CONVENTIONS
+
+Screws:
+- Only M2/M3 countersunk flat-head screw fasteners in the prospective task profile.
+- Model the shank and countersunk head; omit thread helices when the typed nominal
+  thread contract applies. Preserve real outer/head/seating dimensions.
+- Record nominal thread, selected length with its explicit datum, head geometry,
+  drive type/size, compatible tool, usable engagement interval and head-seat faces.
+- A nominal drive representation need not contain literal hex faces. Independently
+  verify drive compatibility and the conservative rotating tool envelope.
+- Use the fixed benchmark tool library or an explicitly verified custom-tool model.
+
+Helical inserts and receivers:
+- M2/M3 insert identity remains in the BOM and installation state, even if wire
+  geometry is omitted. Bind the installed insert to its receiving part/feature.
+- Represent its receiver as the user-requested nominal M2 or M3 cylindrical hole:
+  2 mm or 3 mm nominal diameter, with specified depth or a through condition.
+- Record usable engagement interval, installation operation, approach direction,
+  blind/through status, and the corresponding screw where one is installed.
+- Independently check measured depth, alignment, reach, engagement and bottoming.
+  Define the numerical length/clearance policy before freezing the new profile.
+- Do not demand literal STI drill diameter, coil-wire solids or press deformation
+  of the nominal thread proxy. Do not apply smooth-bore press stress to this proxy.
+- Recommended representation: a purchased logical insert occurrence bound to the
+  receiver interface, without a separate colliding wire solid. This requires a
+  deliberate update to inventory, mass, installation and connection consumers.
+  Do not silently change old physical-occurrence rules or historical STEP files.
+
+Bearings:
+- One purchased assembly unit; distinct inner and outer ring identities and owners.
+- Simplified annular ring geometry plus an explicit protected internal region is
+  a suitable proposal. Balls, cages and detailed raceways are unnecessary for the
+  nominal support model. Do not fuse both rings into a single rigid body.
+- Preserve bore/OD/width, support type/planes, allowable relative motion, ring seat
+  and end-face bindings, and no-contact regions for retainers/seals/core.
+- Quantities, mass and inertia refer to the purchased unit and defined partitions,
+  not multiple fictitious purchases or solid-filled bearing mass.
+- Installing one intact bearing must move all relevant representations together.
+  The process certificate must cover the correct loaded ring and seating interface.
+- A locating/floating arrangement is legal if the whole support network supplies
+  the required radial/axial/tilt constraints without locking intended rotation.
+
+6. REQUIRE LOCAL ATTACHMENT EVIDENCE
+
+For a screw clamp, identify:
+  screw; head seat; receiving insert/thread; clamped members in order;
+  backing/reaction contacts; axial intervals; fastening operation; tool access.
+
+For each bearing-ring attachment, identify:
+  ring; owner; seat; radial locating/anti-creep mechanism;
+  positive and negative axial stops (or declared float);
+  actual retainer; every connection attaching that retainer to the owner.
+
+The measured stack must physically retain the named ring. Exclude the connection
+being justified from its own proof. A remote screw or graph reachability that
+depends on the asserted clamp edge is not a retention certificate.
+Gross geometric gaps cannot become an interference fit because metadata says so.
+Preserve structured DOFs and local frames from mechanism-v2; do not replace them
+with PMAP's allowed_motion prose. Derive constraints only after verifying evidence.
+
+7. WHAT THIS PROPOSAL DOES NOT FREEZE
+
+Exact new file names/schema versions, hardware library contents, numerical fit and
+engagement thresholds, nominal clamp assumptions, rotation/deformation support,
+catalog prevalidation policy, and evaluator resource bounds still need joint work.
+The destination chat may improve this organization. It must keep a single source
+of truth for each fact and document intentional changes to the benchmark model.

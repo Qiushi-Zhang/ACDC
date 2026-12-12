@@ -1,0 +1,139 @@
+{
+  "schema": "mechascent-sequence-v1",
+  "intervention": "none",
+  "fresh_start_per_experiment": true,
+  "continue_after_designer_stop": true,
+  "stop_on_evaluator_or_integrity_error": true,
+  "experiments": [
+    {
+      "id": "fable_medium",
+      "config": {
+        "schema": "mechascent-experiment-v1",
+        "name": "claude-fable-5-2 medium / Astra high / fresh D0 plus three revisions",
+        "revisions": 3,
+        "feedback": "best_so_far_with_all_prior_feedback",
+        "release_sha256": "c962055fa4b6010a0c1c00f8c175f5e7e7ee00ed7e0c84117679b96082a19eaf",
+        "designer": {
+          "provider": "anthropic",
+          "model": "claude-fable-5-2",
+          "reasoning": "medium",
+          "seconds": 2400,
+          "effective_tokens": 2000000,
+          "gross_tokens": 20000000,
+          "max_output_tokens": 32768,
+          "memory_gib": 10
+        },
+        "evaluator": {
+          "provider": "openai",
+          "model": "gpt-6-astra",
+          "reasoning": "high",
+          "seconds": 1800,
+          "effective_tokens": 5000000,
+          "gross_tokens": 80000000,
+          "max_output_tokens": 4096
+        },
+        "provider_caps_usd": {
+          "openai": 50,
+          "anthropic": 50
+        },
+        "transport_retries": 0,
+        "designer_domains": [
+          "www.amazon.com",
+          "amazon.com",
+          "m.media-amazon.com",
+          "images-na.ssl-images-amazon.com",
+          "www.mcmaster.com",
+          "mcmaster.com",
+          "www.madcomponentsusa.com",
+          "mad-motor.com",
+          "www.mad-motor.com",
+          "santander.mad-motor.com",
+          "ueeshop.ly200-cdn.com",
+          "cadquery.readthedocs.io",
+          "build123d.readthedocs.io",
+          "www.freecad.org",
+          "wiki.freecad.org",
+          "freecad.github.io",
+          "dev.opencascade.org",
+          "doc.cgal.org",
+          "docs.python.org",
+          "numpy.org",
+          "scipy.org",
+          "docs.scipy.org",
+          "matplotlib.org",
+          "pillow.readthedocs.io"
+        ],
+        "information_limits": {
+          "max_calls": 8,
+          "max_calls_per_gap": 4,
+          "max_proposals_per_gap": 2
+        }
+      }
+    },
+    {
+      "id": "haiku_medium",
+      "config": {
+        "schema": "mechascent-experiment-v1",
+        "name": "claude-haiku-5-5 medium / Astra high / fresh D0 plus three revisions",
+        "revisions": 3,
+        "feedback": "best_so_far_with_all_prior_feedback",
+        "release_sha256": "c962055fa4b6010a0c1c00f8c175f5e7e7ee00ed7e0c84117679b96082a19eaf",
+        "designer": {
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "reasoning": "medium",
+          "seconds": 2400,
+          "effective_tokens": 2000000,
+          "gross_tokens": 20000000,
+          "max_output_tokens": 32768,
+          "memory_gib": 10
+        },
+        "evaluator": {
+          "provider": "openai",
+          "model": "gpt-6-astra",
+          "reasoning": "high",
+          "seconds": 1800,
+          "effective_tokens": 5000000,
+          "gross_tokens": 80000000,
+          "max_output_tokens": 4096
+        },
+        "provider_caps_usd": {
+          "openai": 50,
+          "anthropic": 50
+        },
+        "transport_retries": 0,
+        "designer_domains": [
+          "www.amazon.com",
+          "amazon.com",
+          "m.media-amazon.com",
+          "images-na.ssl-images-amazon.com",
+          "www.mcmaster.com",
+          "mcmaster.com",
+          "www.madcomponentsusa.com",
+          "mad-motor.com",
+          "www.mad-motor.com",
+          "santander.mad-motor.com",
+          "ueeshop.ly200-cdn.com",
+          "cadquery.readthedocs.io",
+          "build123d.readthedocs.io",
+          "www.freecad.org",
+          "wiki.freecad.org",
+          "freecad.github.io",
+          "dev.opencascade.org",
+          "doc.cgal.org",
+          "docs.python.org",
+          "numpy.org",
+          "scipy.org",
+          "docs.scipy.org",
+          "matplotlib.org",
+          "pillow.readthedocs.io"
+        ],
+        "information_limits": {
+          "max_calls": 8,
+          "max_calls_per_gap": 4,
+          "max_proposals_per_gap": 2
+        }
+      }
+    }
+  ]
+}

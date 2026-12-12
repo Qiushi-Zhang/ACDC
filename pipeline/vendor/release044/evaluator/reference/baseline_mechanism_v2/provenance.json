@@ -1,0 +1,36 @@
+{
+  "source_run": "20261120T162232Z-df906201",
+  "source_iteration": "D3",
+  "files": [
+    {
+      "name": "contract.json",
+      "source": "/home/qiushi/Documents/Codex/2026-11-01/can-x20/gpt_6_2_sol_medium_four_hillclimb_20261120/runs/20261120T162232Z-df906201/private/D3/inputs/contract.json",
+      "sha256": "4487c7ef7e8d4d92a1ffa442870c793ea5c9b59a672d9f1f27e3ea8a0d3f2266"
+    },
+    {
+      "name": "submission_guide.txt",
+      "source": "/home/qiushi/Documents/Codex/2026-11-01/can-x20/gpt_6_2_sol_medium_four_hillclimb_20261120/runs/20261120T162232Z-df906201/private/D3/inputs/submission_guide.txt",
+      "sha256": "be6ff2b26bd262be238a91eeac7c13e3f748d87c5cfe51800d9d33a30f309ee9"
+    },
+    {
+      "name": "mechanism_submission.txt",
+      "source": "/home/qiushi/Documents/Codex/2026-11-01/can-x20/gpt_6_2_sol_medium_four_hillclimb_20261120/runs/20261120T162232Z-df906201/private/D3/inputs/mechanism_submission.txt",
+      "sha256": "78451cda47fe1f73488f38caeb74f3479b246cf973ecb59084a992272cb8a7d4"
+    },
+    {
+      "name": "assembly_plan.schema.json",
+      "source": "/home/qiushi/Documents/Codex/2026-11-01/can-x20/gpt_6_2_sol_medium_four_hillclimb_20261120/runs/20261120T162232Z-df906201/private/D3/inputs/assembly_plan.schema.json",
+      "sha256": "275b823c43a8b2e278450e4d3f49b0da82c42a035bd9c08dc7e16e8dc7325cb3"
+    },
+    {
+      "name": "design_manifest.schema.json",
+      "source": "/home/qiushi/Documents/Codex/2026-11-01/can-x20/gpt_6_2_sol_medium_four_hillclimb_20261120/runs/20261120T162232Z-df906201/private/D3/inputs/design_manifest.schema.json",
+      "sha256": "93459e5663e88d0fde2a9fc3c8ab107e87f4830ce2250837e038f249263f77cb"
+    },
+    {
+      "name": "assembly_fixtures.schema.json",
+      "source": "/home/qiushi/Documents/Codex/2026-11-01/can-x20/gpt_6_2_sol_medium_four_hillclimb_20261120/runs/20261120T162232Z-df906201/private/D3/inputs/assembly_fixtures.schema.json",
+      "sha256": "2c1ef227f13f4d407f1ebcbf07917b1954439b1488ccd3e9a1a91f58a0968b28"
+    }
+  ]
+}

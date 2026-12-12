@@ -1,0 +1,136 @@
+FORMAT / HYBRID EVALUATOR CO-DESIGN REQUIREMENTS
+
+THE TARGET
+
+For every submission satisfying the published contract and its supported nominal
+domain, every required engineering predicate should have an implemented decision
+procedure yielding YES or NO. Valid JSON alone is not sufficient admission.
+The current pipeline has not established this property. Do not claim it has.
+
+Do not satisfy the target by renaming missing evidence as NO, by assuming a
+declared connection is true, or by quietly excluding legitimate task designs
+after discovering that the evaluator cannot handle them. Limits must be public,
+justified and reconciled with the user's desired task coverage before release.
+
+Separate three categories:
+  Submission conformance: complete, well-typed, correctly referenced input within
+  the published domain. Missing mandatory fields can be rejected before grading.
+  Engineering: YES/NO under the stated nominal model, supported by measured
+  evidence and the appropriate predicate/certificate.
+  Execution: infrastructure/kernel/solver failure. This is a pipeline error,
+  never a fabricated physical NO. Preserve failed attempts and diagnose/retry
+  within the authorized policy; do not publish a guessed engineering verdict.
+
+Do not move the whole engineering evaluation into admission and call the goal
+solved. Admission establishes evaluability; grading determines satisfaction.
+The contract must include input-size, degeneracy, tolerance and numerical-domain
+rules if they are necessary to make a decision procedure reliable. Test those
+rules rather than asserting that a finite schema guarantees runtime completion.
+
+SHARED RELEASE, NOT TWO INDEPENDENT SPECIFICATIONS
+
+For each supported feature/operation/connection type, record:
+  - the exact public schema and semantic preconditions;
+  - required CAD/source/tool bindings and units;
+  - nominal assumptions and excluded physical effects;
+  - executable checker and version;
+  - positive and negative evidence/witness formats;
+  - numerical tolerances, degeneracy handling and resource limits;
+  - tests for known-good, known-bad, equivalent representations and boundary cases;
+  - downstream consumers: assembly, support, kinematics, FEM, mass and reporting.
+
+Generate or cross-check the designer documentation, admission dispatch and
+evaluator dispatch from the same registry. An unconstrained custom mechanism
+field with no evaluator implementation is not a supported contract type.
+Extensions must be implemented/tested/versioned before they become admissible.
+Explain any required narrowing of the task instead of assuming user consent.
+
+HYBRID RESPONSIBILITIES
+
+Programmatic checks own identities/hashes, references, state replay, CAD
+measurements, supported motion certificates, verified constraint graphs,
+kinematic calculations, numerical solvers and result accounting.
+
+Agents can interpret sources, propose bindings or proof decompositions, diagnose
+failed checks and help implement new adapters. They cannot grant attachment
+constraints, alter a design, repair references by guesswork, override a collision
+or replace missing evidence with confidence. Proposals affecting a verdict must
+be verified by the appropriate programmatic checker, or handled by an explicitly
+defined and validated agentic method whose reliability limits are acknowledged.
+An LLM fallback alone does not guarantee definitive or accurate decisions.
+
+For facts needed to decide YES/NO, consider independently verified catalog/tool
+entries frozen before a design is admitted. Live supplier retrieval failure
+must not be mislabeled physical incompatibility. Whether to provide a catalog
+up front or verify additions at admission is an open pipeline design choice;
+do not silently impose a small fixed parts catalog as a new task restriction.
+
+CONCRETE REGRESSIONS REQUIRED
+
+1. BR-01: 1 mm shaft in a 6 mm bearing bore. Accurate IDs/dimensions plus a
+   false interference-fit declaration must not yield a fixed attachment.
+2. BR-02: corrected-reference remote screw, no opposing ring retainer. The
+   geometric axial escape witness must defeat the invented clamp edge.
+3. Positive matching fixtures: actual closed local retaining stacks, supported
+   locating/floating arrangements, intact multi-solid bearing installation.
+4. Thread versus press: nominal M2/M3 insert receiver does not trigger wire-solid
+   press physics; a wrong thread, insufficient depth or actual bottoming is still
+   detectable under the frozen dimensional policy.
+5. Grouped bearing versus equivalent unit representation produces equivalent
+   nominal assembly decisions; no dispatch based only on instances == [male].
+6. Remote common-bore entry: near/far bearing rows share an accessible entrance;
+   a genuinely blocked entrance still fails. Inspect the complete insertion route.
+7. Driver: correct semantic drive plus conservative envelope is accepted under
+   the nominal model; an undersized envelope or mismatched drive is rejected.
+8. Connection lifecycle: incorrect prerequisites, teleportation, movement after
+   completion, removed retainers and missing final parts cannot silently pass.
+9. Feature bindings: wrong hashes, wrong owner IDs, non-opposed faces, disconnected
+   patches and incomplete finite extents fail their declared admission/predicate.
+10. Coverage: if checking stops after a failure, report the checked prefix and
+    unvisited operations. Never call incomplete checking complete.
+11. Rename/reorder/rigid-transform invariance; no design-specific or part-name
+    shortcuts. Exercise both passing and failing supported operation classes.
+12. Whole pipeline: preserve valid gear/support/load paths, all-part FEM coverage,
+    sourcing, manufacturing and metrics. Assembly PASS is not whole-design PASS.
+
+HISTORICAL REUSE AND MIGRATION
+
+Use the exact D0–D3 snapshots listed in source_review.json first, followed by
+compatible saved designs in evidence/previous_bearing_inventory.json. The prior
+inventory found 36 saved submissions instructed to use bearing support, including
+28 completed-run submissions with the five primary checker input filenames.
+They are candidates, not 36 independent or known-good mechanisms.
+
+Migration can translate existing information but cannot invent a missing retainer,
+source dimension, assembly operation or CAD feature. Historical STI bores are not
+automatically the new nominal M2/M3 holes. Record non-migratable cases honestly;
+any redesigned geometry is a new artifact, not an unchanged historical replay.
+Preserve all old inputs, scores, feedback, releases and usage accounting.
+
+RECOMMENDED DEVELOPMENT ORDER
+
+1. Audit the existing end-to-end input path and this proposed field responsibility
+   map. Reconcile conflicting appended legacy rules into one prospective guide.
+2. Define exact nominal screw/insert/bearing semantics and independent local
+   attachment evidence, including open dimensional and clamp assumptions.
+3. Build the shared type/checker registry and strict semantic admission. Identify
+   unsupported but legitimate task cases explicitly; implement them or discuss
+   the task-scope change before calling the contract complete.
+4. Repair and test the two known attachment false positives and process dispatch
+   gaps. Add valid positives and equivalence tests, not only rejection fixtures.
+5. Reuse saved geometry for isolated, versioned integration tests. Keep development
+   results separate from historical experiment scores. Do not launch new paid
+   design/evaluation experiments merely to find whether the format is coherent.
+6. Exercise required agentic paths too, under explicit authorized evaluation
+   budgets; the previous four-design bearing replay used zero agent calls and
+   did not validate that fallback. Do not silently claim hybrid-path coverage.
+7. Release the new designer guide, schemas, validator, evaluator and regression
+   evidence together only after their scope and results agree.
+
+DELIVERABLES THE DESTINATION CHAT SHOULD PRODUCE
+
+A consolidated versioned designer contract, precise hardware conventions, matching
+schemas and semantic admission, implemented mechanical checks, an evidence-backed
+coverage table, saved-design/counterexample results, and an honest release-status
+report. State remaining blockers instead of declaring the YES/NO guarantee solved
+by documentation alone. This handoff does not itself supply those implementations.

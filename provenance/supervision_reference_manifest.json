@@ -1,0 +1,406 @@
+{
+  "supervision_reference/adaptive_hillclimb_206/selective_172/protocol.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/protocol.py",
+    "sha256": "27c0d111e038281efda23325b3e0097d7e3d7ac8cfd5bbb7d2d39a131484cd16"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/protocol_v2.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/protocol_v2.py",
+    "sha256": "a6ed2eb9068318cb3e2860386ce68aa121458ee43e39efe821ee01b4b08d0be0"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runner.py",
+    "sha256": "08ffba09be52757bcd174a7ac6802600b196cd3bce83cdbb93fd0ec0f4b462fc"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/test_protocol_v3_proposal.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/test_protocol_v3_proposal.py",
+    "sha256": "500618b8c1d00e67ccf9aa5330be01b4ec6b26ef77d271e89f7e4e6c70870e94"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/test_protocol.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/test_protocol.py",
+    "sha256": "aef15c392760edac1be57546195b835fcb6c7dc23d07c16d2b775f69e8a0e6e8"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/test_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/test_worker.py",
+    "sha256": "1688ee24c88fac3c44d6107e66ea9e64d607ebd5891f846064ce51422942d955"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/protocol_v3_proposal.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/protocol_v3_proposal.py",
+    "sha256": "8c850e2a0695d2347c2e0c11484178417a524df145fed235b705f00b8e1a821c"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/test_protocol_v2.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/test_protocol_v2.py",
+    "sha256": "56528ed4e16f83a1b638a26c9bf21a824bff7abac3acea7d202d956a22c02097"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/worker.py",
+    "sha256": "40c0bb4b68553716419832210443f9c75978d43172ec2ec537c6cfc587493830"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_retained_guards.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_retained_guards.py",
+    "sha256": "55863f1e08582cdc021de2fa9826a76680fef9009660c0a035082b01ecbf5d73"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_plan_path.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_plan_path.py",
+    "sha256": "cdb1e078727668d150b1a7dfe7875faca43b8671efd73fc1dd711672d2941e94"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_full_merge.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_full_merge.py",
+    "sha256": "9242ccbe29aa24292b18058fcb68b30f8f945cfe6f194c9d665a6a28d3ce933d"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_native_json_boundary.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_native_json_boundary.py",
+    "sha256": "2d464476982dab3475d7e97cd76a57f25c7d8e34141f06d69d529edb61a3efeb"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/runner.py",
+    "sha256": "a9c8f281aed80ad0b107e9f8945c0c8d930a8b7d9934250464a92ec000ea5ab0"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_bound_occurrences.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/test_bound_occurrences.py",
+    "sha256": "401f9576550a635c01a96c2c882dafbd38d285fb5654013a1d9ca1e0005b70f9"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/protocol_v5.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/protocol_v5.py",
+    "sha256": "a9c2590d5ecf7cc59e04f7ebf6ebe9c579c878fc8826e52cb8ce91abf31ce44d"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_fr_owner210/selective_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_fr_owner210/selective_worker.py",
+    "sha256": "f7c02e25c0e6e6ea6e52cf3025d10271d70bcb074aed612ea40022e0c7c85681"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3c/protocol_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3c/protocol_v3.py",
+    "sha256": "0e640d66d6f5116b0c0ef15d8c553bcdcd34f0a7fd51bf6eac69b8789ca13231"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3c/test_plan_path.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3c/test_plan_path.py",
+    "sha256": "cdb1e078727668d150b1a7dfe7875faca43b8671efd73fc1dd711672d2941e94"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3c/test_runtime_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3c/test_runtime_v3.py",
+    "sha256": "bfa7fd5f3cfb261d2c8af52c22259255c3032b4657a93b1e6e17e8df6e5f525b"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3c/test_native_json_boundary.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3c/test_native_json_boundary.py",
+    "sha256": "2d464476982dab3475d7e97cd76a57f25c7d8e34141f06d69d529edb61a3efeb"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3c/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3c/runner.py",
+    "sha256": "3417f1be7d4762f3f3461a152d505c60663532d41c9432e8c0cb35c0660d9127"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3c/selective_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3c/selective_worker.py",
+    "sha256": "f35103741208e7bffd4a6f9a67525ee5c0d0e11fca510b2d07282d9946e94fc3"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3/protocol_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3/protocol_v3.py",
+    "sha256": "0e640d66d6f5116b0c0ef15d8c553bcdcd34f0a7fd51bf6eac69b8789ca13231"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3/test_runtime_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3/test_runtime_v3.py",
+    "sha256": "bfa7fd5f3cfb261d2c8af52c22259255c3032b4657a93b1e6e17e8df6e5f525b"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3/runner.py",
+    "sha256": "f4c329655f3b91b02e070572f5d383c9889f2c2cdbde4e46c08bbc8d68736b03"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3/selective_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3/selective_worker.py",
+    "sha256": "e5cb52ba60c85d5ba25a09d4d97af9b75f2d8860e943fa4bbab38cc2163c2c6c"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_retained_guards.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_retained_guards.py",
+    "sha256": "4d0dc1b146edf6fa2060d3c34c30d18b5edd389dfdc7f7a7b9d263d3bea63692"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_plan_path.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_plan_path.py",
+    "sha256": "cdb1e078727668d150b1a7dfe7875faca43b8671efd73fc1dd711672d2941e94"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_native_json_boundary.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_native_json_boundary.py",
+    "sha256": "2d464476982dab3475d7e97cd76a57f25c7d8e34141f06d69d529edb61a3efeb"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_unresolved_assembly.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_as01_owner210/test_unresolved_assembly.py",
+    "sha256": "886f662b2058ca2dd045c8362cd3d61f635ae47797794fcfd8990cfe68ebd2f8"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_as01_owner210/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_as01_owner210/runner.py",
+    "sha256": "e26d143a2c54cdf98de4f56482f36317716ce4a80f0f7d205f94e0b0ce93a1b4"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_as01_owner210/protocol_v4.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_as01_owner210/protocol_v4.py",
+    "sha256": "9faa7ac101f2f8baa6bd9484452776150eb2f6261853f696f52db867c66f4a53"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_as01_owner210/selective_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_as01_owner210/selective_worker.py",
+    "sha256": "0f4df0c5c2ab4965fbb458f7ec48d34e92865ce635cc26f8e2eb5f18d0080148"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3_independent_review/reproduce_review.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3_independent_review/reproduce_review.py",
+    "sha256": "ae3d5be69418559fbc4ad95fde0f3e247501f4fc4c70f2ed39dfb6f2eac49015"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3b/protocol_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3b/protocol_v3.py",
+    "sha256": "0e640d66d6f5116b0c0ef15d8c553bcdcd34f0a7fd51bf6eac69b8789ca13231"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3b/test_runtime_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3b/test_runtime_v3.py",
+    "sha256": "bfa7fd5f3cfb261d2c8af52c22259255c3032b4657a93b1e6e17e8df6e5f525b"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3b/test_native_json_boundary.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3b/test_native_json_boundary.py",
+    "sha256": "2d464476982dab3475d7e97cd76a57f25c7d8e34141f06d69d529edb61a3efeb"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3b/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3b/runner.py",
+    "sha256": "f4c329655f3b91b02e070572f5d383c9889f2c2cdbde4e46c08bbc8d68736b03"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3b/selective_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3b/selective_worker.py",
+    "sha256": "f35103741208e7bffd4a6f9a67525ee5c0d0e11fca510b2d07282d9946e94fc3"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3d_207/protocol_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3d_207/protocol_v3.py",
+    "sha256": "237b1beefa41db4646e6c06ca2ca74a128d969f29094ac38047b3a3cfa186b19"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_plan_path.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_plan_path.py",
+    "sha256": "cdb1e078727668d150b1a7dfe7875faca43b8671efd73fc1dd711672d2941e94"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_runtime_v3.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_runtime_v3.py",
+    "sha256": "bfa7fd5f3cfb261d2c8af52c22259255c3032b4657a93b1e6e17e8df6e5f525b"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_native_json_boundary.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_native_json_boundary.py",
+    "sha256": "2d464476982dab3475d7e97cd76a57f25c7d8e34141f06d69d529edb61a3efeb"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3d_207/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3d_207/runner.py",
+    "sha256": "3417f1be7d4762f3f3461a152d505c60663532d41c9432e8c0cb35c0660d9127"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_coupled_metrics.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3d_207/test_coupled_metrics.py",
+    "sha256": "a5d13668b34ff7e539ead7f81892080ec61506fad12345d5ca35cae33837d572"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_v3d_207/selective_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_v3d_207/selective_worker.py",
+    "sha256": "f35103741208e7bffd4a6f9a67525ee5c0d0e11fca510b2d07282d9946e94fc3"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/test_retained_guards.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/test_retained_guards.py",
+    "sha256": "5ca9960b4be29f748568e8dfeb006ca9923ec34832b6d34303448c485fe31ec5"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/test_origin_retention207.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/test_origin_retention207.py",
+    "sha256": "26d55616338b087b064af6cab6291c47e777fef41e6781eebcdc934f4ccd49d9"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/test_plan_path.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/test_plan_path.py",
+    "sha256": "cdb1e078727668d150b1a7dfe7875faca43b8671efd73fc1dd711672d2941e94"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/test_native_scope207.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/test_native_scope207.py",
+    "sha256": "b6f76e835604eca8022bddae6654afd49df9b22756524277641ea9cc538bfcdd"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/test_native_json_boundary.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/test_native_json_boundary.py",
+    "sha256": "2d464476982dab3475d7e97cd76a57f25c7d8e34141f06d69d529edb61a3efeb"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/test_unresolved_assembly.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/test_unresolved_assembly.py",
+    "sha256": "9c884964ae345b35087a7763dd43c7b0e184f20a3909ea0a8fe1e7eca3402227"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/runner.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/runner.py",
+    "sha256": "37bb21fba2d3bd7ece9b2035609aaecfa09a6b5bee0f6c1c429ad0b3bf7327b6"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/protocol_v5.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/protocol_v5.py",
+    "sha256": "3128e323476e3a19839fd19728a76a7ead2536254608602ef4619d0ea7558306"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/runtime_native_207/selective_worker.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/runtime_native_207/selective_worker.py",
+    "sha256": "42fa8e1f14f930217fe23a5374c45d62b5f01798f064290922e3e053b8d3b629"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/mass_preparation_175/test_preparation.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/mass_preparation_175/test_preparation.py",
+    "sha256": "f4f20ab2b5e4a4b04bb9a9abfa64492b88ff3236407e84a0a355236db929c8cf"
+  },
+  "supervision_reference/adaptive_hillclimb_206/selective_172/mass_preparation_175/prepare_pending.py": {
+    "original_relative_path": "adaptive_hillclimb_206/selective_172/mass_preparation_175/prepare_pending.py",
+    "sha256": "0b48a477e4d18b08c684392a3cdc54e76da2767b0d9b9df175ef7168eada11d2"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/admission185.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/admission185.py",
+    "sha256": "cb86a2db4520c275d71f482b9b8d754013dc722e92d7581f4606ed8f4dbfe878"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/evaluation_lease185.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/evaluation_lease185.py",
+    "sha256": "6441382b8235b32bbf251ae7af3b4f4aaeddeb6d4d844451a8b9d597acdf34fb"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/prepare_iteration_parallel.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/prepare_iteration_parallel.py",
+    "sha256": "fbe08a50f86f3b6cb43c6337862c9b96b23681800832ed9ff6ea142ac9b6575a"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/parallel_stage_locks.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/parallel_stage_locks.py",
+    "sha256": "f81e60517cf916a6a23304dcae194af41328500bfcb293082137b690f10ee475"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/launch_iteration_parallel.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/launch_iteration_parallel.py",
+    "sha256": "53cdc2f96eadbe88bf342f36c02e2ec328f2842e1852139fcaed106d720a2214"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/tool207_v7/test_retained_guards.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/tool207_v7/test_retained_guards.py",
+    "sha256": "373b9aa6918c7c87e41f78ffb4cf8fadf64bc086b650c13af4e07f661e3f4ab1"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/tool207_v7/test_plan_path.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/tool207_v7/test_plan_path.py",
+    "sha256": "7e61e7c3a5a822c7de9e2649b183afccd206d1b21ec509ca2107cadbf9c3ed1c"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/tool207_v7/test_tool_protocol.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/tool207_v7/test_tool_protocol.py",
+    "sha256": "bf124c050a11731764b754aa805ea8e8ea69fe67a534b3890f13a6191f1faa19"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/tool207_v7/protocol_v7.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/tool207_v7/protocol_v7.py",
+    "sha256": "7217932c45214f6bd90e5fe3e08f0bfe48c5ebe7987f6f2fee3b7107ae67f7d1"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/tool207_v7/test_native_json_boundary.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/tool207_v7/test_native_json_boundary.py",
+    "sha256": "2553ee7b6eb4b8c52ea9fcef6a5adcc1659767c7c6e2c09922e785d5c591819f"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/tool207_v7/runner.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/tool207_v7/runner.py",
+    "sha256": "ede06c0bd6f65998940d2b84fc7878272d0a62e70ec21dadcbb2f5c57907e4ef"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/tool207_v7/selective_worker.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/tool207_v7/selective_worker.py",
+    "sha256": "0c4b7b894e3129ba0bb62ff058c28a033b146600322363ff1c11b6147d1c1bbb"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/test_retained_guards.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/test_retained_guards.py",
+    "sha256": "3af01dbe4e9f92f2ec6d831c200838b79780758ad8a661933f7ad3cb5d41cedf"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/test_origin_retention207.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/test_origin_retention207.py",
+    "sha256": "084e924621f0067a4be152356d6bfabf416c211dbf2f952e08e135f11825ecd7"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/test_plan_path.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/test_plan_path.py",
+    "sha256": "7e61e7c3a5a822c7de9e2649b183afccd206d1b21ec509ca2107cadbf9c3ed1c"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/test_native_scope207.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/test_native_scope207.py",
+    "sha256": "b8ca4de19706736833742cbf998fda7fd84e21f1927472df166bd5b6b390347d"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/test_native_json_boundary.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/test_native_json_boundary.py",
+    "sha256": "2553ee7b6eb4b8c52ea9fcef6a5adcc1659767c7c6e2c09922e785d5c591819f"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/test_unresolved_assembly.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/test_unresolved_assembly.py",
+    "sha256": "f247fb23dd420f3757104a4336aa40e836d24d3f80e8941b63456c3b6b7f54ce"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/runner.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/runner.py",
+    "sha256": "71761902994a7f031df5ada692eaa72ee7d6705ba53aa6ca0acf5e3b550827a5"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/protocol_v6.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/protocol_v6.py",
+    "sha256": "949a4f02c7d952b81f35b720f37ed7e930d416ce4a27885b81d4ee94c6c2da31"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/selective_worker.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/selective_worker.py",
+    "sha256": "16ea74507a0eed2a829eb000b76b0b1efd5a1d4ef23ac6812a23c3ec25054b50"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6/test_saved_assembly_success.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6/test_saved_assembly_success.py",
+    "sha256": "3fabeeacd49aa9ea9d38b7c8636b1118d409ace3e51184a6ede02b0254b1ef7d"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_retained_guards.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_retained_guards.py",
+    "sha256": "3af01dbe4e9f92f2ec6d831c200838b79780758ad8a661933f7ad3cb5d41cedf"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_origin_retention207.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_origin_retention207.py",
+    "sha256": "084e924621f0067a4be152356d6bfabf416c211dbf2f952e08e135f11825ecd7"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_plan_path.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_plan_path.py",
+    "sha256": "7e61e7c3a5a822c7de9e2649b183afccd206d1b21ec509ca2107cadbf9c3ed1c"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_native_scope207.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_native_scope207.py",
+    "sha256": "b8ca4de19706736833742cbf998fda7fd84e21f1927472df166bd5b6b390347d"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_native_json_boundary.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_native_json_boundary.py",
+    "sha256": "2553ee7b6eb4b8c52ea9fcef6a5adcc1659767c7c6e2c09922e785d5c591819f"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_own_evidence_paths.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_own_evidence_paths.py",
+    "sha256": "519489471555ef21e41f3a87f0eaa33ed9abf74e7c0f890d547d36b69d07504b"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_unresolved_assembly.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_unresolved_assembly.py",
+    "sha256": "f247fb23dd420f3757104a4336aa40e836d24d3f80e8941b63456c3b6b7f54ce"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/runner.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/runner.py",
+    "sha256": "0a76d617c8e468fb4b57abae7b170c13da3331a722b608ec73d4a539b73e5544"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/protocol_v6.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/protocol_v6.py",
+    "sha256": "949a4f02c7d952b81f35b720f37ed7e930d416ce4a27885b81d4ee94c6c2da31"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/selective_worker.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/selective_worker.py",
+    "sha256": "16ea74507a0eed2a829eb000b76b0b1efd5a1d4ef23ac6812a23c3ec25054b50"
+  },
+  "supervision_reference/parallel_experiments/207_astra/runtime/native207_v6b/test_saved_assembly_success.py": {
+    "original_relative_path": "parallel_experiments/207_astra/runtime/native207_v6b/test_saved_assembly_success.py",
+    "sha256": "3fabeeacd49aa9ea9d38b7c8636b1118d409ace3e51184a6ede02b0254b1ef7d"
+  },
+  "supervision_reference/adaptive_hillclimb_206/prepare_iteration_parallel.py": {
+    "original_relative_path": "adaptive_hillclimb_206/prepare_iteration_parallel.py",
+    "sha256": "f83d327191c9d1362ca2aae34898168bffa193d9d4a2161054a76fdbebd33820"
+  },
+  "supervision_reference/adaptive_hillclimb_206/launch_iteration_parallel.py": {
+    "original_relative_path": "adaptive_hillclimb_206/launch_iteration_parallel.py",
+    "sha256": "cdf87fb5a522f7b056f50287d05db653fe6c891e044f057d189b90e9d8639b19"
+  },
+  "supervision_reference/adaptive_hillclimb_206/parallel_stage_locks.py": {
+    "original_relative_path": "adaptive_hillclimb_206/parallel_stage_locks.py",
+    "sha256": "865931e52e74f9f1af4068469017d1c0053b0fa6f4944c48ed72ccaffdc762ec"
+  },
+  "supervision_reference/adaptive_hillclimb_206/parallel_evaluation_lease.py": {
+    "original_relative_path": "adaptive_hillclimb_206/parallel_evaluation_lease.py",
+    "sha256": "c21084e2051f2e36f9d980e419c1fb20e4eb0eecc952a3d5f42201cbb00bf702"
+  },
+  "supervision_reference/adaptive_hillclimb_206/prepare_iteration.py": {
+    "original_relative_path": "adaptive_hillclimb_206/prepare_iteration.py",
+    "sha256": "1e8fad0d45f00ed330b917a12627b369c208e404eb779ff6b83fe3d131be22c1"
+  },
+  "supervision_reference/adaptive_hillclimb_206/host_freeze.py": {
+    "original_relative_path": "adaptive_hillclimb_206/host_freeze.py",
+    "sha256": "3ed7f6f96b63c72da3f5282db2d5c47b217990208d829163d71a27a55f807080"
+  },
+  "supervision_reference/adaptive_hillclimb_206/launch_iteration.py": {
+    "original_relative_path": "adaptive_hillclimb_206/launch_iteration.py",
+    "sha256": "00fe1eea41ea448c4a09bae1a0c596de2848a0b1352bdd923370333b2a8013ac"
+  },
+  "supervision_reference/adaptive_hillclimb_206/prepare_review_evidence.py": {
+    "original_relative_path": "adaptive_hillclimb_206/prepare_review_evidence.py",
+    "sha256": "3b12bea5c2dcbdf8de67ae078b42cbea586200d65f0d4f838e603869d4351b39"
+  },
+  "supervision_reference/adaptive_hillclimb_206/audit_progress_parallel.py": {
+    "original_relative_path": "adaptive_hillclimb_206/audit_progress_parallel.py",
+    "sha256": "5e02ec128bac4aa5cd4f07a0cd849b49561c7ec34d10f07d5257e90f7f79f8b6"
+  },
+  "supervision_reference/adaptive_hillclimb_206/audit_progress.py": {
+    "original_relative_path": "adaptive_hillclimb_206/audit_progress.py",
+    "sha256": "0d6ef1169df8da470ce40c6edc3d4d8394f8b8b54d116a695419a11484477539"
+  }
+}

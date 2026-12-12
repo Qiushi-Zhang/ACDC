@@ -1,0 +1,30 @@
+{
+  "status": "IMPLEMENTED_UNVALIDATED",
+  "source": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-u207-tool",
+  "parent": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/candidates/RSS-pre-exp-supervised-206-t207-path",
+  "parent_package_sha256": "b40b2fbca922145d29723970993c84cb4b4d59ebd63ec3bc66d89a3fef8ed0a3",
+  "package_sha256": "2034db2c1529d091fcf7475451e7e6b75e5ac1177125fa27378bf68fefdd1499",
+  "source_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+  "files": 903,
+  "byte_preserved": 888,
+  "changed_files": [
+    "config/agent-led-048.json",
+    "config/debug-haiku-052.json",
+    "config/experiment.example.json",
+    "config/fable-medium-056.json",
+    "config/fable-medium-057.json",
+    "config/fable-medium-058.json",
+    "config/fable-medium-067.json",
+    "config/fable-medium-069.json",
+    "config/fable-medium-071.json",
+    "config/opus-medium-072.json",
+    "config/rss-pre-exp-sonnet-high.json",
+    "config/sonnet-medium-046.json",
+    "config/typed-astra-low-129.json",
+    "release.lock.json",
+    "vendor/release044/evaluator/engine/tool_paths.py"
+  ],
+  "upstream_commit": "4e5d52589f622cec0a18a914a7b5ffd344ec4a16",
+  "scope": "Use exact published insert-tool envelope without thread-dependent radius substitution. Same receiver obstacles, paths, chronology, exact continuous checks, tolerances, budgets and all sibling physics. Existing packet unchanged. Native actual validation and affected selective regrade pending.",
+  "created_at": "2026-12-05T00:54:47.862794+00:00"
+}

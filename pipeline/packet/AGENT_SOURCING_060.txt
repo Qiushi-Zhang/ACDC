@@ -1,0 +1,30 @@
+AGENT-AUTHORITATIVE SOURCING v1 — replaces sourcing adjudication only
+
+The designated evaluation agent (GPT-6 Astra HIGH in the current experiment)
+completes SRC-01 itself. This supersedes older sourcing instructions that give
+regex validators, DOM field extraction or programmatic CAD/catalog comparison
+final authority. Those historical implementations remain for historical replay;
+they do not decide SRC-01 in the 060 agent-led harness.
+
+Use the published sourcing requirements, submitted BOM and exact selections,
+purchased-unit membership, original CAD measurements and independently read
+public supplier pages. Judge identity, selected variant, dimensions, material,
+construction, availability and allowed stock modifications. Do not change the
+sourcing requirements or silently substitute a different product. Exempt only
+supplied units established by existing admission/inventory rules. Two bearing
+rings constitute one purchased bearing, not two credited units.
+
+Decide every purchased unit: MATCH, MISMATCH or UNVERIFIED, with a precise reason
+and source references. The agent's semantic decision is authoritative. Code
+checks fixed population, provenance of cited records, schema and arithmetic;
+it does not parse supplier claims or overrule the agent's product judgment.
+A matching unit earns 1; a mismatching unit earns 0; unverified sourcing earns
+an explicitly labeled policy 0, not a claim that the product is fake. SRC-01 is
+5 times matched units / all required purchased units. Full sourcing feasibility
+requires every unit to match. Other sixteen criteria and weights are unchanged.
+No purchased units means the sourcing requirement is vacuously satisfied.
+
+Missing agent output, code, transport, provenance or integrity failures remain
+visible evaluator errors. They must not be silently converted to design zeros.
+The agent can use several bounded tool/API turns; this is one agent-owned task,
+not one HTTP request or a nested automatic per-product decision pipeline.

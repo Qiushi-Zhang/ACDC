@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "reports": [
+    {
+      "case": "actual130",
+      "cases": [
+        {
+          "sign": 1,
+          "printed_stress_bodies": 21,
+          "declared_connections_covered": 121,
+          "anchors": [
+            "B0:Face12",
+            "B0:Face8",
+            "B0:Face14",
+            "B0:Face5",
+            "C1:Face20",
+            "C1:Face22",
+            "C1:Face21",
+            "C1:Face23"
+          ],
+          "recovered_motor_moments_Nmm": [
+            119.375,
+            -119.375
+          ],
+          "output_reaction_Nmm": -1909.9999999999948,
+          "numerical_valid": true,
+          "extra_physical_restraints": 0,
+          "source_model_sha256": "8cff2fbfc0ba96922721edadb45582910d199a2b0b6f32ddc46140523340fc4a"
+        },
+        {
+          "sign": -1,
+          "printed_stress_bodies": 21,
+          "declared_connections_covered": 121,
+          "anchors": [
+            "B0:Face12",
+            "B0:Face8",
+            "B0:Face14",
+            "B0:Face5",
+            "C1:Face20",
+            "C1:Face22",
+            "C1:Face21",
+            "C1:Face23"
+          ],
+          "recovered_motor_moments_Nmm": [
+            -119.375,
+            119.375
+          ],
+          "output_reaction_Nmm": 1909.9999999999957,
+          "numerical_valid": true,
+          "extra_physical_restraints": 0,
+          "source_model_sha256": "a172c2d6fe785e7840e9bf40352073567134797b5cb34e11bab02a90b7e591e7"
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "scope": "All saved printed stress bodies; fixed declared anchors; all declared connections; physical torque scale and measured output reactions; no extra restraints. This is nominal-model consistency, not physical calibration."
+}

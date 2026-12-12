@@ -1,0 +1,128 @@
+{
+  "status": "PASS_OUTCOMES_AND_COVERAGE",
+  "criterion_outcomes": [
+    {
+      "id": "HC-02",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": null
+    },
+    {
+      "id": "HC-03",
+      "status": "DECIDED",
+      "verdict": "NO",
+      "points": null
+    },
+    {
+      "id": "HC-04",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": null
+    },
+    {
+      "id": "HC-06",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": null
+    },
+    {
+      "id": "AS-01",
+      "status": "DECIDED",
+      "verdict": "NO",
+      "points": 0.0
+    },
+    {
+      "id": "RS-01",
+      "status": "DECIDED",
+      "verdict": "NO",
+      "points": null
+    },
+    {
+      "id": "SRC-01",
+      "status": "PENDING_AGENT",
+      "verdict": null,
+      "points": null
+    },
+    {
+      "id": "MF-01",
+      "status": "DECIDED",
+      "verdict": "NO",
+      "points": 7.199999999999999
+    },
+    {
+      "id": "FIT-01",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": null
+    },
+    {
+      "id": "FR-04",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": null
+    },
+    {
+      "id": "FR-03",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": null
+    },
+    {
+      "id": "FR-02",
+      "status": "DECIDED",
+      "verdict": "NO",
+      "points": 6.88
+    },
+    {
+      "id": "HC-05",
+      "status": "DECIDED",
+      "verdict": "NO",
+      "points": null
+    },
+    {
+      "id": "SO-MASS",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": 1.6794992290076423
+    },
+    {
+      "id": "SO-INERTIA",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": 2.1553168992769884
+    },
+    {
+      "id": "SO-DIAMETER",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": 0.6214285714285713
+    },
+    {
+      "id": "SO-HEIGHT",
+      "status": "DECIDED",
+      "verdict": "YES",
+      "points": 0.0
+    }
+  ],
+  "primitive_outcomes_unchanged": 193,
+  "physical_matrix_unchanged": true,
+  "signed_retention_claims": 24,
+  "required_tool_events": 72,
+  "checked_tool_events": 72,
+  "external": [
+    {
+      "kind": "base",
+      "screws": 4,
+      "tool_events": 4
+    },
+    {
+      "kind": "output",
+      "screws": 4,
+      "tool_events": 4
+    }
+  ],
+  "tool_checks_exact": false,
+  "other_evidence_difference_count": 28185,
+  "difference_file": "evidence_differences.json",
+  "source_unchanged": true
+}

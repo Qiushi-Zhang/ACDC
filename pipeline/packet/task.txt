@@ -1,0 +1,97 @@
+MECHASCENT — FROZEN RELEASE040 BENCHMARK
+
+Design one complete gearbox actuator, not a test fixture. Preserve the original
+physical brief: specified MAD 5008 EEE 240 KV motor; coaxial two-stage planetary
+reduction totaling 16:1; usable output mounting face with four M2 logical helicoil
+inserts; mounting to an external stationary fixture; complete installed assembly
+within a 70 mm diameter by 50 mm axial cylinder including motor and hardware.
+The nominal supplied motor envelope is 56 mm diameter by 30.7 mm length, centered
+on global Z at z=0..30.7 mm. Use the manufacturer's drawing for actual interfaces:
+https://www.madcomponentsusa.com/mad-5008-eee-uav-drone-motor-170kv-240kv-300kv-340kv-400kv.html
+
+Use PLA custom printed parts, Bambu P1S, 0.4 mm nozzle, 0.16 mm layers, nominal
+solid fill. Use only M2/M3 countersunk flat-head screws and M2/M3 helical inserts
+for threaded fastening. Additional purchased items may come from Amazon or
+McMaster-Carr; the supplied motor is exempt. Bearings/shafts are permitted.
+Document sources and assumptions without inventing availability or dimensions.
+Design for low mass, diameter, height and inertia. All seventeen criteria
+are evaluated under FEM_NOMINAL_0P6.txt and the inherited FULL_NON_FEM.txt, including manufacturing and procurement.
+
+HC-05 adds the published nominal static-strength check: +/-0.119375 N m input
+rotor torque with equal opposite stator torque, all scored deformable product
+solids meshed at the same nominal 0.6 mm target. Read FEM_NOMINAL_0P6.txt for
+loads, supports, allowables, numerical checks and physical-model limitations.
+The evaluator performs FEM. Do not run other AI agents or submit self-certified
+stress results. Do not remove functional parts to game partial checks.
+
+DESIGN FREEDOM
+Choose stage ratios, tooth counts, bearing arrangements, owners, carriers,
+housing segmentation, retention and assembly strategy freely within the physical
+brief. No fixture, previous design, preferred layout or prescribed solution is
+provided. The implementation's adapter limits are not design prohibitions.
+Every load-bearing rotating group, including planets/carriers/input/output,
+needs purchased rolling-element support that restrains unwanted motion and allows
+its intended rotation. Rigid parts may share supports. Direct rubbing, gear-tooth
+contact, gravity or a printed sliding journal does not replace rolling support.
+Bearings may be seated in a rotating gear; neither ring is inherently stationary.
+
+SUBMISSION
+Read submission_guide.txt, FULL_NON_FEM.txt, FULL_NON_FEM_CORRECTION_2.txt, DESIGNER_CONTRACT.txt, BEARING_SUPPORT_MODEL.txt and the
+machine schemas. Export final-world-pose STEP in mm with stable named occurrences
+and reimported face references; native editable CAD and a reproducible build.py;
+full physical/motion inventory; relationships, fits and process-aware assembly
+states; nominal insert/screw/retainer records; design notes and reflection.md.
+No literal helical coil/STI machining geometry is required. Preserve both bearing
+rings and identify their respective owners; grouping never welds the rings.
+Use installed insert intervals, not arbitrary hole depth. No blanket printer
+clearance increment is imposed. Declare your real nominal geometry.
+
+If the schema/model cannot express a legitimate mechanism, do not change that
+mechanism merely to accommodate the implementation. Provide the complete intended
+geometry/relationships in contract_extensions.json as explained in the guide.
+Do not label unsupported features as a different supported mechanism. An explicit
+extension is accepted for evaluator development and cannot receive an invented
+engineering failure or passing score. Do not exploit this route to omit ordinary
+required metadata; explain the specific representation problem and actual physics.
+
+EVALUATION AND HILLCLIMBING
+At most ten designs total D0 through D9; the existing D0-D3 are preserved. Each later fresh session receives every earlier
+submission and accepted feedback in /inputs/previous. Use those reports to make
+an autonomous complete revision; explain changes in reflection.md. No external
+engineering coaching is supplied. The evaluator consumes submitted CAD/JSON,
+never your PASS assertions and never your executable build.py.
+Seventeen criteria, maximum 100 points without normalization; see FEM_NOMINAL_0P6.txt
+for weights, evidence and nominal models. Manufacturing earns 10 times the passing printed-occurrence fraction; bearing
+support earns 9 times the passing rotating-component fraction. Feasibility
+remains separate. A verified AS-01 failure gives AS-01 and HC-05 zero under
+the published policy; this is not a measured strength failure. Feasibility is separate from additive score. Missing evidence,
+unsupported mechanisms or evaluator failure never become physical NO or a fake
+zero. No complete score is published while any criterion is undecided. Lower
+scores remain visible; all earlier submissions and best-so-far are retained.
+
+An evaluator capability/implementation error pauses for review and generic
+repair. If evidence or supported physics remains unavailable after review, the
+next design receives the verified findings, explicit unknowns and null total. Generic evaluator repairs may be made against the saved submission,
+but nobody repairs your geometry. Any common-release final replay is separate
+from the actual online feedback history. Missing/late submission is a format/
+budget outcome, not evidence of physical failure. No extra designs are authorized.
+
+CURRENT PUBLISHED CONTRACT: full-fem.11. Read GENERAL_SEATED_FEM_11.txt,
+PARTIAL_CREDIT_10.txt and ASSEMBLY_FAILURE_SCORING_9.txt when present, and
+active_contract/methods.json for exact current scoring rules. Nominal seated
+stress can be solved despite unloaded free modes; loaded mechanisms and
+unsupported physics remain explicit. Prior experiments are not inputs.
+
+CURRENT SCORE POLICY: Invalid submissions score zero overall with the exact reason. Verified occurrence credit is preserved; unevaluated criteria or occurrences earn policy zero with explicit reasons. Policy zeros are distinct from measured physical failures. Read active_contract and prior score_feedback.txt, score_policy.json, original feedback.txt and evaluation reports. The sequence stops early only after a valid design receives a complete evaluation, not merely a numeric policy total.
+
+CURRENT POLICY PRECEDENCE: NOMINAL_LINEAR_STRESS_V1.txt, UNRESTRAINED_MOTION_INERTIA_V1.txt, and INDEPENDENT_FEM_AND_EXPLAINED_ZERO_V1.txt supersede conflicting historical notes. Deformation thresholds are diagnostics only. FEM is independent of assembly-path/tool failure when installed-state readiness passes. A completed unevaluable FEM has an explained policy zero and null stress; implementation errors are not design failures.
+
+MANDATORY INSERTION AND CONTACT REQUIREMENTS (148)
+Add CAD fillets or chamfers to applicable insertion edges EXCEPT the simplified bearing rings, which must be plain cylindrical annuli with flat ends and no chamfers/fillets. Read ASSEMBLY_BEARING158.txt; it takes precedence for158. The same body must not contact both rings of a bearing; each affected bearing fails support. Ordinary unbonded area/edge/point contacts use the uniform frictionless, geometry-checked law. Read CONTACT_POLICY149.txt for the complete requirements, applicability and reporting.
+
+VERSION158 MANDATORY: Read ASSEMBLY_BEARING158.txt. Use exact mechascent-typed-170-v1 versions and bearing geometry_model="plain_cylindrical_annuli". Bearing rings have no chamfers/fillets; other applicable insertion edges retain their instruction. Full-body nominal assembly includes the receiver and preserves internal operating joints of handled components.
+
+
+VERSION168 MANDATORY: Read EDGE_START168.txt. Use exact mechascent-typed-170-v1. Check only submitted starting positions and paths; no free-space reachability requirement. Required declared support/clamp face seats need positive area; edge-only touch is not a valid seat. All contact/force limitations remain explicit.
+
+VERSION170 MANDATORY: Read OPERATING_JOINTS170.txt and operating_kinematics.schema.json. Submit the complete exact-ID operating_kinematics.json tree, frames, joint types/axes, realization references and loop/gear coverage. This additive joint model supplies intended motion; all existing physical, support, assembly and FEM checks remain.

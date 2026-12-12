@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "id": "assembly_tools",
+      "exact_after_independent_checks_order_only": true
+    },
+    {
+      "id": "external_mounting",
+      "exact_after_independent_checks_order_only": true
+    }
+  ],
+  "normalization": "Only independent checks lists sorted; every value/duplicate preserved, ordered paths/assembly sequences untouched."
+}

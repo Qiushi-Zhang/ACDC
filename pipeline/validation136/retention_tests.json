@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "synthetic": [
+    {
+      "size": 1.3,
+      "rotated": false,
+      "reverse": false,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    },
+    {
+      "size": 1.3,
+      "rotated": false,
+      "reverse": true,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    },
+    {
+      "size": 1.3,
+      "rotated": true,
+      "reverse": false,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    },
+    {
+      "size": 1.3,
+      "rotated": true,
+      "reverse": true,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    },
+    {
+      "size": 4.7,
+      "rotated": false,
+      "reverse": false,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    },
+    {
+      "size": 4.7,
+      "rotated": false,
+      "reverse": true,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    },
+    {
+      "size": 4.7,
+      "rotated": true,
+      "reverse": false,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    },
+    {
+      "size": 4.7,
+      "rotated": true,
+      "reverse": true,
+      "positive_stopped": true,
+      "negative_open": true,
+      "gap_rejected": true,
+      "unattached_stop_moves": true
+    }
+  ],
+  "actual": [
+    {
+      "case": "actual130",
+      "checks": 24,
+      "yes": 24,
+      "no": [],
+      "wrong_sign_rejected": true
+    },
+    {
+      "case": "converted101",
+      "checks": 48,
+      "yes": 48,
+      "no": [],
+      "wrong_sign_rejected": true
+    }
+  ],
+  "api_calls": 0
+}

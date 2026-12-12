@@ -1,0 +1,33 @@
+REGISTERED NAMING AND SCOPED CRITERION ZEROS — v1 / decision150
+
+For every driver record in structural_interfaces.json and external_mounting.json,
+drive_id and tool_id MUST be exact, case-sensitive keys in tools.json/tools.
+Use HEX_1P3, HEX_1P5, HEX_2P0 or HEX_2P5 as applicable to the selected hardware.
+No added hex_socket_ prefix, numeric alias, whitespace or case variant is accepted.
+Both identities and all actual tool-envelope dimensions must still agree with
+selected hardware. Different valid sizes remain a compatibility failure.
+
+The evaluator checks the vocabulary before lookup and publishes naming_findings
+with file, JSON pointer, received value, allowed values and optional suggestions.
+Suggestions are not substitutions. Syntax schemas retain strings so semantic
+naming failures can be scored locally rather than rejecting the whole submission.
+
+A current, bound naming-error receipt gives an explained zero only to an otherwise
+unresolved dependent binary criterion: product driver -> AS-01; external base
+mount driver -> AS-01/FR-04; external output mount driver -> AS-01/HC-04/FR-03.
+HC-05 receives a naming-policy zero only with an explicit current receipt that
+FEM did not run because external mounting was unresolved, and matching external
+naming-error evidence. Product installation-tool naming alone does not block FEM.
+Original criteria, raw jobs and their incomplete measurement coverage are retained.
+Independently decided scores and occurrence partial credit are preserved.
+Zero means submission noncompliance, never measured stress or physical impossibility.
+
+Do not classify errors by searching message text or guessing intended names.
+A valid published identifier with missing implementation, CAD kernel failure,
+numerical error, timeout, integrity failure or unsupported physical model is an
+evaluator limitation/error, not a designer naming violation. Such results stay
+unknown unless a separately applicable existing policy has actual evidence.
+Arbitrary designer-defined occurrence/connection names need not match tool keys.
+Existing missing-reference, duplicate-ID and closed-enum admission rules remain;
+structurally inadmissible submissions still follow their existing rejection policy.
+The original experiment183 results are not regraded by this new policy.

@@ -1,0 +1,979 @@
+{
+  "status": "PASS_WITH_RECORDED_SLICER_VARIATION",
+  "jobs": 193,
+  "records": [
+    {
+      "id": "inventory",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_0_0_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_0_0_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_0_1_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_0_1_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_1_0_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_1_0_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_1_1_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_1_1_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_2_0_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_2_0_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_2_1_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b1_2_1_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_0_0_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_0_0_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_0_1_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_0_1_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_1_0_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_1_0_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_1_1_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_1_1_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_2_0_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_2_0_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_2_1_inner_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:b2_2_1_outer_seat:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:input_boss_-6.3:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:input_boss_6.3:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:pin_washer1_0_screw_fit:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:pin_washer1_1_screw_fit:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:pin_washer1_2_screw_fit:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:pin_washer2_0_screw_fit:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:pin_washer2_1_screw_fit:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "fit:pin_washer2_2_screw_fit:0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:motor_base_thread_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:motor_base_thread_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:motor_base_thread_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:motor_base_thread_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:motor_top_thread_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:motor_top_thread_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:base_external_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:base_external_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:base_external_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:base_external_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:shell_thread_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:shell_thread_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:shell_thread_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:shell_thread_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:input_cap_thread_-6.3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:input_cap_thread_6.3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:sun2_cap_-6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:sun2_cap_6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:c1_pin_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:c1_pin_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:c1_pin_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:output_external_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:output_external_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:output_external_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:output_external_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:c2_pin_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:c2_pin_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:c2_pin_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet1_0_cap_-6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet1_0_cap_6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet1_1_cap_-6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet1_1_cap_6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet2_0_cap_-6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet2_0_cap_6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet2_1_cap_-6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "receiver:planet2_1_cap_6",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:motor_base_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:motor_base_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:motor_base_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:motor_base_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:motor_base_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:motor_base_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:motor_base_screw_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:motor_base_screw_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:motor_base_screw_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:motor_base_screw_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:motor_base_screw_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:motor_base_screw_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:motor_top_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:motor_top_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:motor_top_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:motor_top_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:motor_top_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:motor_top_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:housing_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:housing_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:housing_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:housing_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:housing_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:housing_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:housing_screw_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:housing_screw_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:housing_screw_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:housing_screw_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:housing_screw_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:housing_screw_3",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:input_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:input_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:input_screw_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:input_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:input_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:input_screw_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:pin_screw1_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:pin_screw1_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:pin_screw1_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:pin_screw1_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:pin_screw1_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:pin_screw1_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:pin_screw1_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:pin_screw1_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:pin_screw1_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet1_0_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet1_0_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet1_0_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet1_0_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet1_0_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet1_0_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet1_1_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet1_1_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet1_1_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet1_1_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet1_1_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet1_1_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:pin_screw2_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:pin_screw2_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:pin_screw2_0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:pin_screw2_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:pin_screw2_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:pin_screw2_1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:pin_screw2_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:pin_screw2_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:pin_screw2_2",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet2_0_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet2_0_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet2_0_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet2_0_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet2_0_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet2_0_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet2_1_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet2_1_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet2_1_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:planet2_1_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:planet2_1_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:planet2_1_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:sun2_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:sun2_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:sun2_cap_screw0",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "head:sun2_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "thread:sun2_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "driver:sun2_cap_screw1",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:motor_base_screw_0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:motor_base_screw_1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:motor_base_screw_2_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:motor_base_screw_3_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:motor_top_screw_0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:motor_top_screw_1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:housing_screw_0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:housing_screw_1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:housing_screw_2_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:housing_screw_3_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:input_screw_0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:input_screw_1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:pin_screw1_0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:pin_screw1_1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:pin_screw1_2_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet1_0_cap_screw0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet1_0_cap_screw1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet1_1_cap_screw0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet1_1_cap_screw1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:pin_screw2_0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:pin_screw2_1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:pin_screw2_2_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet2_0_cap_screw0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet2_0_cap_screw1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet2_1_cap_screw0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:planet2_1_cap_screw1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:sun2_cap_screw0_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "clamp:sun2_cap_screw1_clamp",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "assembly_state",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "assembly_translation",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "assembly_tools",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "bearing_support",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "envelope",
+      "status": "PASS",
+      "verified_exclusions": [
+        "new separately bound product dimensions equal inventory measurements"
+      ]
+    },
+    {
+      "id": "output_inserts",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "transmission",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "external_mounting",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "all_component_static_strength",
+      "status": "PASS",
+      "verified_exclusions": [
+        "verified source bindings differ by release"
+      ]
+    },
+    {
+      "id": "total_extrusion_filament_mm",
+      "status": "PASS",
+      "verified_exclusions": [
+        "per-part measurement hashes independently recomputed",
+        "all differing slicer values recorded and justified individually in slicer_variance_audit.json; no claim of exact numeric slicer reproducibility"
+      ]
+    },
+    {
+      "id": "catalog",
+      "status": "PASS",
+      "verified_exclusions": []
+    },
+    {
+      "id": "metrics",
+      "status": "PASS",
+      "verified_exclusions": []
+    }
+  ],
+  "normalization": "Elapsed_seconds only; checks list order only. Code and manufacturing hash differences validated explicitly; all remaining numeric and geometry evidence exact; enumerated slicer variants retained separately, with identical meshes/settings and unchanged per-body verdicts."
+}

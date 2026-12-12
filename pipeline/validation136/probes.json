@@ -1,0 +1,486 @@
+{
+  "status": "COMPLETED_SCOPED_CONTRADICTION_PROBES",
+  "utc": "2026-11-30T07:07:54.521065+00:00",
+  "production_source": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/mechascent-experiment-136",
+  "source": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/outputs/mechascent_v2/zero_shot_supervisor_20261125/astra_low_experiment_130/evaluations/D0/views/01",
+  "source_hashes": {
+    "assembly_guide.md": "4884331f510d0e4902d742c79bba9183997f0171b6ab6eee1a1b6a7cc902a5bc",
+    "assembly_plan.json": "3563ccd23aa9ff96f27bf0134fdfc63424a2a20855dc9db49e9e725128bdd415",
+    "design_manifest.json": "38283fc9452fad55ac6a1f79e0639cd3a9835f2494c56b5f1a68ee836c6592f3",
+    "preflight_report.txt": "e5af5b08ed4574523b9eed306eacdd15d38df64c9a79723ec440b91a5bd8914b",
+    "preflight.py": "3b25d2eedbf0f030b26d4e249846cab0f3e1b51e630004c2f7ba28fbea8ffbab",
+    "geometry_audit.json": "1a15d5b46ec039692342c79d87619b9b9590038b4dccb44524d0aa49b26630c1",
+    "rotational_support.json": "20797b19f27968f5518f0f950b144e2ac219d9646eddd479c993a2567aa5afd0",
+    "purchase_unit_groups.json": "465f19a8a34b6e2190fd6c1d340bf3e872a459755cc623a03e04d0cba88af5c3",
+    "assembly.step": "0038948ccbb4659bb5f38a98747ed8940b0ba8be30f607ca919e0c84c5c50670",
+    "reflection.md": "b2e0bf74399042662d5fb187d6a8811dd90a44667d34c862e8103555f9d6c975",
+    "print_orientation.json": "a4d433be30d674e7fee9048a7fc63f00aae55a17b0cd5b5a165af77c15af220c",
+    "purchase_bom.csv": "7882bc710a8f7add75abe82afe284d0dfce762b5bd7db426d19b7f1131b5d54a",
+    "nominal_calculations.json": "011f344f453c3907b11e1cb5d346712e1ef748049f1c629f1988d6a4054587ad",
+    "sources.json": "86dd7239752d9a044eba3657bf92d563819369fdfcba1b46c7fced767f9471e4",
+    "sampled_external_check.json": "fb82d9e8c6fd78a23a2a5b6bb5f5a082f2d93fd7abd90aa8bae61022adda2879",
+    "design_notes.txt": "868ae526d813a7430c88ed159b96f33aea232cc9a7d0178477f18211631a4753",
+    "build.py": "6992317e09b00b176635204217f62f7547c647ccc36b7d392a31b2bcd189aa3e",
+    "assembly.FCStd": "85bebcaa35a5affb7e68f5af1085deaf411088fb887af7a146ae76ec85b9c909",
+    "sampled_assembly_check.json": "61a626147d5e41d61a76b229d1dd2e5419b6e06d22ad8e2379e965d951b1f97a",
+    "fit_table.json": "024687535321cf94d2b0c30881d04fa8ab4e8c6aa0825bb1b4e382f99d3dc8d7",
+    "fastener_schedule.json": "e83ae72ff2f428f163c8f7e868320016af63595c76b6acffebf672da720bb4c7",
+    "external_mounting.json": "66dd024c26772bb3628bdc011f5e016c19172a7d7ac10ebd67eaaa207e8d7f52",
+    "submission_contract.json": "2f11207aa5a0909f17e12a63866497c5d48671b1c7c735903fb85882d5af3e3a",
+    "design_policy.json": "80fcca39373a43a8e8a8efdf2865dd66b832b9063b09123e4fccb26345570b26",
+    "bom.csv": "e66fe946568c7b05dec974d6a9a3b440cc1bb9a9126de7271ae2ee37227e892b",
+    "validation_summary.md": "475e0fa65e82f0d30638867f03c7c419c73644ef20a84e707a3814160fb97a5a",
+    "inertia_map.json": "d841708f643c3240ea10efa7c09cb14a50c6ce70ed7088f72d271de58ce9e1bf",
+    "external_mounting.step": "ee497978e2505a044d2e07e42311f15139bc13b7e3215797f5f5bd3b2dc0b697",
+    "sampled_tool_check.json": "6d3264a32e3aa89be61a2ea1d39ee32b693d57c610b023526a9e229030899dd2",
+    "assembly_cutaway.png": "33b62612a8b37659f5c33d13d9a22a2a2b1f85ae66da827c5c5757b3bba3c055",
+    "installed_geometry_check.json": "7f4f7c04a9a7d20e4cca413e015f43eb260ee4270fe5bd2a63f3b5f51ab3b3b4",
+    "structural_interfaces.json": "b191f5ccdc07a827353436661a20ef08482dd9df185db6a82513534d61f8496c",
+    "README.md": "0e42c97995e2984db2cafa85e3bc82e550b38661c9a69085dee8d40b0e17c742"
+  },
+  "initial_layout_evidence_report": "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/evaluator_validation_134/replay_actual130/engineering_report.json",
+  "report_sha256": "540620b78b045c072e72efa2921538d78f83818844b645f5c213747afe71b05b",
+  "cases": [
+    {
+      "case": "retention_points_to_axially_free_seat",
+      "change": {
+        "ring": "R0I",
+        "old": {
+          "positive": [
+            "R0_ipos"
+          ],
+          "negative": [
+            "R0_ineg"
+          ]
+        },
+        "new": {
+          "positive": [
+            "R0_iseat"
+          ],
+          "negative": [
+            "R0_iseat"
+          ]
+        },
+        "contradiction": "Axially sliding seat is claimed to stop both axial directions."
+      },
+      "compiler_status": "REJECTED_INPUT",
+      "issues": [
+        {
+          "path": "rotational_support.json/bearings/R0/inner_ring/retention_connections/positive",
+          "reason": "Signed ring retention needs a declared direct physical stop, clamp or thread; a sliding seat/internal bearing is insufficient"
+        },
+        {
+          "path": "rotational_support.json/bearings/R0/inner_ring/retention_connections/negative",
+          "reason": "Signed ring retention needs a declared direct physical stop, clamp or thread; a sliding seat/internal bearing is insufficient"
+        }
+      ],
+      "capability_errors": [],
+      "cad_unchanged": true
+    },
+    {
+      "case": "wrong_bolted_hardware",
+      "change": {
+        "connection": "clamp_A0",
+        "endpoints": [
+          "F0",
+          "M1"
+        ],
+        "old": [
+          "A0"
+        ],
+        "new": [
+          "B1"
+        ],
+        "contradiction": "Bolted hardware differs from its clamp-stack screw."
+      },
+      "compiler_status": "REJECTED_INPUT",
+      "issues": [
+        {
+          "path": "structural_interfaces.json/connections/clamp_A0/hardware",
+          "reason": "Hardware must include every associated clamp screw and only members/receivers of its actual clamp stacks"
+        },
+        {
+          "path": "structural_interfaces.json/connections/clamp_A0/hardware",
+          "reason": "Connection screws differ from associated clamp-stack screws"
+        }
+      ],
+      "capability_errors": [],
+      "cad_unchanged": true
+    },
+    {
+      "case": "empty_bolted_hardware",
+      "change": {
+        "connection": "clamp_A0",
+        "endpoints": [
+          "F0",
+          "M1"
+        ],
+        "old": [
+          "A0"
+        ],
+        "new": [],
+        "contradiction": "Bolted hardware differs from its clamp-stack screw."
+      },
+      "compiler_status": "REJECTED_INPUT",
+      "issues": [
+        {
+          "path": "structural_interfaces.json/connections/clamp_A0/hardware",
+          "reason": "Hardware must include every associated clamp screw and only members/receivers of its actual clamp stacks"
+        },
+        {
+          "path": "structural_interfaces.json/connections/clamp_A0/hardware",
+          "reason": "Connection screws differ from associated clamp-stack screws"
+        }
+      ],
+      "capability_errors": [],
+      "cad_unchanged": true
+    },
+    {
+      "case": "fastening_redeclared_as_placement",
+      "change": {
+        "operations": [
+          "fasten_B1",
+          "fasten_B2",
+          "fasten_B3",
+          "fasten_B4",
+          "fasten_A0",
+          "fasten_A1",
+          "fasten_QP00",
+          "fasten_TP000",
+          "fasten_TP001",
+          "fasten_TP002",
+          "fasten_QP01",
+          "fasten_TP010",
+          "fasten_TP011",
+          "fasten_TP012",
+          "fasten_J0",
+          "fasten_E0",
+          "fasten_E1",
+          "fasten_QP10",
+          "fasten_TP100",
+          "fasten_TP101",
+          "fasten_TP102",
+          "fasten_QP11",
+          "fasten_TP110",
+          "fasten_TP111",
+          "fasten_TP112",
+          "fasten_J1",
+          "fasten_E2",
+          "fasten_E3",
+          "fasten_D0",
+          "fasten_D1",
+          "fasten_D2",
+          "fasten_D3"
+        ],
+        "contradiction": "All screw fastening operations are declared place while establishing the same screw/clamp connections; tool paths removed."
+      },
+      "compiler_status": "REJECTED_INPUT",
+      "issues": [
+        {
+          "path": "assembly_plan.json/operations/fasten_B1",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_B1",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_B2",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_B2",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_B3",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_B3",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_B4",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_B4",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_A0",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_A0",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_A1",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_A1",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP00",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP00",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP000",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP000",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP001",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP001",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP002",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP002",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP01",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP01",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP010",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP010",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP011",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP011",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP012",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP012",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_J0",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_J0",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E0",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E0",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E1",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E1",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP10",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP10",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP100",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP100",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP101",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP101",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP102",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP102",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP11",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_QP11",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP110",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP110",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP111",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP111",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP112",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_TP112",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_J1",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_J1",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E2",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E2",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E3",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_E3",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D0",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D0",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D1",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D1",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D2",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D2",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D3",
+          "reason": "Establishing a screw/thread/clamp relation requires a singleton fasten operation and complete tool procedure"
+        },
+        {
+          "path": "assembly_plan.json/operations/fasten_D3",
+          "reason": "Mandatory hardware operation lacks tool axis, approach or withdrawal"
+        }
+      ],
+      "capability_errors": [],
+      "cad_unchanged": true
+    },
+    {
+      "case": "control_wrong_bearing_law",
+      "change": {
+        "connection": "R0_roll",
+        "new": [
+          "rx",
+          "ry",
+          "rz"
+        ]
+      },
+      "compiler_status": "REJECTED_INPUT",
+      "issues": [
+        {
+          "path": "structural_interfaces.json/connections/R0_roll/free_dofs",
+          "reason": "Movement contradicts published law: ['rz']"
+        }
+      ],
+      "capability_errors": [],
+      "cad_unchanged": true
+    },
+    {
+      "case": "control_extra_ground",
+      "change": {
+        "added_ground": "M1"
+      },
+      "compiler_status": "REJECTED_INPUT",
+      "issues": [
+        {
+          "path": "rotational_support.json",
+          "reason": "Ground fixtures must be a subset of stationary occurrences"
+        },
+        {
+          "path": "rotational_support.json/grounded",
+          "reason": "Every grounded body must have a bound external fixture attachment; no extra grounded gear members"
+        }
+      ],
+      "capability_errors": [],
+      "cad_unchanged": true
+    }
+  ],
+  "source_modified": false,
+  "paid_calls": 0,
+  "limitations": [
+    "Compiler and logical-state probes only; no altered-CAD or FEM replay.",
+    "READY means admission succeeded, not that every downstream physical check passes.",
+    "Tool-op selection follows production tool_paths.py; no synthetic geometry/tool results are generated."
+  ]
+}

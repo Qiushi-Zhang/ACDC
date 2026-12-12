@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "units": "mm",
+  "coordinate_rule": "tip is origin, body extends in +local Z away from screw. Give world axis for +local Z and tip path. Rotation envelopes are cylinders. Use actual socket compatibility, not only nominal thread size.",
+  "tools": {
+    "HEX_1P3": {
+      "tip_radius_mm": 0.751,
+      "tip_length_mm": 8,
+      "shaft_radius_mm": 2,
+      "shaft_length_mm": 52,
+      "handle_radius_mm": 10,
+      "handle_length_mm": 70
+    },
+    "HEX_1P5": {
+      "tip_radius_mm": 0.867,
+      "tip_length_mm": 8,
+      "shaft_radius_mm": 2,
+      "shaft_length_mm": 52,
+      "handle_radius_mm": 10,
+      "handle_length_mm": 70
+    },
+    "HEX_2P0": {
+      "tip_radius_mm": 1.155,
+      "tip_length_mm": 8,
+      "shaft_radius_mm": 2,
+      "shaft_length_mm": 52,
+      "handle_radius_mm": 10,
+      "handle_length_mm": 70
+    },
+    "HEX_2P5": {
+      "tip_radius_mm": 1.444,
+      "tip_length_mm": 8,
+      "shaft_radius_mm": 2,
+      "shaft_length_mm": 52,
+      "handle_radius_mm": 10,
+      "handle_length_mm": 70
+    }
+  },
+  "insert_tool": {
+    "id": "INSERT_M2_M3",
+    "tip_radius_mm": 1.6,
+    "tip_length_mm": 8,
+    "shaft_radius_mm": 2.5,
+    "shaft_length_mm": 52,
+    "handle_radius_mm": 10,
+    "handle_length_mm": 70
+  },
+  "holding": "For nominal-assembly-v2, ideal external tooling holds tracked body poses. Submitted temporary fixture geometry still needs collision-free installation and removal. Physical grip capacity is outside this nominal scope."
+}

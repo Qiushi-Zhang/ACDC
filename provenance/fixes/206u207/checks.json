@@ -1,0 +1,20 @@
+{
+  "status": "PASS_PROTOCOL_ONLY",
+  "time": "2026-12-05T00:55:37.425095+00:00",
+  "tests": 8,
+  "package_python_parses": 528,
+  "package_sha256": "2034db2c1529d091fcf7475451e7e6b75e5ac1177125fa27378bf68fefdd1499",
+  "source_sha256": "07aa6cd612bb5d80d2681df68e036980352dadcf8eebc302ddf584aa80941166",
+  "parent_package_sha256": "b40b2fbca922145d29723970993c84cb4b4d59ebd63ec3bc66d89a3fef8ed0a3",
+  "native_integration": false,
+  "selective_regrade": false,
+  "ordinary_source_promoted": false,
+  "evidence_hashes": {
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/test_tool_spec_protocol.py": "28730e9bd6bddcd5ff384db14c28ad84a58a04e405e2205bfeae350f89b5bc72",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/protocol_tests.log": "77d39d232626e3e59e6a916819491f0ba13a87739af70ac3ae4468c1f8dea0c8",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/changes.patch": "70f0304342b79dfa4ec1516d9c0f7b5216710b064c4d561e92e71c5c925c24d8",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/parent_manifest.json": "330ea76cc5cde3ee6678f194b960dd5c061c0abb1982cf35615226cf4c7dfda7",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/revision_u196/package_manifest.json": "90614e25a87fe724db1c19e241f39fee04d765411cc125fd82d4eb93f44c60b3",
+    "/home/qiushi/Documents/Codex/2026-11-20/read-home-qiushi-documents-codex-2026/work/mechascent_zero_shot_supervisor_20261125/parallel_experiments/207_astra/diagnostics/build_tool_radius_u196.py": "d0b8614040a66b6463546ec451587b9695f41bea82e646439d6456578af62930"
+  }
+}

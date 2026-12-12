@@ -1,0 +1,5 @@
+Revision132: prospective designer instruction only
+
+Derived from separately validated CAD-copy component131. The mechanical source, schemas, scoring and tests are byte-identical to131. The designer must retain at least1.0mm material from each printed screw-head recess boundary to the external side boundary; the intentional entry opening is excluded. See designer_packet/DESIGN_RESTRICTIONS.txt. Decision92 explicitly requests no automated check for this new requirement. No admission gate, CAD measurement, scoring penalty or evaluator exemption was added.
+
+The full pipeline remains NOT_READY_FOR_NEW_EXPERIMENT because the known131 inventory/contact/meshing issues remain. No experiment was launched, old designer was contacted, API was called, or historical submission/result was changed. Inherited source release ID and mechanical hash identify131;132 identifies the prospective packet revision only. README_EDGE131.md describes the inherited component validation, not a new full release acceptance.
