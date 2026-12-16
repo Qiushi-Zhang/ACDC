@@ -1,9 +1,0 @@
-{
-  "approved": false,
-  "experiment": 301,
-  "total_attempts": 5,
-  "configuration_identity": "COPY_FROM_CHECK_OUTPUT_AFTER_OWNER_APPROVAL",
-  "package_sha256": "2034db2c1529d091fcf7475451e7e6b75e5ac1177125fa27378bf68fefdd1499",
-  "designer_base": "REPLACE_WITH_EXACT_OFFICIAL_ENDPOINT",
-  "note": "Owner approval covers this config, provider-specific budgets and endpoint. No inherited authorization."
-}

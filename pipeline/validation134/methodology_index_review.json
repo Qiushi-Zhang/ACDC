@@ -1,9 +1,0 @@
-{
-  "status": "PASS_REGENERATED_CURRENT_SOURCE_AUDIT",
-  "changed_reference": "evaluator_validation_134/source_audit.json",
-  "index_sha256": "c19be0e2a6fbc4e1906dff18cf526968b7c11cbd217274a6a0b722104295b88f",
-  "current_sha256": "21c1f6103ea857b8cfebd60868640d4a4e0c4f4e954fe4c118b17e49cb180b91",
-  "current_audit_reproduced_identically": true,
-  "mechanical_core_unchanged": true,
-  "explanation": "Index was stale for this audit file only. Re-executed its assertions against actual132/133/134 source, configuration and physics; current JSON reproduced byte-identically. All other indexed references matched."
-}

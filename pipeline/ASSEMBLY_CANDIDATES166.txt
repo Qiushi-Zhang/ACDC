@@ -1,8 +1,0 @@
-Pipeline166: optional assembly-enclosure robustness
-Status IMPLEMENTED_UNVALIDATED for geometry and full integration.
-
-Expected CAD errors during optional cone/section candidate construction, containment or simplification are recorded and isolated. Candidate radii near the kernel construction tolerance are treated as apex/cylinder limits only in the temporary enclosure; source bodies are never changed. A candidate must be a valid positive-volume solid and contain all source-slab material before use. The original global containment and continuous swept-clearance requirements remain mandatory. An unproved path stays unresolved. This is not an elastic fit, contact-force or FEM model change.
-
-Only prismatic_cover.py changes in the mechanical engine. No part names, case IDs, edge indices or measured design dimensions are hardcoded. Old designs are not regraded. The public submission packet, weights, nominal physics and limits are byte-identical to164. Model registry additionally contains exact gpt-6-sol with official pricing and native MEDIUM support.
-
-12 native import/helper protocol checks passed; they use inert objects to check control flow and are not CAD/submission evaluations. No old/converted/procedural geometry acceptance fixture was used. Authorized167 will be the first fresh current-rule integration, with GPT-6 Sol MEDIUM expressly selected by decision122. Independent generated-CAD/contacts/support/loadpaths/fields/report inspection remains pending. No universal coverage claim.

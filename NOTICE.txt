@@ -1,6 +1,0 @@
-This package contains source developed in the owner's MechAscent workspace.
-PROVENANCE.json records the controller origin; release.lock.json and the baseline
-manifest bind the unchanged evaluator sources. External runtime binaries are not
-redistributed. No new open-source or redistribution license has been assigned by
-this packaging operation. The owner should choose an appropriate license before
-public distribution.

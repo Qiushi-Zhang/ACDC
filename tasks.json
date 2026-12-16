@@ -1,0 +1,435 @@
+[
+  {
+    "id": "E1",
+    "name": "Spur reducer",
+    "risk": "A",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "F"
+    ],
+    "fixture_and_function": "Fix shaft axes and resist output. Independently count teeth, check signed speed ratio and unwrap output across an entire tooth engagement cycle.",
+    "additional_constraints": "Compatible profile and pitch, continuous contact, center distance, tooth/root and shaft capacity.",
+    "objectives": "↓ assembled mass, installed volume and maximum loaded transmission error in degrees.",
+    "negative_test": "Correct tooth count but separated pitch circles."
+  },
+  {
+    "id": "E2",
+    "name": "Belt transmission",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L"
+    ],
+    "fixture_and_function": "Specify shaft offset, load and speed. Reconstruct pitch-line tangents and arcs, length, teeth in mesh and signed speed ratio.",
+    "additional_constraints": "Stock belt length, reachable installation tension, wrap, alignment, tension limits, tooth load and bearing side load.",
+    "objectives": "↓ mass, occupied area and predicted elastic angular lag under rated load.",
+    "negative_test": "Correct ratio with a belt too short to assemble."
+  },
+  {
+    "id": "E3",
+    "name": "Supported hinge",
+    "risk": "A",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "F"
+    ],
+    "fixture_and_function": "Fix bracket. Sweep leaf angle under radial, axial and overturning load cases. Verify one free rotation with translation constrained.",
+    "additional_constraints": "Bearing load directions and capacity, retention, shaft deflection, end stops and joint clearance.",
+    "objectives": "↑ allowable load multiplier and transverse stiffness. ↓ mass. Exclude intended rotation from deflection.",
+    "negative_test": "Two bearings modeled as a welded shaft."
+  },
+  {
+    "id": "E4",
+    "name": "Shaft coupling",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "F"
+    ],
+    "fixture_and_function": "Fix input and apply positive and negative output torque. Confirm shaft interfaces and trace force transfer through keys, flats, pins or clamps.",
+    "additional_constraints": "Check shear, bearing pressure, fasteners and conservative friction/preload for clamp interfaces.",
+    "objectives": "↑ slip or failure torque and torsional stiffness. ↓ polar inertia.",
+    "negative_test": "Smooth bore with no preload, key or pin."
+  },
+  {
+    "id": "E5",
+    "name": "Rotary oscillator",
+    "risk": "A",
+    "tools": [
+      "K",
+      "L",
+      "D"
+    ],
+    "fixture_and_function": "Command uniform input through multiple turns. Detect output reversals, amplitude, period and mean angle.",
+    "additional_constraints": "Complete crank rotation, consistent assembly branch, no binding, feasible loads at reversal.",
+    "objectives": "↓ waveform RMS error, peak input torque and envelope.",
+    "negative_test": "Matches both extremes but locks halfway."
+  },
+  {
+    "id": "E6",
+    "name": "Constant-orientation arm",
+    "risk": "A",
+    "tools": [
+      "K",
+      "F"
+    ],
+    "fixture_and_function": "Move along the required arc. Compare the full tool rotation with its initial rotation and measure endpoint trajectory error.",
+    "additional_constraints": "Required reach and arc, load support and no branch flips.",
+    "objectives": "↓ maximum orientation drift, loaded tool deflection and moving mass.",
+    "negative_test": "Platform level only at endpoints."
+  },
+  {
+    "id": "E7",
+    "name": "Symmetric outputs",
+    "risk": "A",
+    "tools": [
+      "K",
+      "L"
+    ],
+    "fixture_and_function": "Drive one input through both directions under unequal output loads. Measure signed displacements from home against ±k times input.",
+    "additional_constraints": "Both outputs attain required travel. No free output under asymmetric load.",
+    "objectives": "↓ maximum absolute sum of output displacements, ratio error and mass.",
+    "negative_test": "Both outputs stationary give a zero sum."
+  },
+  {
+    "id": "E8",
+    "name": "Folding assembly",
+    "risk": "A",
+    "tools": [
+      "G",
+      "K",
+      "F"
+    ],
+    "fixture_and_function": "Sweep between supplied folded and deployed datums. Find first physical stop contact at both ends.",
+    "additional_constraints": "Complete clearance, retained pivots and acceptable stop pressure under load toward stop. Do not infer locking.",
+    "objectives": "↓ folded bounding volume in installation frame, mass and deployed deflection.",
+    "negative_test": "Stops exist only as software limits."
+  },
+  {
+    "id": "E9",
+    "name": "Cantilever mount",
+    "risk": "A",
+    "tools": [
+      "G",
+      "F"
+    ],
+    "fixture_and_function": "Fix real bolt interfaces. Apply prescribed forces and moments at the offset tool datum in every required direction.",
+    "additional_constraints": "Bolt access, insert pullout, stress, local crushing, compliance limit and buckling where relevant.",
+    "objectives": "↓ worst tool displacement, rotation and mass. Compare at fixed reach.",
+    "negative_test": "Hidden support at the free end."
+  },
+  {
+    "id": "M1",
+    "name": "Planetary gearbox",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "F"
+    ],
+    "fixture_and_function": "Identify ground, sun, ring, planets and carrier for each stage. Verify (ωs−ωc)Ns + (ωr−ωc)Nr = 0 and net ratio by geometry-driven replay.",
+    "additional_constraints": "Phase and tooth compatibility, carrier clearance, planet pin reactions, realistic load sharing, shaft and output interface.",
+    "objectives": "↓ mass, diameter and axial height. For the canonical 16:1 variant retain the original objective weights.",
+    "negative_test": "Correct ratio but impossible planet phasing."
+  },
+  {
+    "id": "M2",
+    "name": "Cycloidal drive",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "F"
+    ],
+    "fixture_and_function": "Recover eccentricity, lobe and pin counts. Sweep the disc against real pins and output rollers. Unwrap output over a full repeat.",
+    "additional_constraints": "No jamming, sufficient orbital clearance, eccentric bearing rating, pin loads and continuous torque transfer.",
+    "objectives": "↓ output ripple at fixed speed, diameter and mass. ↑ allowable output moment.",
+    "negative_test": "Disc rotates but output holes bind during the orbit."
+  },
+  {
+    "id": "M3",
+    "name": "Geared gripper",
+    "risk": "A",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "F"
+    ],
+    "fixture_and_function": "Close on rigid parallel gauges at several widths. Solve motor torque to jaw-normal force with virtual work and actual moment arms.",
+    "additional_constraints": "One controlled input, opposing contacts, required opening and travel, tooth and jaw strength.",
+    "objectives": "↑ minimum per-jaw force over widths. ↓ center drift, closing time and mass.",
+    "negative_test": "High force at one dead-center pose only."
+  },
+  {
+    "id": "M4",
+    "name": "Remote joint",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "F"
+    ],
+    "fixture_and_function": "Require the motor at a fixed remote mount outside the distal exclusion zone. Sweep the output under bidirectional torque. Compute input-output mapping and elastic twist.",
+    "additional_constraints": "No distal power source, actual routing through links, tension or tooth contact, pretension and retention.",
+    "objectives": "↓ distal inertia, loaded twist and reversal lost motion from tolerance model.",
+    "negative_test": "Belt intersects a link or needs compression."
+  },
+  {
+    "id": "M5",
+    "name": "Differential joint",
+    "risk": "B",
+    "tools": [
+      "K",
+      "L",
+      "D"
+    ],
+    "fixture_and_function": "Command common, opposite and mixed motor motions. Compare the measured 2×2 map with the target sum/difference map using independent output coordinates.",
+    "additional_constraints": "Two independent outputs throughout workspace. Simultaneous motor and transmission limits under combined torques.",
+    "objectives": "↓ normalized map error, worst condition number and inertia. ↑ minimum feasible torque across specified directions.",
+    "negative_test": "Correct individual axes but saturates in diagonal motion."
+  },
+  {
+    "id": "M6",
+    "name": "Lift",
+    "risk": "B",
+    "tools": [
+      "K",
+      "L",
+      "F",
+      "D"
+    ],
+    "fixture_and_function": "Lift rated mass through required height with centered and offset loads. Evaluate vertical travel, platform tilt and start torque from collapsed state.",
+    "additional_constraints": "No stuck start, overload, tipping or column buckling. Verify both raising and lowering.",
+    "objectives": "↑ usable stroke / collapsed height and payload multiplier. ↓ peak torque and mass.",
+    "negative_test": "Begins at an unreachable toggle singularity."
+  },
+  {
+    "id": "M7",
+    "name": "Straight-line generator",
+    "risk": "A",
+    "tools": [
+      "G",
+      "K"
+    ],
+    "fixture_and_function": "Only revolute joints. Project tool motion onto the prescribed line. Measure maximum perpendicular residual and contiguous monotonic travel.",
+    "additional_constraints": "Required stroke in one continuous branch and usable output force throughout.",
+    "objectives": "↓ maximum line error and swept area. ↑ stroke / longest installed dimension.",
+    "negative_test": "Tiny accurate segment on a much larger arc."
+  },
+  {
+    "id": "M8",
+    "name": "Remote pivot",
+    "risk": "A",
+    "tools": [
+      "G",
+      "K"
+    ],
+    "fixture_and_function": "For tool origin p, unit direction u and fixed target c, compute distance ‖(c−p)×u‖. Confirm c projects onto the allowed shaft segment.",
+    "additional_constraints": "Required angle span, no hardware in pivot exclusion zone except shaft, no singularity.",
+    "objectives": "↓ maximum pivot error and swept volume. ↑ angular span.",
+    "negative_test": "A physical bearing placed at the forbidden pivot."
+  },
+  {
+    "id": "M9",
+    "name": "Variable-advantage gripper",
+    "risk": "B",
+    "tools": [
+      "K",
+      "L",
+      "D",
+      "F"
+    ],
+    "fixture_and_function": "Run free closure and loaded squeeze on multiple known thicknesses. Evaluate approach time and useful force over a finite compression stroke at each width.",
+    "additional_constraints": "Force, motor torque, load-path stress, jaw compliance and powered reopening must pass together.",
+    "objectives": "↓ approach time and mass. ↑ worst sustained force and minimum loaded work.",
+    "negative_test": "Infinite theoretical gain at a zero-travel toggle."
+  },
+  {
+    "id": "M10",
+    "name": "Three-jaw gripper",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "C"
+    ],
+    "fixture_and_function": "Close around cylinders of varied radii with small offsets. Measure final object-axis displacement from spindle and all three normal reactions.",
+    "additional_constraints": "Three engaged contacts, stable centering, no fixture holding object centered, no jam or overload.",
+    "objectives": "↓ worst center error and force imbalance. ↑ usable diameter range.",
+    "negative_test": "Ideal synchronized jaws push a free object away."
+  },
+  {
+    "id": "M11",
+    "name": "Obstacle transfer",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "D"
+    ],
+    "fixture_and_function": "One continuous motor revolution per cycle. Compute full tool pose, vertical insertion segments, endpoint errors and swept payload clearance during transport.",
+    "additional_constraints": "Carry the object only during the loaded phase. Check approach, release and return, all followers, motor limits and bearing reactions.",
+    "objectives": "↓ minimum feasible cycle time, moving mass, peak torque and acceleration at fixed reference time.",
+    "negative_test": "Tool clears obstacle but payload clips it."
+  },
+  {
+    "id": "M12",
+    "name": "Radial deployment",
+    "risk": "A",
+    "tools": [
+      "G",
+      "K",
+      "F"
+    ],
+    "fixture_and_function": "Drive one input. Measure radii and angular spacing of designated functional tips about the supplied axis throughout deployment.",
+    "additional_constraints": "Required tip count, symmetry, deployed load, reversible path and no crossing links.",
+    "objectives": "↑ ratio of twice the minimum deployed tip radius to stowed enclosing diameter. ↓ mass and effort.",
+    "negative_test": "One long arm inflates bounding diameter."
+  },
+  {
+    "id": "H1",
+    "name": "2-DOF wrist",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "D"
+    ],
+    "fixture_and_function": "Supply pivot c, initial flange point p₀ and orientation R₀. Request combined tilt pairs. Measure rotation error and ‖p−[c+R R₀ᵀ(p₀−c)]‖ on connected paths.",
+    "additional_constraints": "Independent task rank two, pivot tolerance, output moment and rate under specified load, no forearm interference.",
+    "objectives": "↑ collision-free orientation coverage. ↓ swept volume, worst rotational inertia and normalized coupling after one fixed motor permutation.",
+    "negative_test": "Passes single-axis sweeps but fails simultaneous tilt."
+  },
+  {
+    "id": "H2",
+    "name": "3-DOF wrist",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "D"
+    ],
+    "fixture_and_function": "Repeat H1 with orientations sampled uniformly in the specified tilt cap and independent roll. Include roll reversals and adjacent pose paths.",
+    "additional_constraints": "Rank three using angular velocity, bounded shaft travel and cable twist, torque in combined directions.",
+    "objectives": "↑ reachable orientation fraction and minimum moment capacity. ↓ maximum rotational inertia and swept volume.",
+    "negative_test": "Euler coordinate singularity misclassified as physical lockup."
+  },
+  {
+    "id": "H3",
+    "name": "Fast picker",
+    "risk": "B",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "D",
+      "F"
+    ],
+    "fixture_and_function": "Use equal payload and start/goal poses with fixed approach and clearance corridors. Test XYZ translation at constant orientation. Score XYZ+yaw separately if required.",
+    "additional_constraints": "Prescribed motor count, continuous loaded paths, payload deflection, tracking tolerance and actuator duty limits.",
+    "objectives": "↓ median and worst feasible round-trip time, cycle energy and moving mass. ↑ minimum directional acceleration.",
+    "negative_test": "Instantaneous IK branch jump gives impossible speed."
+  },
+  {
+    "id": "H4",
+    "name": "Remote 6-DOF haptic arm",
+    "risk": "B",
+    "tools": [
+      "K",
+      "L",
+      "D"
+    ],
+    "fixture_and_function": "Sweep a handle through a pose grid. Calculate apparent inertia in specified free-motion directions and sustainable endpoint wrenches at zero speed.",
+    "additional_constraints": "Keep actuators outside the specified distal region. Full task rank, force and torque capacity, route continuity and tension limits.",
+    "objectives": "↓ 95th percentile and worst apparent mass, apparent rotational inertia and modeled drag. ↑ minimum renderable force.",
+    "negative_test": "Light handle hides large reflected rotor inertia."
+  },
+  {
+    "id": "H5",
+    "name": "Low-inertia 6/7-DOF arm",
+    "risk": "B",
+    "tools": [
+      "K",
+      "D",
+      "F"
+    ],
+    "fixture_and_function": "Fix reach, payload, pick poses, gravity and motion times. Solve continuous IK under identical planning budgets. Replay complete trajectories with inverse dynamics.",
+    "additional_constraints": "Payload, pose tracking, actuator torque–speed, joint travel, allowable deflection and structural limits.",
+    "objectives": "↓ peak kinetic energy at fixed task velocity, duty-cycle motor torque utilization and installed mass. ↑ payload reserve.",
+    "negative_test": "Redundant joint changes pose between frames at zero time."
+  },
+  {
+    "id": "H6",
+    "name": "Adaptive gripper",
+    "risk": "C",
+    "tools": [
+      "K",
+      "L",
+      "C",
+      "F"
+    ],
+    "fixture_and_function": "Start with free objects at seeded offsets. Close, lift, hold, perturb and release. Measure slip and object pose relative to grasp target. Test commanded aperture separately on gauges.",
+    "additional_constraints": "Bounded contact pressure, motor effort, travel, no penetration abuse or artificial attachments. Check passive joint equilibrium.",
+    "objectives": "↑ held-out success across shape families. ↓ worst slip, gauge error, contact force variation and mass.",
+    "negative_test": "Simulation weld or unrealistically high friction creates success."
+  },
+  {
+    "id": "H7",
+    "name": "Aerial arm",
+    "risk": "B",
+    "tools": [
+      "K",
+      "D",
+      "F"
+    ],
+    "fixture_and_function": "Fix aircraft mass and mount frame, gravity, payload and timed tool paths. Sum link and payload momentum rates to obtain the six-axis mount wrench. Replay on a common floating base if scoring aircraft drift.",
+    "additional_constraints": "Reach, rotor exclusion, combined center-of-mass bounds, thrust and control moment reserve using feasible rotor allocation.",
+    "objectives": "↓ arm mass, maximum center-of-mass shift and peak/RMS transmitted force and moment separately.",
+    "negative_test": "Fixed base absorbs more moment than the aircraft can reject."
+  },
+  {
+    "id": "H8",
+    "name": "Guided hopping robot",
+    "risk": "C",
+    "tools": [
+      "D",
+      "C",
+      "F"
+    ],
+    "fixture_and_function": "Specify vertical guide, carriage mass, ground and initial energy. Simulate repeated motor-powered cycles after warm-up. Detect takeoff and landing from normal force and foot gap.",
+    "additional_constraints": "No external reset, positive guide work or unaccounted precharge. Enforce motor current, spring stress/travel, impact and periodic energy balance.",
+    "objectives": "↑ median center-of-mass rise after takeoff and sustained hops/s. ↓ electrical energy per successful hop and mass.",
+    "negative_test": "One spectacular preloaded jump followed by no reset."
+  },
+  {
+    "id": "X1",
+    "name": "Tendon-driven finger",
+    "risk": "C",
+    "tools": [
+      "G",
+      "K",
+      "L",
+      "D",
+      "C",
+      "F"
+    ],
+    "fixture_and_function": "Trace actual tangent and wrap lengths ℓ(q) through CAD guides. Form moment arms R=−∂ℓ/∂q. Evaluate combined poses and load directions. Solve for nonnegative tension with preload, spool travel and shared motor constraints.",
+    "additional_constraints": "Check independent controlled DOFs, shaft torque, no slack or forbidden rubbing, wrap continuity, minimum bend radius, anchors and bearing reactions. Replay a continuous tension schedule with stretch and actuator travel.",
+    "objectives": "↑ worst feasible fingertip force. ↓ coupling, distal inertia, envelope and calibrated force estimation error.",
+    "negative_test": "Full-rank moment arms require negative tendon tension for extension."
+  }
+]

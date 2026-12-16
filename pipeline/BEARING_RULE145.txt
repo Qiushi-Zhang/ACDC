@@ -1,7 +1,0 @@
-
-BEARING AXIAL RING ISOLATION — mandatory RS-01 design rule (version145)
-For each ball bearing, an axial shoulder, washer, end cap or other rigid retaining component must contact only the ring it is intended to retain. One rigid component must not make axial material contact with BOTH the inner ring and the outer ring of that bearing. Provide clearance to the other ring; do not use one broad shoulder to bridge both rings. Declare ring owners and retention connections truthfully in the existing typed records. This is a necessary bearing-support rule, not an added friction or preload model. The evaluator uses submitted STEP geometry, not body names or labels, to verify the contact. A measured violation fails RS-01 even if another contact remains unsupported; that unsupported contact must still be reported. An absence of this detected violation does not establish a support pass.
-
-Implementation scope: same rigid occurrence, positive-area opposed planar axial contacts on independently verified annular rings. Edge-only/curved contacts and multi-body rigid groups are not silently approved: existing independent contact/support checks remain necessary. Circular-rim capability gap METH144 remains open; this version does not claim to repair it. Historical139/140 scores remain frozen.
-
-Development148 supersedes the public axial-only scope with CONTACT_POLICY148.txt. The old axial detector remains as independent additional evidence; the new whole-body contact detector covers the148 same-body rule.

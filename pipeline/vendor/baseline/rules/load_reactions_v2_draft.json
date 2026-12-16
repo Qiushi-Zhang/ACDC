@@ -1,7 +1,0 @@
-{
-  "version": "load-reactions-v2-draft",
-  "status": "UNPUBLISHED_PROSPECTIVE_ASSUMPTION",
-  "gravity_m_s2": 9.80665,
-  "model": "Static rigid bodies with unilateral frictionless normal forces at independently measured positive-area opposing planar contacts. Known external bench boundary only. Exact nominal CAD; loads derived by evaluator with local force and moment balance.",
-  "excluded": ["Contact pressure and material strength", "Friction and preload", "Stability margin and dynamic handling", "Actuator and fixture capacity", "Grounding a submitted fixture by declaration", "Unsupported curved contacts and deformable contact networks"]
-}

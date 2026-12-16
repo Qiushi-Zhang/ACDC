@@ -1,7 +1,0 @@
-# Original supervisor implementation reference
-
-These Python sources are copied exactly from the supervised Astra workspace, preserving their directory relationships and SHA-256 identities in ../provenance/supervision_reference_manifest.json. They include selected-producer execution/merge protocols, native boundary checks, explicit disputed-resolution handling, per-stage locking, resource185 admission and plan/preflight/audit helpers.
-
-They are **not portable commands**. Original work/output roots, task admission and original-machine credential adapter imports are intentionally preserved; run-specific plans, receipts, keys, ledgers, owner approval flags and data are not shipped. The keyring adapter itself is not exported. No reference script may be made runnable by inventing old task state or bypassing checks.
-
-For a new campaign, use ../tools/supervise.py for ordinary single attempts. If a confirmed evaluator defect requires selective reevaluation, derive a local implementation with relocated configuration/path dependencies, the same substantive integrity/protected-stop/retention checks and a shared local resource lease. Record that diff, tests, current input/native validation and real personal compatibility review before execution. V7 tool protocol admits only an explicitly invalidated AS01/tool-producer result, not arbitrary scope expansion. Earlier protocols remain for lineage and their stated scopes.
