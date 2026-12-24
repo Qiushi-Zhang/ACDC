@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f6f7">
+  <meta name="description" content="Watch ACDC’s Keel-3R delta robot perform a pick-and-place cycle, trace a circle and spiral up and down.">
+  <title>Deltoid — ACDC</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="main.css">
+  <script defer src="motion.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="identity"><img src="mark.svg" alt="" width="36" height="33">ACDC</div>
+      <span class="context">Motion simulation</span>
+      <button type="button" id="expand" aria-label="Enter fullscreen" title="Enter fullscreen" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg>
+      </button>
+    </header>
+    <section class="stage" aria-label="Keel-3R motion viewer">
+      <div class="details">
+        <div class="title">
+          <div class="model">Keel-3R <span>/</span> C2</div>
+          <h1>Deltoid</h1>
+          <p>3-axis pick-and-place robot</p>
+        </div>
+        <div class="path" aria-label="Tool path with 70 millimetres of travel and 12 millimetres of lift">
+          <div class="path-label"><span>Tool path</span><span id="phase">Lift</span></div>
+          <svg class="trace" viewBox="0 0 216 65" aria-hidden="true">
+            <path id="guide" d="M14 49V17H200V49" fill="none" stroke="#a9afb5" stroke-width="1.6" stroke-dasharray="4 4"/>
+            <path id="trail" d="M14 49" fill="none" stroke="currentColor" stroke-width="2.4"/>
+            <path id="stations" d="M3 55H25M189 55H211" stroke="#52585e" stroke-width="2.5"/>
+            <circle id="point" cx="14" cy="49" r="5" fill="currentColor" stroke="#fff" stroke-width="1.5"/>
+          </svg>
+          <div class="endpoints"><span>Pick</span><span>70 mm</span><span>Place</span></div>
+        </div>
+      </div>
+      <div class="studio" aria-label="Simulated robot on one fixed base">
+        <video muted playsinline loop preload="auto" poster="angle.webp" aria-label="Three arms move the tool through a lift, transfer, drop and empty return."></video>
+        <div class="load" role="status" hidden>Loading motion…</div>
+        <p id="error" hidden role="alert">Playback unavailable. <a href="angle.mp4">Open the video</a></p>
+      </div>
+      <aside aria-label="Motion and camera">
+      <div class="cameras paths" role="group" aria-label="Motion">
+        <div class="group-label">Motion</div>
+        <button data-path="line" aria-pressed="true"><span>
+          <svg viewBox="0 0 56 40" aria-hidden="true"><path d="M7 20H49"/><circle cx="7" cy="20" r="2.8"/><circle cx="49" cy="20" r="2.8"/></svg>
+        </span>Line</button>
+        <button data-path="circle" aria-pressed="false"><span>
+          <svg viewBox="0 0 56 40" aria-hidden="true"><path d="M42 20a14 14 0 1 1-28 0 14 14 0 1 1 28 0"/><circle cx="42" cy="20" r="3.2"/></svg>
+        </span>Circle</button>
+        <button data-path="up" aria-pressed="false" title="Start the rising spiral"><span>
+          <svg viewBox="0 0 56 40" aria-hidden="true"><path d="M48 33C41 39 3 35 6 27S48 16 47 23 11 27 12 17 43 7 42 13 16 18 20 9Q21 5 30 4"/><circle cx="30" cy="4" r="3.2"/></svg>
+        </span>Spiral up</button>
+        <button data-path="down" aria-pressed="false" title="Start the descending spiral"><span>
+          <svg viewBox="0 0 56 40" aria-hidden="true"><path d="M48 7C41 1 3 5 6 13S48 24 47 17 11 13 12 23 43 33 42 27 16 22 20 31Q21 35 30 36"/><circle cx="30" cy="36" r="3.2"/></svg>
+        </span>Spiral down</button>
+      </div>
+      <div class="cameras" role="group" aria-label="Camera view">
+        <div class="group-label">View</div>
+        <button data-camera="angle" aria-pressed="true"><span><img src="angle.webp" alt=""></span>Angled</button>
+        <button data-camera="front" aria-pressed="false"><span><img src="front.webp" alt=""></span>Front</button>
+        <button data-camera="rear" aria-pressed="false"><span><img src="rear.webp" alt=""></span>Rear</button>
+        <button data-camera="top" aria-pressed="false"><span><img src="top.webp" alt=""></span>Top</button>
+      </div>
+      </aside>
+    </section>
+    <section class="controls" aria-label="Playback controls">
+      <div class="actions">
+        <button id="play" class="paused" aria-label="Play" title="Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.9v14.2a1 1 0 0 0 1.53.85L20 12.85a1 1 0 0 0 0-1.7L8.53 4.05A1 1 0 0 0 7 4.9Z"/><path d="M5 5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1zm9 0a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1z"/></svg>
+        </button>
+        <button id="restart" aria-label="Restart cycle" title="Restart cycle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5v5h5M4.8 9a8 8 0 1 1-.3 5.3"/></svg></button>
+      </div>
+      <div class="timeline">
+        <div class="ruler"></div>
+        <div class="line"></div>
+        <input type="range" id="seek" aria-label="Cycle position" min="0" max="179" value="0" step="1">
+      </div>
+      <div class="clock"><span id="now">0.000</span><span class="slash">/</span><span id="total">0.743 s</span></div>
+      <div class="speed" role="group" aria-label="Playback speed">
+        <button data-rate="0.25" aria-pressed="true">0.25×</button>
+        <button data-rate="0.5" aria-pressed="false">0.5×</button>
+        <button data-rate="1" aria-pressed="false">1×</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
